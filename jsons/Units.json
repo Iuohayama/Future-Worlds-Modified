@@ -178,7 +178,7 @@
 		{
         	"name": "Stealth Bomber",
         	"unitType": "Bomber",
-        	"strength": 330,
+        	"strength": 400,
         	"rangedStrength": 330,
        		"range": 20,
         	"cost": 680,
@@ -260,6 +260,8 @@
         	"range": 4,
         	"cost": 1100,
         	"requiredTech": "Distributed Computing",
+			"obsoleteTech": "Neural Interface",
+			"upgradesTo": "",
         	"uniques": ["Can see invisible [Submarine] units", "[100]% chance to intercept air attacks","Can carry [4] [Missile] units"],
         	"promotions": ["Indirect Fire"],
         	"attackSound": "shipguns"
