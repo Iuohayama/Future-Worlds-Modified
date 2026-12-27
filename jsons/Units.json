@@ -420,6 +420,7 @@
 		"requiredTech": "Cognitive Technology",
 		"upgradesTo": "Robot Infantry",
 		"obsoleteTech": "Artificial Intelligence",
+		"requiredResource": "Aluminum",	
 		"promotions": ["Battle Network"],
 		"attackSound": "machinegun"
 	},
