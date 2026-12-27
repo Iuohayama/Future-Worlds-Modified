@@ -114,8 +114,8 @@
         	"range": 3,
         	"cost": 400,
         	"requiredTech": "Electronics",
-		"upgradesTo": "Arsenal Ship",
-        	"obsoleteTech": "Distributed Computing",
+		"upgradesTo": "Missile Cruiser",
+        	"obsoleteTech": "Robotics",
 		"requiredResource": "Oil",
         	"promotions": ["Indirect Fire"],
         	"attackSound": "shipguns"
