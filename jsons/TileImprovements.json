@@ -2,12 +2,12 @@
   	{
 		"name": "Arcology",
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh", "Hill"],
-		"food": 140,
+		"food": 280,
     	"gold": 25,
 		"turnsToBuild": 7,
 		"techRequired": "Arcologies",
-		"uniques": ["[+10 Gold, +140 Food] for each adjacent [City center]", "[+20 Gold] from [Coastal] tiles", "Gives a defensive bonus of [100]%", "Only available <with [0] to [0] neighboring [Arcology] tiles>",
-			"Pillaging this improvement yields approximately [+200 Gold]"],
+		"uniques": ["[+10 Gold, +500 Food] for each adjacent [City center]", "[+30 Gold] from [Coastal] tiles", "Gives a defensive bonus of [100]%", "Only available <with [0] to [0] neighboring [Arcology] tiles>",
+			"Pillaging this improvement yields approximately [+500 Gold]"],
 		"shortcutKey": "A"
 	},
   {
@@ -83,7 +83,7 @@
     	"gold": 70,
 		"turnsToBuild": 7,
 		"techRequired": "Artificial Environments",
-		"uniques": [ "[+1 Culture, +1 Gold] <after discovering [Ecotheory]>", "Pillaging this improvement yields approximately [+200 Gold]"],
+		"uniques": [ "[+1 Culture, +25 Gold] <after discovering [Ecotheory]>", "Pillaging this improvement yields approximately [+200 Gold]"],
 		"shortcutKey": "N"
 	},
   {
