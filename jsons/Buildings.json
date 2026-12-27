@@ -432,7 +432,7 @@
 	},
 	{
 		"name": "Utility Fog Generator",
-		"cost": 4000,
+		"cost": 5000,
 		"hurryCostModifier": 160,
 		"production": 40,
 		"happiness": 2,
@@ -552,8 +552,8 @@
 	{
         "name": "Orbital Refinery",
         "isWonder": true,
-		"specialistSlots": {"Engineer": 15},
-		"uniques": ["[+100 Production] from every [Factory]", "[+200 Production] from every [Nanomaterial Plant]", "Provides [40] [Nanomaterial]"],
+		"specialistSlots": {"Engineer": 30},
+		"uniques": ["[+200 Production] from every [Factory]", "[+1000 Production] from every [Nanomaterial Plant]", "Provides [100] [Nanomaterial]"],
         "requiredTech": "Human Augmentation",
         "quote": ""
 	},
@@ -649,7 +649,7 @@
 	//National Wonders
 	{
 		"name": "Borehole",
-		"cost": 350,
+		"cost": 400,
 		"isNationalWonder": true,
 		"percentStatBonus": {"production": 10},
 		"specialistSlots": {"Engineer": 2},
@@ -658,7 +658,7 @@
 	},
 	{
 		"name": "Central Command",
-		"cost": 350,
+		"cost": 400,
 		"isNationalWonder": true,
 		"uniques": ["[+8 Culture] from every [Information Hub]", "[+40 Production] from every [Distribution Hub]", "[+200 Gold] from every [Metroplex Hub]",
 			"Only available <if [Information Hub] is constructed in all [non-[Puppeted]] cities>", "Only available <in [Capital] cities>", "Cost increases by [30] per owned city"],
@@ -691,7 +691,7 @@
 		"science": 8,
 		"specialistSlots": {"Scientist": 5},
 		"uniques": ["Free [Great Scientist] appears", "[+50 Gold] from every [Academy]","[+50 Science] from every [Academy] <after discovering [Artificial Intelligence]>",
-			"[+550 Gold] from every [Academy] <after discovering [Energy Theory]>", "Only available <if [Research Lab] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [30] per owned city"],
+			"[+1000 Gold] from every [Academy] <after discovering [Energy Theory]>", "Only available <if [Research Lab] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [30] per owned city"],
 		"requiredTech": "Particle Physics"
 	},	
 ]
