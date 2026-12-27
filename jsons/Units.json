@@ -153,7 +153,7 @@
         	"name": "Carrier",
         	"unitType": "Aircraft Carrier",
         	"movement": 5,
-        	"strength": 50,
+        	"strength": 70,
         	"cost": 550,
         	"requiredTech": "Electronics",
 		"upgradesTo": "Supercarrier",
@@ -324,6 +324,7 @@
 		"requiredTech": "Nanomaterials",
 		"upgradesTo": "Battlesuit",
 		"obsoleteTech": "Adamantium",
+		"requiredResource": "Nanomaterial",	
 		"attackSound": "machinegun"
 	},
 		{
