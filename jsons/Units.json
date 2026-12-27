@@ -545,7 +545,7 @@
         	"strength": 22000,
         	"cost": 15000,
         	"requiredTech": "Adamantium",
-       	 	"uniques": ["Can move after attacking","No defensive terrain bonus"],"Consumes [5] [Nanomaterial]","Consumes [1] [Uranium]",
+       	 	"uniques": ["Can move after attacking","No defensive terrain bonus"],"Consumes [5] [Nanomaterial]", "Consumes [1] [Uranium]",
         	"attackSound": "gdrAttack"
     },
 		{
