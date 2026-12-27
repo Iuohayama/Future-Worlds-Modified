@@ -431,6 +431,7 @@
 		"strength": 3200,
 		"cost": 2300,
 		"requiredTech": "Adamantium",
+		"uniques": ["Withdraws before melee combat <with [50]% chance>"],	
 		"requiredResource": "Nanomaterial",	
 		"attackSound": "machinegun"
 		},
@@ -441,7 +442,7 @@
 		"strength": 4000,
 		"cost": 1000,
 		"requiredTech": "Adamantium",
-		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [70]% chance>"],
+		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [80]% chance>"],
 		"requiredResource": "Nanomaterial",
 		"attackSound": "jetgun",	
 		"uniqueTo": "China",
