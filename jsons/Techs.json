@@ -97,7 +97,7 @@
 	{
         	"columnNumber": 17,
         	"era": "Information era",
-        	"techCost": 15000,
+        	"techCost": 16000,
        		"buildingCost": 900,
         	"wonderCost": 1250,
         	"techs": [
@@ -143,9 +143,9 @@
 	{
         	"columnNumber": 18,
         	"era": "Future era",
-        	"techCost": 16000,
+        	"techCost": 17000,
        		"buildingCost": 1000,
-        	"wonderCost": 1250,
+        	"wonderCost": 1350,
         	"techs": [
             			{
                 		"name": "Ecotheory",
@@ -183,9 +183,9 @@
 	{
         	"columnNumber": 19,
         	"era": "Future era",
-        	"techCost": 17000,
+        	"techCost": 23000,
        		"buildingCost": 1000,
-        	"wonderCost": 1250,
+        	"wonderCost": 5000,
         	"techs": [
             			{
                 		"name": "Transgenics",
@@ -223,9 +223,9 @@
 	{
         	"columnNumber": 20,
         	"era": "Future era",
-        	"techCost": 20000,
-       		"buildingCost": 1800,
-        	"wonderCost": 2500,
+        	"techCost": 40000,
+       		"buildingCost": 4000,
+        	"wonderCost": 12000,
         	"techs": [
             			{
                 		"name": "Designer Lifeforms",
@@ -269,9 +269,9 @@
 	{
         	"columnNumber": 21,
         	"era": "Future era",
-        	"techCost": 25000,
-       		"buildingCost": 2000,
-        	"wonderCost": 2800,
+        	"techCost": 70000,
+       		"buildingCost": 7000,
+        	"wonderCost": 20000,
         	"techs": [
             			{
                 		"name": "Terraforming",
@@ -315,9 +315,9 @@
 	{
         	"columnNumber": 22,
         	"era": "Future era",
-        	"techCost": 30000,
-       		"buildingCost": 2500,
-        	"wonderCost": 1750,
+        	"techCost": 150000,
+       		"buildingCost": 10000,
+        	"wonderCost": 50000,
         	"techs": [
             			{
                 		"name": "Homo Superior",
@@ -343,9 +343,9 @@
 	{
         	"columnNumber": 23,
         	"era": "Future era",
-        	"techCost": 35000,
-        	"buildingCost": 750,
-       		"wonderCost": 1250,
+        	"techCost": 300000,
+        	"buildingCost": 12000,
+       		"wonderCost": 100000,
         		"techs": [
             			{
                 		"name": "Future Tech",
