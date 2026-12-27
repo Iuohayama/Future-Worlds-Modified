@@ -518,7 +518,7 @@
 		{
         	"name": "Crawler",
         	"unitType": "Siege",
-        	"movement": 7,
+        	"movement": 8,
         	"strength": 2000,
         	"rangedStrength": 1700,
         	"range": 8,
