@@ -198,13 +198,13 @@
         	"strength": 400,
         	"rangedStrength": 330,
        		"range": 20,
-        	"cost": 680,
+        	"cost": 700,
 			"movement": 2,
         	"requiredTech": "Stealth",
 			"upgradesTo": "Suborbital Bomber",
         	"obsoleteTech": "Nuclear Fusion",
         	"requiredResource": "Aluminum",
-        	"uniques": ["Damage taken from interception reduced by [100]%","Cannot be carried by [Carrier] units","[+20] Sight","Can see over obstacles"],
+        	"uniques": ["Damage taken from interception reduced by [70]%","Cannot be carried by [Carrier] units","[+20] Sight","Can see over obstacles"],
         	"attackSound": "bombing"
     },
 	    {
@@ -404,7 +404,7 @@
 		{
        		"name": "Advanced Destroyer",
         	"unitType": "Melee Water",
-       		"movement": 11,
+       		"movement": 14,
         	"strength": 2500,
         	"interceptRange": 4,
         	"cost": 2000,
@@ -417,7 +417,7 @@
 		{
        		"name": "Autonomous Cruiser",
         	"unitType": "Ranged Water",
-        	"movement": 11,
+        	"movement": 14,
         	"strength": 1900,
         	"rangedStrength": 3250,
         	"range": 12,
@@ -455,7 +455,7 @@
 	{
 		"name": "Xuanyuan Mecha",
 		"unitType": "Gunpowder",
-		"movement": 15,
+		"movement": 18,
 		"strength": 4000,
 		"cost": 1000,
 		"requiredTech": "Adamantium",
@@ -469,7 +469,7 @@
         	"name": "Biodrone",
         	"unitType": "Ranged Gunpowder",
         	"range": 6,
-        	"movement": 15,
+        	"movement": 18,
         	"strength": 2000,
         	"rangedStrength": 3500,
         	"cost": 2000,
@@ -531,7 +531,7 @@
 		{
         	"name": "Cybersub",
         	"unitType": "Submarine",
-        	"movement": 12,
+        	"movement": 14,
         	"strength": 1500,
         	"range": 8,
         	"rangedStrength": 2000,
