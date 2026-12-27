@@ -486,7 +486,7 @@
 		"strength": 8000,
 		"cost": 11000,
 		"requiredTech": "Terraforming",
-		"uniques": ["Heals [50] damage if it kills a unit","Ignores terrain cost","No movement cost to pillage", "Consumes [2] [Nanomaterial]", "Consumes [1] [Uranium]"], //spawns genoswarms
+		"uniques": ["Heals [50] damage if it kills a unit","Ignores terrain cost","No movement cost to pillage", "Consumes [4] [Nanomaterial]", "Consumes [1] [Uranium]"], //spawns genoswarms
 		"promotions": ["March","Volley"],
 		"attackSound": "machinegun" //zombie grunt
 	},
@@ -682,7 +682,7 @@
 			"movement": 3,
         	"requiredTech": "Nuclear Fusion",
         	"requiredResource": "Nanomaterial",
-        	"uniques": ["Damage taken from interception reduced by [70]%","Cannot be carried by [Carrier] units","[+125] Sight","Can see over obstacles"],
+        	"uniques": ["Damage taken from interception reduced by [75]%","Cannot be carried by [Carrier] units","[+125] Sight","Can see over obstacles"],
 			"promotions": ["Evasion"],
         	"attackSound": "bombing"
     },
