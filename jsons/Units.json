@@ -106,7 +106,7 @@
 		"upgradesTo": "VTOL",
 		"obsoleteTech": "Distributed Computing",
        		"requiredResource": "Aluminum",
-        	"uniques": [ "[+250]% Strength <vs [Armored] units>","No defensive terrain bonus","Can move after attacking","Unable to capture cities"],
+        	"uniques": [ "[+250]% Strength <vs [Armored] units>","No defensive terrain bonus","Can move after attacking","Unable to capture cities","Withdraws before melee combat <with [40]% chance>"],
         	"attackSound": "machinegun"
     },
 	 	{
