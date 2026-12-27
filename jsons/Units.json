@@ -431,6 +431,7 @@
 		"strength": 3200,
 		"cost": 2300,
 		"requiredTech": "Adamantium",
+		"requiredResource": "Nanomaterial",	
 		"attackSound": "machinegun"
 		},
 	{
@@ -441,6 +442,7 @@
 		"cost": 1000,
 		"requiredTech": "Adamantium",
 		"uniques": ["Never appears as a Barbarian unit"],
+		"requiredResource": "Nanomaterial",
 		"attackSound": "jetgun",	
 		"uniqueTo": "China",
 		"replaces": "Battlesuit"
@@ -455,6 +457,7 @@
         	"cost": 2000,
         	"requiredTech": "Terraforming",
 			"uniques": ["Can move after attacking"],
+			"requiredResource": "Nanomaterial",
 			"promotions": ["Indirect Fire","March"],
         	"attackSound": "machinegun"
     	},
@@ -465,7 +468,7 @@
 		"strength": 8000,
 		"cost": 11000,
 		"requiredTech": "Terraforming",
-		"uniques": ["Heals [50] damage if it kills a unit","Ignores terrain cost","No movement cost to pillage", "Consumes [1] [Nanomaterial]", "Consumes [1] [Uranium]"], //spawns genoswarms
+		"uniques": ["Heals [50] damage if it kills a unit","Ignores terrain cost","No movement cost to pillage", "Consumes [2] [Nanomaterial]", "Consumes [1] [Uranium]"], //spawns genoswarms
 		"promotions": ["March","Volley"],
 		"attackSound": "machinegun" //zombie grunt
 	},
@@ -647,6 +650,7 @@
 		"strength": 2800,
 		"cost": 1700,
 		"requiredTech": "Artificial Intelligence",
+		"requiredResource": "Nanomaterial",	
 		"promotions": ["Battle Network"],
 		"attackSound": "machinegun"
 	},
