@@ -70,9 +70,9 @@
 		"name": "Geofront",
 		"cost": 660,
 		"hurryCostModifier": 200,
-		"cityStrength": 350,
+		"cityStrength": 400,
         "cityHealth": 100,
-		"uniques": ["Population loss from nuclear attacks [-100]% [in this city]",
+		"uniques": ["Population loss from nuclear attacks [-10]% [in this city]",
 			"Only available <in cities with a [Server Hub]>"],
 		"requiredBuilding": "Bomb Shelter",
 		"requiredTech": "Artificial Environments"
@@ -267,8 +267,8 @@
 	},	
 	{
 		"name": "Transgenic Nursery",
-		"cost": 900,
-		"hurryCostModifier": 175,
+		"cost": 1500,
+		"hurryCostModifier": 200,
 		"uniques": ["[+50 Food] from [Forest] tiles [in this city]", "[+50 Production] from [Jungle] tiles [in this city]", "[+30 Food, +10 Production] from [Marsh] tiles [in this city]",
 				 "Only available <in cities without a [Vertical Farm]>",  "Only available <in cities without a [Mycoprotein Vats]>",  "Only available <in cities without a [Orbital Habitat]>"],
 		"requiredBuilding": "Cloning Lab",
@@ -276,8 +276,8 @@
 	},
 	{
 		"name": "Cyberclinic",
-		"cost": 1000,
-		"hurryCostModifier": 175,
+		"cost": 2000,
+		"hurryCostModifier": 200,
 		"percentStatBonus": {"gold": 15},
 		"percentStatBonus": {"production": 30},
 		"uniques": ["Only available <in cities without a [Bioenhancement Centre]>"],
@@ -286,7 +286,7 @@
 	},	
 	{
 		"name": "Drone Hive",
-		"cost": 1000,
+		"cost": 3000,
 		"hurryCostModifier": 160,
 		"production": 8,
 		"specialistSlots": {"Engineer": 1},
@@ -298,7 +298,7 @@
 	},
 	{
 		"name": "Distribution Hub",
-		"cost": 1200,
+		"cost": 3000,
 		"hurryCostModifier": 200,
 		"specialistSlots": {"Engineer": 2},
 		"uniques": ["[+200 Production] per [4] population [in this city]", "[+10 Production] from [Industrial Complex] tiles [in this city]",  "Only available <in cities with a [Factory]>",
@@ -308,7 +308,7 @@
 	},
 	{
 		"name": "Fusion Reactor",
-		"cost": 1500,
+		"cost": 3000,
 		"hurryCostModifier": 230,
 		"specialistSlots": {"Engineer": 2},
 		"percentStatBonus": {"production": 20},
@@ -326,8 +326,8 @@
 	},
 	{
 		"name": "Orbital Habitat",
-		"cost": 1000,
-		"hurryCostModifier": 175,
+		"cost": 4000,
+		"hurryCostModifier": 200,
 		"gold": 30,
 		"uniques": ["[+50 Food] from every specialist [in this city]", "Only available <in cities with a [Mycoprotein Vats]>",
 			    "Only available <in cities without a [Ecosanctuary]>", "Only available <in cities without a [Genemod Lab]>", "Only available <in cities without a [Cloning Lab]>", "Only available <in cities without a [Transgenic Nursery]>"],
@@ -337,8 +337,8 @@
 
 	{
 		"name": "Biogenesis Pod",
-		"cost": 2000,
-		"hurryCostModifier": 160,
+		"cost": 4000,
+		"hurryCostModifier": 200,
 		"gold": 100,
 		// Land units gain Gengineered promotion
 		"uniques": ["[+100 Production] from [Forest] tiles [in this city]","[+100]% Production when constructing [Mutant] units [in this city]","[+100]% Production when constructing [Chimera] units [in this city]","[+100]% Production when constructing [Bio-Titan] units [in this city]",
@@ -349,7 +349,7 @@
 	{
 		"name": "Bioenhancement Centre",
 		"cost": 2000,
-		"hurryCostModifier": 160,
+		"hurryCostModifier": 170,
 		// Melee, Gun, Ranged, and Scout units receive the Biomod promotion
 		"uniques": ["[+100]% Production when constructing [Organic Infantry] units [in this city]", "[+100]% Production when constructing [Biotrooper] units [in this city]",
 			    "Only available <in cities without a [Cyberclinic]>", "Only available <in cities with a [Biofactory]>"],
@@ -358,8 +358,8 @@
 	},
 	{
 		"name": "Genejack Facility",
-		"cost": 2000,
-		"hurryCostModifier": 160,
+		"cost": 3500,
+		"hurryCostModifier": 170,
 		"gold": 20,
 		"uniques": ["[+100 Gold] from [Grassland] tiles [in this city]", "[+100 Gold] from [Plains] tiles [in this city]",
 			"[+10 Production] from [Desert] tiles [in this city]", "[+10 Production] from [Tundra] tiles [in this city]", "[+10 Production] from [Snow] tiles [in this city]", "Provides [2] [Nanomaterial]",
@@ -369,8 +369,8 @@
 	},
 	{
 		"name": "Telepresence Hub",
-		"cost": 2500,
-		"hurryCostModifier": 160,
+		"cost": 5000,
+		"hurryCostModifier": 200,
 		"production" : 12,
 		"uniques": ["[+100 Gold, +50 Production] from every [Cyberclinic]",
 			    "Only available <in cities without a [Information Hub]>", "Only available <in cities without a [Distribution Hub]>", "Only available <in cities without a [Metroplex Hub]>"],
@@ -391,7 +391,7 @@
 	{
 		"name": "Nanoforge",
 		"cost": 3000,
-		"hurryCostModifier": 390,
+		"hurryCostModifier": 500,
 		"specialistSlots": {"Engineer": 4},
 		"uniques": ["[+100]% Production when constructing [Military] units [in this city]",
 			    "Only available <in cities without a [Biofactory]>", "Only available <in cities without a [Genejack Facility]>", "Only available <in cities without a [Biogenesis Pod]>"],
@@ -411,7 +411,7 @@
 	{
 		"name": "Birthing Pods",
 		"cost": 4000,
-		"hurryCostModifier": 160,
+		"hurryCostModifier": 350,
 		"percentStatBonus": {"production": 25},
 		"percentStatBonus": {"gold": 25},
 		"percentStatBonus": {"science": 25},
@@ -424,7 +424,7 @@
 	{
 		"name": "Brain Uploading Facility",
 		"cost": 4000,
-		"hurryCostModifier": 160,
+		"hurryCostModifier": 350,
 		"uniques": ["[-25]% growth [in this city]", "[+50 Science, +50 Production, +50 Gold, +50 Culture, +50 Faith] per [4] population [in this city]",
 			    "Only available <in cities without a [Bioenhancement Centre]>"],
 		"requiredBuilding": "Cyberclinic",
@@ -433,7 +433,7 @@
 	{
 		"name": "Utility Fog Generator",
 		"cost": 5000,
-		"hurryCostModifier": 160,
+		"hurryCostModifier": 200,
 		"production": 40,
 		"happiness": 2,
 		"cityStrength": 3000,
