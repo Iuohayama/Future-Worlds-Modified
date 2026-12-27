@@ -59,7 +59,7 @@
 		"era": "Information era",
 		"techCost": 15000,
 		"buildingCost": 750,
-		"wonderCost": 1500,
+		"wonderCost": 2000,
 		"techs": [
 				{
 				"name": "Genetic Manipulation",
@@ -99,7 +99,7 @@
         	"era": "Information era",
         	"techCost": 16000,
        		"buildingCost": 900,
-        	"wonderCost": 1500,
+        	"wonderCost": 4000,
         	"techs": [
             			{
                 		"name": "Cloning",
@@ -145,7 +145,7 @@
         	"era": "Future era",
         	"techCost": 17000,
        		"buildingCost": 1000,
-        	"wonderCost": 1500,
+        	"wonderCost": 7500,
         	"techs": [
             			{
                 		"name": "Ecotheory",
@@ -185,7 +185,7 @@
         	"era": "Future era",
         	"techCost": 23000,
        		"buildingCost": 1000,
-        	"wonderCost": 5000,
+        	"wonderCost": 10000,
         	"techs": [
             			{
                 		"name": "Transgenics",
@@ -225,7 +225,7 @@
         	"era": "Future era",
         	"techCost": 40000,
        		"buildingCost": 4000,
-        	"wonderCost": 30000,
+        	"wonderCost": 50000,
         	"techs": [
             			{
                 		"name": "Designer Lifeforms",
@@ -271,7 +271,7 @@
         	"era": "Future era",
         	"techCost": 70000,
        		"buildingCost": 7000,
-        	"wonderCost": 80000,
+        	"wonderCost": 100000,
         	"techs": [
             			{
                 		"name": "Terraforming",
