@@ -57,7 +57,7 @@
 	},
 		{
 		"name": "Genemod Lab",
-		"cost": 500,
+		"cost": 600,
 		"hurryCostModifier": 180,
 		"food" : 15,
 		"uniques": ["[+150]% Great Person generation [in this city]", "[+20 Food] from [Wheat] tiles [in this city]","[+20 Food] from [Deer] tiles [in this city]",
@@ -68,7 +68,7 @@
 	},
 		{
 		"name": "Geofront",
-		"cost": 660,
+		"cost": 800,
 		"hurryCostModifier": 200,
 		"cityStrength": 400,
         "cityHealth": 100,
@@ -101,7 +101,7 @@
 	},
 		{
 		"name": "Nanomaterial Plant",
-		"cost": 700,
+		"cost": 800,
 		"hurryCostModifier": 170,
 		"uniques": ["[+50 Production] from [Oil] tiles [in this city]","[+50 Production] from [Coal] tiles [in this city]", "Provides [4] [Nanomaterial]"],
 		"requiredTech": "Nanomaterials"
@@ -136,7 +136,7 @@
 	},
 		{
 		"name": "Vertical Farm",
-		"cost": 660,
+		"cost": 750,
 		"hurryCostModifier": 160,
 		"food" : 60,
 		"happiness" : 2,
@@ -147,8 +147,8 @@
 	},
 		{
 		"name": "VR Training Centre",
-		"cost": 660,
-		"hurryCostModifier": 160,
+		"cost": 650,
+		"hurryCostModifier": 250,
 		"uniques": ["New [Military] units start with [50] XP [in this city]"],
 		"requiredBuilding": "Military Academy",
 		"requiredTech": "Memetics"
@@ -158,7 +158,7 @@
 
 		{
 		"name": "Biofactory",
-		"cost": 660,
+		"cost": 1000,
 		"hurryCostModifier": 160,
 		"uniques": ["[+50 Production] from [Plains] tiles [in this city]","[+50 Production] from [Grassland] tiles [in this city]",
 			    "Only available <in cities without a [Autoplant]>", "Only available <in cities without a [Drone Hive]>", "Only available <in cities without a [Utility Fog Generator]>"],
@@ -167,7 +167,7 @@
 	},
 	{
 		"name": "Ecosanctuary",
-		"cost": 660,
+		"cost": 900,
 		"hurryCostModifier": 160,
 		"uniques": ["[+5 Happiness, +5 Culture] from [Nature Preserve] tiles [in this city]",
 			    "Only available <in cities without a [Vertical Farm]>", "Only available <in cities without a [Mycoprotein Vats]>", "Only available <in cities without a [Orbital Habitat]>"],
@@ -213,7 +213,7 @@
 	},
 	{
 		"name": "Space Station",
-		"cost": 820,
+		"cost": 1200,
 		"hurryCostModifier": 200,
 		"percentStatBonus": {"production": 25},
 		"percentStatBonus": {"science": 25},
@@ -247,7 +247,7 @@
 	{
 		"name": "Mycoprotein Vats",
 		"cost": 800,
-		"hurryCostModifier": 175,
+		"hurryCostModifier": 200,
 		"uniques": ["[+100 Food] per [1] population [in this city]",
 			    "Only available <in cities without a [Ecosanctuary]>", "Only available <in cities without a [Cloning Lab]>", "Only available <in cities without a [Genemod Lab]>",  "Only available <in cities without a [Transgenic Nursery]>"],
 		"requiredBuilding": "Vertical Farm",
