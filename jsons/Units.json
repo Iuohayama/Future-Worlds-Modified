@@ -77,7 +77,7 @@
 		"requiredTech": "Nuclear Fission",
 		"requiredResource": "Uranium",
 		"promotions" : ["Evasion"],
-		"upgradesTo", "Nuclear Missile",
+		"upgradesTo": "Nuclear Missile",
 		"obsoleteTech",	"Advanced Ballistics",
 		"uniques": ["Nuclear weapon of Strength [1]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
 			"Blast radius [2]"],
