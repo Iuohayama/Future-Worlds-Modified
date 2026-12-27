@@ -557,7 +557,7 @@
         	"cost": 2500,
         	"requiredTech": "Cybernetics",
 		"requiredResource": "Nanomaterial",
-        	"uniques": [ "[+1500]% Strength <vs [Armored] units>","No defensive terrain bonus","Can move after attacking","[-33]% Strength <vs cities> <when attacking>","Ignores terrain cost", "Withdraws before melee combat <with [50]% chance>"],
+        	"uniques": [ "[+600]% Strength <vs [Armored] units>","No defensive terrain bonus","Can move after attacking","[-33]% Strength <vs cities> <when attacking>","Ignores terrain cost", "Withdraws before melee combat <with [50]% chance>"],
         	"attackSound": "shipguns"
    	},
 		{
