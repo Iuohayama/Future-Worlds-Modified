@@ -261,7 +261,7 @@
         	"cost": 1100,
         	"requiredTech": "Distributed Computing",
 			"obsoleteTech": "Neural Interface",
-			"upgradesTo": "",
+			"upgradesTo": "Autonomous Cruiser",
         	"uniques": ["Can see invisible [Submarine] units", "[100]% chance to intercept air attacks","Can carry [4] [Missile] units"],
         	"promotions": ["Indirect Fire"],
         	"attackSound": "shipguns"
@@ -395,6 +395,19 @@
         	"uniques": [ "Can see invisible [Submarine] units", "[100]% chance to intercept air attacks", "Withdraws before melee combat <with [90]% chance>",
 				"[+100]% Strength <vs [Submarine] units>","Can carry [2] [Missile] units"],
         	"attackSound": "shipguns"
+		},
+		{
+       		"name": "Autonomous Cruiser",
+        	"unitType": "Ranged Water",
+        	"movement": 11,
+        	"strength": 1900,
+        	"rangedStrength": 3250,
+        	"range": 12,
+        	"cost": 3000,
+        	"requiredTech": "Autonomous Systems",
+        	"uniques": ["Can see invisible [Submarine] units", "[100]% chance to intercept air attacks","Can carry [8] [Missile] units"],
+        	"promotions": ["Indirect Fire"],
+        	"attackSound": "artillery"	
     	},
 		{
 		"name": "Automaton",
