@@ -407,7 +407,7 @@
         	"cost": 3000,
         	"requiredTech": "Autonomous Systems",
 			"requiredResource": "Nanomaterial",
-        	"uniques": ["Can see invisible [Submarine] units", "[100]% chance to intercept air attacks","Can carry [8] [Missile] units"],
+        	"uniques": ["Can see invisible [Submarine] units", "[100]% chance to intercept air attacks","Can carry [8] [Missile] units","Withdraws before melee combat <with [80]% chance>"],
         	"promotions": ["Indirect Fire"],
         	"attackSound": "artillery"	
     	},
@@ -457,7 +457,7 @@
         	"rangedStrength": 3500,
         	"cost": 2000,
         	"requiredTech": "Terraforming",
-			"uniques": ["Can move after attacking"],
+			"uniques": ["Can move after attacking","Withdraws before melee combat <with [60]% chance>"],
 			"requiredResource": "Nanomaterial",
 			"promotions": ["Indirect Fire","March"],
         	"attackSound": "machinegun"
@@ -521,7 +521,7 @@
         	"cost": 2500,
         	"requiredTech": "Neural Interface",
 			"requiredResource": "Nanomaterial",
-        	"uniques": [ "Can see invisible [Submarine] units","[+75]% Strength <when attacking>","Can only attack [Water] tiles", "[+1] Sight","Can carry [4] [Missile] units"],
+        	"uniques": [ "Can see invisible [Submarine] units","[+75]% Strength <when attacking>","Can only attack [Water] tiles", "[+1] Sight","Can carry [4] [Missile] units", "Withdraws before melee combat <with [50]% chance>"],
         	"attackSound": "torpedo"
     	},
 		{
