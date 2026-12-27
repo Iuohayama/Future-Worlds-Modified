@@ -276,7 +276,7 @@
 	},
 	{
 		"name": "Cyberclinic",
-		"cost": 15000,
+		"cost": 20000,
 		"hurryCostModifier": 200,
 		"percentStatBonus": {"gold": 15},
 		"percentStatBonus": {"production": 30},
@@ -286,7 +286,7 @@
 	},	
 	{
 		"name": "Drone Hive",
-		"cost": 15000,
+		"cost": 20000,
 		"hurryCostModifier": 160,
 		"production": 8,
 		"specialistSlots": {"Engineer": 1},
@@ -329,9 +329,9 @@
 	{
 		"name": "Orbital Habitat",
 		"cost": 30000,
-		"hurryCostModifier": 200,
+		"hurryCostModifier": 250,
 		"gold": 30,
-		"uniques": ["[+50 Food] from every specialist [in this city]", "Only available <in cities with a [Mycoprotein Vats]>",
+		"uniques": ["[+150 Food] from every specialist [in this city]", "Only available <in cities with a [Mycoprotein Vats]>",
 			    "Only available <in cities without a [Ecosanctuary]>", "Only available <in cities without a [Genemod Lab]>", "Only available <in cities without a [Cloning Lab]>", "Only available <in cities without a [Transgenic Nursery]>"],
 		"requiredBuilding": "Space Station",
 		"requiredTech": "Arcologies"
@@ -397,7 +397,7 @@
 		"specialistSlots": {"Engineer": 4},
 		"cityStrength": 1000,
         "cityHealth": 30,
-		"uniques": ["[+100]% Production when constructing [Military] units [in this city]",
+		"uniques": ["[+50]% Production when constructing [Military] units [in this city]",
 			    "Only available <in cities without a [Biofactory]>", "Only available <in cities without a [Genejack Facility]>", "Only available <in cities without a [Biogenesis Pod]>"],
 		"requiredBuilding": "Autoplant",
 		"requiredTech": "Nanotechnology"
@@ -442,7 +442,7 @@
 		"happiness": 2,
 		"cityStrength": 50,
 		"cityHealth": 70,
-		"uniques": ["[+50]% Production when constructing [All] buildings [in this city]", "Provides [12] [Nanomaterial]",
+		"uniques": ["[+50]% Production when constructing [All] buildings [in this city]", "Provides [15] [Nanomaterial]",
 			    "Only available <in cities without a [Biofactory]>", "Only available <in cities without a [Genejack Facility]>", "Only available <in cities without a [Biogenesis Pod]>"],
 		"requiredBuilding": "Drone Hive",
 		"requiredTech": "Smart Materials"
