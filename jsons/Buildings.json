@@ -2,7 +2,7 @@
 	//Information era
 		{
 		"name": "Autoplant",
-		"cost": 660,
+		"cost": 1200,
 		"hurryCostModifier": 160,
 		"production": 40,
 		"specialistSlots": {"Engineer": 2},
@@ -13,7 +13,7 @@
 	},
 		{
 		"name": "Aquaculture Lab",
-		"cost": 660,
+		"cost": 1200,
 		"hurryCostModifier": 160,
 		"specialistSlots": {"Scientist": 5},
 		"uniques": ["[+20 Food, +10 Gold] from [Fishing Boats] tiles [in this city]",
@@ -23,7 +23,7 @@
 	},
 		{
 		"name": "Cloning Lab",
-		"cost": 660,
+		"cost": 1500,
 		"hurryCostModifier": 160,
 		"uniques": ["[+40 Food] from [Cattle] tiles [in this city]","[+40 Food] from [Sheep] tiles [in this city]",
 					"[+20 Production] from [Horses] tiles [in this city]","[50]% Food is carried over after population increases [in this city]",
@@ -33,7 +33,7 @@
 	},
 		{
 		"name": "E-Commerce Server",
-		"cost": 500,
+		"cost": 1000,
 		"hurryCostModifier": 175,
 		"gold" : 30,
 		"percentStatBonus": {"gold": 35},
@@ -45,7 +45,7 @@
 	},
 		{
 		"name": "Entertainment Server",
-		"cost": 660,
+		"cost": 1200,
 		"hurryCostModifier": 175,
 		"culture" : 4,
 		"percentStatBonus": {"culture": 50},
@@ -57,7 +57,7 @@
 	},
 		{
 		"name": "Genemod Lab",
-		"cost": 600,
+		"cost": 1200,
 		"hurryCostModifier": 180,
 		"food" : 15,
 		"uniques": ["[+150]% Great Person generation [in this city]", "[+20 Food] from [Wheat] tiles [in this city]","[+20 Food] from [Deer] tiles [in this city]",
@@ -68,7 +68,7 @@
 	},
 		{
 		"name": "Geofront",
-		"cost": 800,
+		"cost": 1500,
 		"hurryCostModifier": 200,
 		"cityStrength": 400,
         "cityHealth": 35,
@@ -79,7 +79,7 @@
 	},
 		{
 		"name": "Geothermal Plant",
-		"cost": 500,
+		"cost": 700,
 		"hurryCostModifier": 150,
 		"production" : 15,
 		"percentStatBonus": {"production": 30},
@@ -89,7 +89,7 @@
 	},
 		{
 		"name": "Information Hub",
-		"cost": 660,
+		"cost": 850,
 		"hurryCostModifier": 160,
 		"culture" : 6,
 		"happiness" : 5,
@@ -101,14 +101,14 @@
 	},
 		{
 		"name": "Nanomaterial Plant",
-		"cost": 800,
+		"cost": 1000,
 		"hurryCostModifier": 170,
 		"uniques": ["[+50 Production] from [Oil] tiles [in this city]","[+50 Production] from [Coal] tiles [in this city]", "Provides [4] [Nanomaterial]"],
 		"requiredTech": "Nanomaterials"
 	},
 		{
 		"name": "Research Server",
-		"cost": 660,
+		"cost": 850,
 		"hurryCostModifier": 160,
 		"science" : 60,
 		"specialistSlots": {"Scientist": 5},
@@ -117,7 +117,7 @@
 	},
 		{
 		"name": "Server Hub",
-		"cost": 660,
+		"cost": 900,
 		"hurryCostModifier": 160,
 		"science" : 5,
 		"gold" : 20,
@@ -126,7 +126,7 @@
 	},
 		{
 		"name": "Tidal Plant",
-		"cost": 500,
+		"cost": 700,
 		"hurryCostModifier": 160,
 		"production" : 15,
 		"percentStatBonus": {"production": 30},
@@ -136,7 +136,7 @@
 	},
 		{
 		"name": "Vertical Farm",
-		"cost": 750,
+		"cost": 1100,
 		"hurryCostModifier": 160,
 		"food" : 60,
 		"happiness" : 2,
@@ -147,7 +147,7 @@
 	},
 		{
 		"name": "VR Training Centre",
-		"cost": 650,
+		"cost": 1000,
 		"hurryCostModifier": 250,
 		"uniques": ["New [Military] units start with [50] XP [in this city]"],
 		"requiredBuilding": "Military Academy",
@@ -158,7 +158,7 @@
 
 		{
 		"name": "Biofactory",
-		"cost": 1000,
+		"cost": 2500,
 		"hurryCostModifier": 160,
 		"uniques": ["[+50 Production] from [Plains] tiles [in this city]","[+50 Production] from [Grassland] tiles [in this city]",
 			    "Only available <in cities without a [Autoplant]>", "Only available <in cities without a [Drone Hive]>", "Only available <in cities without a [Utility Fog Generator]>"],
@@ -167,7 +167,7 @@
 	},
 	{
 		"name": "Ecosanctuary",
-		"cost": 900,
+		"cost": 2000,
 		"hurryCostModifier": 160,
 		"uniques": ["[+5 Happiness, +5 Culture] from [Nature Preserve] tiles [in this city]",
 			    "Only available <in cities without a [Vertical Farm]>", "Only available <in cities without a [Mycoprotein Vats]>", "Only available <in cities without a [Orbital Habitat]>"],
@@ -175,7 +175,7 @@
 	},
 	{
 		"name": "Implant Clinic",
-		"cost": 660,
+		"cost": 1900,
 		"hurryCostModifier": 175,
 		"percentStatBonus": {"production": 15},
 		"percentStatBonus": {"gold": 15},
@@ -184,7 +184,7 @@
 	},
 	{
 		"name": "Network Backbone",
-		"cost": 660,
+		"cost": 1800,
 		"science" : 2,
 		"culture" : 2,
 		"hurryCostModifier": 160,
@@ -195,7 +195,7 @@
 	},
 	{
 		"name": "Undersea Mining Platform",
-		"cost": 660,
+		"cost": 1200,
 		"hurryCostModifier": 160,
 		"specialistSlots": {"Engineer": 1},
 		"uniques": ["[+20 Production] from [Coast] tiles [in this city]", "[+20 Production] from [Ocean] tiles [in this city]",
@@ -205,7 +205,7 @@
 	},
 	{
 		"name": "Converter",
-		"cost": 660,
+		"cost": 1200,
 		"hurryCostModifier": 160,
 		"requiredNearbyImprovedResources": ["Coal","Oil"],
 		"uniques": ["[+20 Gold] from [Coal] tiles [in this city]", "[+20 Gold] from [Oil] tiles [in this city]", "Provides [3] [Nanomaterial]"],
@@ -213,7 +213,7 @@
 	},
 	{
 		"name": "Space Station",
-		"cost": 1200,
+		"cost": 10000,
 		"hurryCostModifier": 200,
 		"percentStatBonus": {"production": 25},
 		"percentStatBonus": {"science": 25},
@@ -246,7 +246,7 @@
 	},
 	{
 		"name": "Mycoprotein Vats",
-		"cost": 800,
+		"cost": 2000,
 		"hurryCostModifier": 200,
 		"uniques": ["[+100 Food] per [1] population [in this city]",
 			    "Only available <in cities without a [Ecosanctuary]>", "Only available <in cities without a [Cloning Lab]>", "Only available <in cities without a [Genemod Lab]>",  "Only available <in cities without a [Transgenic Nursery]>"],
@@ -255,7 +255,7 @@
 	},
 	{
 		"name": "Tidal Array",
-		"cost": 800,
+		"cost": 2000,
 		"hurryCostModifier": 175,
 		"percentStatBonus": {"gold": 10},
 		"percentStatBonus": {"production": 10},
@@ -267,7 +267,7 @@
 	},	
 	{
 		"name": "Transgenic Nursery",
-		"cost": 1500,
+		"cost": 5000,
 		"hurryCostModifier": 200,
 		"uniques": ["[+50 Food] from [Forest] tiles [in this city]", "[+50 Production] from [Jungle] tiles [in this city]", "[+30 Food, +10 Production] from [Marsh] tiles [in this city]",
 				 "Only available <in cities without a [Vertical Farm]>",  "Only available <in cities without a [Mycoprotein Vats]>",  "Only available <in cities without a [Orbital Habitat]>"],
@@ -276,7 +276,7 @@
 	},
 	{
 		"name": "Cyberclinic",
-		"cost": 2000,
+		"cost": 12000,
 		"hurryCostModifier": 200,
 		"percentStatBonus": {"gold": 15},
 		"percentStatBonus": {"production": 30},
@@ -286,7 +286,7 @@
 	},	
 	{
 		"name": "Drone Hive",
-		"cost": 3000,
+		"cost": 15000,
 		"hurryCostModifier": 160,
 		"production": 8,
 		"specialistSlots": {"Engineer": 1},
@@ -300,7 +300,7 @@
 	},
 	{
 		"name": "Distribution Hub",
-		"cost": 3000,
+		"cost": 15000,
 		"hurryCostModifier": 200,
 		"specialistSlots": {"Engineer": 2},
 		"uniques": ["[+200 Production] per [4] population [in this city]", "[+10 Production] from [Industrial Complex] tiles [in this city]",  "Only available <in cities with a [Factory]>",
@@ -310,7 +310,7 @@
 	},
 	{
 		"name": "Fusion Reactor",
-		"cost": 3000,
+		"cost": 20000,
 		"hurryCostModifier": 230,
 		"specialistSlots": {"Engineer": 2},
 		"percentStatBonus": {"production": 20},
@@ -321,14 +321,14 @@
 	},
 	{
 		"name": "Aerospace Complex",
-		"hurryCostModifier": 50,
+		"hurryCostModifier": 100,
 		"uniques": ["Can carry [6] extra [Air] units", "[+100]% Production when constructing [Suborbital Bomber] units [in this city]",
 					"[+100]% Production when constructing [Drone Fighter] units [in this city]", "[+100]% Production when constructing [Spaceship part] units [in this city]"],
 		"requiredTech": "Arcologies"
 	},
 	{
 		"name": "Orbital Habitat",
-		"cost": 4000,
+		"cost": 20000,
 		"hurryCostModifier": 200,
 		"gold": 30,
 		"uniques": ["[+50 Food] from every specialist [in this city]", "Only available <in cities with a [Mycoprotein Vats]>",
@@ -339,7 +339,7 @@
 
 	{
 		"name": "Biogenesis Pod",
-		"cost": 4000,
+		"cost": 9500,
 		"hurryCostModifier": 200,
 		"gold": 100,
 		// Land units gain Gengineered promotion
@@ -350,7 +350,7 @@
 	},
 	{
 		"name": "Bioenhancement Centre",
-		"cost": 2000,
+		"cost": 9500,
 		"hurryCostModifier": 170,
 		// Melee, Gun, Ranged, and Scout units receive the Biomod promotion
 		"uniques": ["[+100]% Production when constructing [Organic Infantry] units [in this city]", "[+100]% Production when constructing [Biotrooper] units [in this city]",
@@ -360,7 +360,7 @@
 	},
 	{
 		"name": "Genejack Facility",
-		"cost": 3500,
+		"cost": 11000,
 		"hurryCostModifier": 170,
 		"gold": 20,
 		"uniques": ["[+100 Gold] from [Grassland] tiles [in this city]", "[+100 Gold] from [Plains] tiles [in this city]",
@@ -371,7 +371,7 @@
 	},
 	{
 		"name": "Telepresence Hub",
-		"cost": 5000,
+		"cost": 30000,
 		"hurryCostModifier": 200,
 		"production" : 12,
 		"uniques": ["[+100 Gold, +50 Production] from every [Cyberclinic]",
@@ -381,7 +381,7 @@
 	},
 	{
 		"name": "AI Network",
-		"cost": 2300,
+		"cost": 15000,
 		"hurryCostModifier": 160,
 		"science" : 12,
 		"culture" : 10,
@@ -392,7 +392,7 @@
 	},
 	{
 		"name": "Nanoforge",
-		"cost": 3000,
+		"cost": 20000,
 		"hurryCostModifier": 500,
 		"specialistSlots": {"Engineer": 4},
 		"cityStrength": 400,
@@ -404,7 +404,7 @@
 	},
 	{
 		"name": "Nucleonic Foundry",
-		"cost": 2000,
+		"cost": 40000,
 		"hurryCostModifier": 160,
 		"uniques": ["[+40 Production, +50 Gold] from [Aluminum] tiles [in this city]", "[+40 Production, +50 Gold] from [Uranium] tiles [in this city]", "Provides [12] [Nanomaterial]", "Consumes [2] [Uranium]",
 			    "Only available <in cities without a [Biofactory]>", "Only available <in cities without a [Genejack Facility]>", "Only available <in cities without a [Biogenesis Pod]>"],
@@ -414,7 +414,7 @@
 
 	{
 		"name": "Birthing Pods",
-		"cost": 4000,
+		"cost": 20000,
 		"hurryCostModifier": 350,
 		"percentStatBonus": {"production": 25},
 		"percentStatBonus": {"gold": 25},
@@ -427,7 +427,7 @@
 	},
 	{
 		"name": "Brain Uploading Facility",
-		"cost": 4000,
+		"cost": 20000,
 		"hurryCostModifier": 350,
 		"uniques": ["[-25]% growth [in this city]", "[+50 Science, +50 Production, +50 Gold, +50 Culture, +50 Faith] per [4] population [in this city]",
 			    "Only available <in cities without a [Bioenhancement Centre]>"],
@@ -436,7 +436,7 @@
 	},
 	{
 		"name": "Utility Fog Generator",
-		"cost": 5000,
+		"cost": 35000,
 		"hurryCostModifier": 200,
 		"production": 40,
 		"happiness": 2,
@@ -449,7 +449,7 @@
 	},
 	{
 		"name": "Metroplex Hub",
-		"cost": 4000,
+		"cost": 20000,
 		"hurryCostModifier": 160,
 		"specialistSlots": {"Merchant": 8},
 		"uniques": [ "[+40 Gold] per [4] population [in this city]", "[+40 Gold] from [Arcology] tiles [in this city]",
@@ -470,7 +470,7 @@
 	{
         "name": "Helios Microwave Power Satellite",
         "isWonder": true,
-		"greatPersonPoints": {"Great Engineer": 8}, //Damages units next to cities switch a Solar Plant
+		"greatPersonPoints": {"Great Engineer": 40}, //Damages units next to cities switch a Solar Plant
 		"uniques": ["[+20 Gold, +20 Production] from [Desert] tiles [in this city]", "[+100]% Yield from every [Solar Plant]", "Gain a free [Solar Plant] [in this city]", "Must be next to [Desert]"],
         "requiredTech": "High-Energy Physics",
         "quote": ""
@@ -493,7 +493,7 @@
 		"specialistSlots": {"Merchant": 15},
 		"greatPersonPoints": { "Great Merchant": 1000 },
 		"culture": 50,
-		"uniques": ["Gain [30000] [Gold]", "[+100 Gold] from every [Merchant]"],
+		"uniques": ["Gain [30000] [Gold]", "[+25 Gold] from every [Merchant]"],
         "requiredTech": "Globalization",
         "quote": ""
 	},
@@ -526,7 +526,7 @@
         "name": "Digital Emancipation",
         "isWonder": true,
 		"uniques": ["[+80 Production, +60 Gold] from every [Drone Hive]", "[+1 Science, +1 Production, +1 Gold, +1 Culture] per [4] population [in all cities] <in cities with a [Brain Uploading Facility]>",
-					"[+60 Science, +12 Culture, +60 Gold] from every [AI Network]","[-100]% maintenance cost for [Drone Hive] buildings [in all cities]",
+					"[+90 Science, +12 Culture, +60 Gold] from every [AI Network]","[-100]% maintenance cost for [Drone Hive] buildings [in all cities]",
 					"[-100]% maintenance cost for [Brain Uploading Facility] buildings [in all cities]", "[-100]% maintenance cost for [AI Network] buildings [in all cities]"],
         "requiredTech": "Digital Society",
         "quote": ""
@@ -623,7 +623,7 @@
         "isWonder": true,
 		"greatPersonPoints": { "Great Engineer": 300 },
 		"production": 200,
-		"gold": 200,
+		"gold": 500,
 		"science": 100,
 		"uniques": ["[+2 Happiness] from every [Autoplant]", "[+2 Happiness] from every [Drone Hive]", "[-100]% maintenance cost for [All] buildings [in this city]", "Must be next to [Coast]","Hyperstructure",
 			"Consumes [10] [Nanomaterial]", "Only available <in cities without a [Hyperstructure]>"],
@@ -634,7 +634,7 @@
         "name": "Sky City",
         "isWonder": true,
 		"greatPersonPoints": { "Great Engineer": 200 },
-		"uniques": ["[+30 Food, +100 Gold, +2 Happiness] from every [Vertical Farm]", "Gain a free [Vertical Farm] [in this city]", "Hyperstructure",
+		"uniques": ["[+90 Food, +100 Gold, +2 Happiness] from every [Vertical Farm]", "Gain a free [Vertical Farm] [in this city]", "Hyperstructure",
 			"Consumes [10] [Nanomaterial]", "Only available <in cities without a [Hyperstructure]>"],
         "requiredTech": "Hyperstructures",
         "quote": ""
@@ -644,7 +644,7 @@
         "isWonder": true,
 		"greatPersonPoints": { "Great Engineer": 200 },
 		"happiness": 10,
-		"uniques": ["[+10] population [in all cities]", "Hyperstructure",
+		"uniques": ["[+15] population [in all cities]", "Hyperstructure",
 			"Consumes [7] [Nanomaterial]", "Only available <in cities without a [Hyperstructure]>"],
         "requiredTech": "Hyperstructures",
         "quote": ""
@@ -681,7 +681,7 @@
 	},
 	{
 		"name": "Moon Base",
-		"cost": 1000,
+		"cost": 5000,
 		"isNationalWonder": true,
 		"specialistSlots": {"Scientist": 2},
 		"uniques": ["[+12 Science] from every [Research Module]", "[+12 Production] from every [Engineering Module]", "[+12 Production] from every [Fusion Reactor]", "[+12 Gold] from every [Comm Module]",
@@ -690,7 +690,7 @@
 	},
 	{
 		"name": "Particle Accelerator",
-		"cost": 300,
+		"cost": 400,
 		"isNationalWonder": true,
 		"science": 8,
 		"specialistSlots": {"Scientist": 5},
