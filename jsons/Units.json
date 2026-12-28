@@ -835,12 +835,12 @@
 	{
 		"name": "Automated Worker",
 		"unitType": "Civilian",
-		"movement": 10,
+		"movement": 25,
 		"uniques": [
 			"Can build [Land] improvements on tiles"
 		],
 		"cost": 5000,
-		"strength": 300,
+		"strength": 500,
 		"requiredTech": "Autonomous Systems"
 	},
 	//Spaceship parts
