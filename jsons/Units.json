@@ -3,6 +3,16 @@
 	// Existing units
 	// Need to be re-added so that they can promote to the new units added
 		{
+		"name": "Worker",
+		"unitType": "Civilian",
+		"movement": 2,
+		"uniques": [
+			"Can build [Land] improvements on tiles"
+		],
+		"upgradesTo": "Automated Worker",
+		"cost": 70
+	},
+	{
         	"name": "Machine Gun",
         	"unitType": "Ranged Gunpowder",
         	"range": 1,
@@ -819,7 +829,18 @@
 		"Blast radius [4]",
 		"Consumes [4] [Aluminum]"
 		],	
-		"attackSound": "missile"		
+		"attackSound": "missile"
+	},
+	{
+		"name": "Automated Worker",
+		"unitType": "Civilian",
+		"movement": 10,
+		"uniques": [
+			"Can build [Land] improvements on tiles"
+		],
+		"cost": 5000,
+		"requiredTech": "Autonomous Systems"
+	},	
 	},
 	//Spaceship parts
 		{
