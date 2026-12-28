@@ -432,7 +432,7 @@
 		"name": "Automaton",
 		"unitType": "Gunpowder",
 		"movement": 4,
-		"strength": 500,
+		"strength": 560,
 		"cost": 6000,
 		"requiredTech": "Cognitive Technology",
 		"upgradesTo": "Robot Infantry",
