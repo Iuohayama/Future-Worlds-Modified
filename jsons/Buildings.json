@@ -59,7 +59,6 @@
 		"food" : 15,
 		"uniques": ["[+150]% Great Person generation [in this city]", "[+20 Food] from [Wheat] tiles [in this city]","[+20 Food] from [Deer] tiles [in this city]",
 					"[+20 Food] from [Bananas] tiles [in this city]","[+20 Food] from [Fish] tiles [in this city]"],
-		"requiredBuilding": "Genemod Lab",
 		"requiredTech": "Genetic Manipulation"
 	},
 		{
