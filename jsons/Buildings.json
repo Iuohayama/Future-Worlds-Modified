@@ -303,7 +303,7 @@
 		"cost": 23000,
 		"hurryCostModifier": 200,
 		"specialistSlots": {"Engineer": 2},
-		"uniques": ["[+200 Production] per [4] population [in this city]", "[+10 Production] from [Industrial Complex] tiles [in this city]",  "Only available <in cities with a [Factory]>",
+		"uniques": ["[+300 Production] per [4] population [in this city]", "[+10 Production] from [Industrial Complex] tiles [in this city]",  "Only available <in cities with a [Factory]>",
 			    "Only available <in cities without a [Network Backbone]>", "Only available <in cities without a [Telepresence Hub]>", "Only available <in cities without a [AI Network]>"],
 		"requiredBuilding": "Information Hub",
 		"requiredTech": "Nuclear Fusion"
@@ -315,7 +315,7 @@
 		"specialistSlots": {"Engineer": 2},
 		"percentStatBonus": {"production": 20},
 		"production": 14,
-		"uniques": ["[+100 Production] per [4] population [in this city]"],
+		"uniques": ["[+150 Production] per [4] population [in this city]"],
 		"requiredBuilding": "Nuclear Plant",
 		"requiredTech": "Nuclear Fusion"
 	},
@@ -398,7 +398,7 @@
 		"cityStrength": 1000,
         "cityHealth": 30,
 		"uniques": ["[+50]% Production when constructing [Military] units [in this city]",
-			    "Only available <in cities without a [Biofactory]>", "Only available <in cities without a [Genejack Facility]>", "Only available <in cities without a [Biogenesis Pod]>"],
+			    "Only available <in cities without a [Biofactory]>", "Only available <in cities without a [Genejack Facility]>", "Only available <in cities without a [Biogenesis Pod]>","[+50]% Production when constructing [Giant Death Robot] units [in this city]"],
 		"requiredBuilding": "Autoplant",
 		"requiredTech": "Nanotechnology"
 	},
