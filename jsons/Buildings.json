@@ -387,8 +387,7 @@
 		"cityHealth": 30,
 		"science" : 12,
 		"culture" : 10,
-		"uniques": ["[+10 Science, +5 Culture] from every [AI Network]","[+20 Production, +20 Gold] from [Support Node] tiles [in this city]",
-		"requiredBuilding": "Network Backbone",
+		"uniques": ["[+10 Science, +5 Culture] from every [AI Network]","[+20 Production, +20 Gold] from [Support Node] tiles [in this city]","requiredBuilding": "Network Backbone"],
 		"requiredTech": "Artificial Intelligence"
 	},
 	{
