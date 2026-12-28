@@ -388,7 +388,6 @@
 		"science" : 12,
 		"culture" : 10,
 		"uniques": ["[+10 Science, +5 Culture] from every [AI Network]","[+20 Production, +20 Gold] from [Support Node] tiles [in this city]",
-			    "Only available <in cities without a [Distribution Hub]>", "Only available <in cities without a [Metroplex Hub]>"],
 		"requiredBuilding": "Network Backbone",
 		"requiredTech": "Artificial Intelligence"
 	},
