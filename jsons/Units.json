@@ -277,7 +277,7 @@
         	"range": 4,
         	"cost": 10000,
         	"requiredTech": "Distributed Computing",
-			"obsoleteTech": "Neural Interface",
+			"obsoleteTech": "Autonomous Systems",
 			"upgradesTo": "Autonomous Cruiser",
         	"uniques": ["Can see invisible [Submarine] units", "[100]% chance to intercept air attacks","Can carry [4] [Missile] units"],
         	"promotions": ["Indirect Fire"],
