@@ -288,7 +288,7 @@
 		"cost": 23000,
 		"hurryCostModifier": 200,
 		"specialistSlots": {"Engineer": 2},
-		"uniques": ["[+300 Production] per [4] population [in this city]", "[+400 Production] from [Industrial Complex] tiles [in this city]",  "Only available <in cities with a [Factory]>",
+		"uniques": ["[+300 Production] per [4] population [in this city]", "[+400 Production] from [Industrial Complex] tiles [in this city]",  "Only available <in cities with a [Factory]>"],
 		"requiredBuilding": "Information Hub",
 		"requiredTech": "Nuclear Fusion"
 	},
