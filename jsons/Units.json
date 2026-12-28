@@ -254,7 +254,7 @@
 		"requiredResource": "Uranium",
 		"upgradesTo": "Orbital Strike",
 "obsoleteTech": "Nuclear Fusion",
-		"uniques": ["Nuclear weapon of Strength [8]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
+		"uniques": ["Nuclear weapon of Strength [8]", "Self-destructs when attacking",
 			"Blast radius [3]"],
 		"attackSound": "nuke"
 	},
