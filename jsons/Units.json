@@ -465,6 +465,20 @@
 		"uniqueTo": "China",
 		"replaces": "Battlesuit"
 	},
+	{
+		"name": "Type-99 Android",
+		"unitType": "Gunpowder",
+		"movement": 18,
+		"strength": 6800,
+		"cost": 15000,
+		"requiredTech": "Adamantium",
+		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [80]% chance>"],
+		"requiredResource": "Nanomaterial",
+		"promotions": ["Battle Network"],
+		"attackSound": "missile",	
+		"uniqueTo": "China",
+		"replaces": "Robot Infantry"
+	},
 		{
         	"name": "Biodrone",
         	"unitType": "Ranged Gunpowder",
@@ -740,7 +754,7 @@
 		"Blast radius [4]",
 		"Consumes [4] [Aluminum]"
 		],	
-		"attackSound": "nuke"		
+		"attackSound": "missile"		
 	},
 	//Spaceship parts
 		{
