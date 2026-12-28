@@ -75,12 +75,11 @@
 		"range": 10,
 		"cost": 600,
 		"requiredTech": "Nuclear Fission",
-		"requiredResource": "Uranium",
 		"promotions" : ["Evasion"],
 		"upgradesTo": "Nuclear Missile",
 "obsoleteTech": "Advanced Ballistics",
 		"uniques": ["Nuclear weapon of Strength [1]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
-			"Blast radius [2]"],
+			"Blast radius [2]","Consumes [2] [Uranium]"],
 		"attackSound": "nuke"
 	},
 		{
@@ -94,11 +93,10 @@
 		"uniqueTo": "Russia",
 		"replaces": "Atomic Bomb",	
 		"requiredTech": "Nuclear Fission",
-		"requiredResource": "Uranium",
 		"upgradesTo": "Nuclear Missile",
 "obsoleteTech": "Advanced Ballistics",
 		"uniques": ["Nuclear weapon of Strength [2]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
-			"Blast radius [3]"],
+			"Blast radius [3]","Consumes [3] [Uranium]"],
 		"attackSound": "nuke"
 	},			
 
