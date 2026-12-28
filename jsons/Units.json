@@ -10,6 +10,7 @@
 			"Can build [Land] improvements on tiles"
 		],
 		"upgradesTo": "Automated Worker",
+		"obsoleteTech": "Autonomous Systems",
 		"cost": 70
 	},
 	{
@@ -839,6 +840,7 @@
 			"Can build [Land] improvements on tiles"
 		],
 		"cost": 5000,
+		"strength": 300,
 		"requiredTech": "Autonomous Systems"
 	},
 	//Spaceship parts
