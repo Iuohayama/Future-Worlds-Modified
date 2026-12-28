@@ -82,7 +82,26 @@
 		"uniques": ["Nuclear weapon of Strength [1]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
 			"Blast radius [2]"],
 		"attackSound": "nuke"
+	},
+		{
+		"name": "Tsar Bomba",
+		"unitType": "Atomic Bomber",
+		"movement": 1,
+		"strength": 300,
+		"rangedStrength": 300,
+		"range": 12,
+		"cost": 800,
+		"uniqueTo": "Russia",
+		"replaces": "Atomic Bomb",	
+		"requiredTech": "Nuclear Fission",
+		"requiredResource": "Uranium",
+		"upgradesTo": "Nuclear Missile",
+"obsoleteTech": "Advanced Ballistics",
+		"uniques": ["Nuclear weapon of Strength [2]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
+			"Blast radius [3]"],
+		"attackSound": "nuke"
 	},			
+
 		{
 		"name": "Modern Armor",
         	"unitType": "Armored",
