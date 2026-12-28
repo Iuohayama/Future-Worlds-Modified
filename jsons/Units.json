@@ -486,7 +486,7 @@
         	"movement": 18,
         	"strength": 4000,
         	"rangedStrength": 7000,
-        	"cost": 12000,
+        	"cost": 15000,
         	"requiredTech": "Terraforming",
 			"uniques": ["Can move after attacking","Withdraws before melee combat <with [60]% chance>"],
 			"requiredResource": "Nanomaterial",
@@ -559,16 +559,32 @@
 		{
         	"name": "Drone Fighter",
         	"unitType": "Fighter",
-        	"strength": 1100,
-        	"rangedStrength": 1100,
+        	"strength": 800,
+        	"rangedStrength": 800,
         	"range": 15,
         	"interceptRange": 15,
         	"cost": 10000,
 			"movement": 2,
         	"requiredTech": "Cognitive Technology",
+			"obsoleteTech": "Hyperstructures",
+			"upgradesTo": "Attack Fighter"
 			"requiredResource": "Nanomaterial",
         	"uniques": ["[100]% chance to intercept air attacks","[+150]% Strength <vs [Bomber] units>","[+150]% Strength <vs [Helicopter] units>"],
         	"attackSound": "jetgun"
+    	},
+	{
+        	"name": "Attack Fighter",
+        	"unitType": "Fighter",
+        	"strength": 5000,
+        	"rangedStrength": 5000,
+        	"range": 25,
+        	"interceptRange": 25,
+        	"cost": 26000,
+			"movement": 2,
+        	"requiredTech": "Hyperstructures",
+			"requiredResource": "Nanomaterial",
+        	"uniques": ["[100]% chance to intercept air attacks","[+150]% Strength <vs [Bomber] units>","[+150]% Strength <vs [Helicopter] units>"],
+        	"attackSound": "missile"
     	},
 	//Genoswarm for the Bio-titan
 		{
