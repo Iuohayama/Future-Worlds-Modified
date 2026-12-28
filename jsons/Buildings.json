@@ -6,8 +6,7 @@
 		"hurryCostModifier": 160,
 		"production": 40,
 		"specialistSlots": {"Engineer": 2},
-		"uniques": ["[+10 Gold] from every [E-Commerce Server]", "[+50]% Production when constructing [Robot Infantry] units [in this city]", "[+50]% Production when constructing [Automaton] units [in this city]",
-			"Only available <in cities without a [Genejack Facility]>","Only available <in cities without a [Biofactory]>","Only available <in cities without a [Biogenesis Pod]>"],
+		"uniques": ["[+10 Gold] from every [E-Commerce Server]", "[+50]% Production when constructing [Robot Infantry] units [in this city]", "[+50]% Production when constructing [Automaton] units [in this city]"],
 		"requiredBuilding": "Factory",
 		"requiredTech": "Distributed Computing"
 	},
@@ -16,8 +15,7 @@
 		"cost": 1500,
 		"hurryCostModifier": 160,
 		"specialistSlots": {"Scientist": 5},
-		"uniques": ["[+20 Food, +10 Gold] from [Fishing Boats] tiles [in this city]",
-			"Only available <in cities without a [Undersea Mining Platform]>"],
+		"uniques": ["[+20 Food, +10 Gold] from [Fishing Boats] tiles [in this city]"],
 		"requiredBuilding": "Lighthouse",
 		"requiredTech": "Cloning"
 	},
@@ -26,8 +24,7 @@
 		"cost": 2000,
 		"hurryCostModifier": 160,
 		"uniques": ["[+40 Food] from [Cattle] tiles [in this city]","[+40 Food] from [Sheep] tiles [in this city]",
-					"[+20 Production] from [Horses] tiles [in this city]","[50]% Food is carried over after population increases [in this city]",
-			    "Only available <in cities without a [Vertical Farm]>", "Only available <in cities without a [Mycoprotein Vats]>", "Only available <in cities without a [Orbital Habitat]>"],
+					"[+20 Production] from [Horses] tiles [in this city]","[50]% Food is carried over after population increases [in this city]"],
 		"requiredBuilding": "Genemod Lab",
 		"requiredTech": "Cloning"
 	},
@@ -61,8 +58,7 @@
 		"hurryCostModifier": 180,
 		"food" : 15,
 		"uniques": ["[+150]% Great Person generation [in this city]", "[+20 Food] from [Wheat] tiles [in this city]","[+20 Food] from [Deer] tiles [in this city]",
-					"[+20 Food] from [Bananas] tiles [in this city]","[+20 Food] from [Fish] tiles [in this city]",
-			    "Only available <in cities without a [Vertical Farm]>", "Only available <in cities without a [Mycoprotein Vats]>", "Only available <in cities without a [Orbital Habitat]>"],
+					"[+20 Food] from [Bananas] tiles [in this city]","[+20 Food] from [Fish] tiles [in this city]"],
 		"requiredBuilding": "Genemod Lab",
 		"requiredTech": "Genetic Manipulation"
 	},
@@ -94,8 +90,7 @@
 		"culture" : 6,
 		"happiness" : 5,
 		"specialistSlots": {"Scientist": 3},
-		"uniques": ["[+1 Happiness] from every [Colosseum] <in this city>","[+1 Happiness] from every [Theatre] <in this city>","[+1 Happiness] from every [Stadium] <in this city>",
-			    "Only available <in cities without a [Network Backbone]>", "Only available <in cities without a [Telepresence Hub]>", "Only available <in cities without a [AI Network]>"],
+		"uniques": ["[+1 Happiness] from every [Colosseum] <in this city>","[+1 Happiness] from every [Theatre] <in this city>","[+1 Happiness] from every [Stadium] <in this city>"],
 		"requiredBuilding": "Server Hub",
 		"requiredTech": "High-Energy Physics"
 	},
@@ -140,8 +135,7 @@
 		"hurryCostModifier": 160,
 		"food" : 60,
 		"happiness" : 2,
-		"uniques": ["[+50 Food] from [Hydroponics Dome] tiles [in this city]",
-			    "Only available <in cities without a [Cloning Lab]>", "Only available <in cities without a [Ecosanctuary]>", "Only available <in cities without a [Genemod Lab]>", "Only available <in cities without a [Transgenic Nursery]>"],
+		"uniques": ["[+50 Food] from [Hydroponics Dome] tiles [in this city]"],
 		"requiredBuilding": "Aqueduct",
 		"requiredTech": "Artificial Environments"
 	},
