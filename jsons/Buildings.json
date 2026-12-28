@@ -169,8 +169,7 @@
 		"name": "Ecosanctuary",
 		"cost": 3500,
 		"hurryCostModifier": 160,
-		"uniques": ["[+5 Happiness, +5 Culture] from [Nature Preserve] tiles [in this city]",
-			    "Only available <in cities without a [Vertical Farm]>", "Only available <in cities without a [Mycoprotein Vats]>", "Only available <in cities without a [Orbital Habitat]>"],
+		"uniques": ["[+5 Happiness, +5 Culture] from [Nature Preserve] tiles [in this city]"],
 		"requiredTech": "Ecotheory"
 	},
 	{
