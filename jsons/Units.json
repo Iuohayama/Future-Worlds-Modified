@@ -237,9 +237,27 @@
 		"requiredTech": "Advanced Ballistics",
 		"upgradesTo": "Guided Missile",
 		"uniques": ["Nuclear weapon of Strength [4]",
-		"Blast radius [2]",
+		"Blast radius [3]",
 		"Consumes [1] [Uranium]"
 		],	
+		"attackSound": "nuke"
+	},
+		{
+		"name": "Russian Nuclear Missile",
+		"unitType": "Missile",
+		"movement": 1,
+		"strength": 1200,
+		"rangedStrength": 1200,
+		"range": 50,
+		"cost": 2000,
+		"uniqueTo": "Russia",
+		"replaces": "Nuclear Missile",	
+		"requiredTech": "Advanced Ballistics",
+		"requiredResource": "Uranium",
+		"upgradesTo": "Orbital Strike",
+"obsoleteTech": "Nuclear Fusion",
+		"uniques": ["Nuclear weapon of Strength [8]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
+			"Blast radius [3]"],
 		"attackSound": "nuke"
 	},
 		{
