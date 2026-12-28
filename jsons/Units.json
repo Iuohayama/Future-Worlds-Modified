@@ -842,6 +842,7 @@
 		"cost": 5000,
 		"strength": 500,
 		"requiredTech": "Autonomous Systems"
+		"uniques": ["Can instantly construct a [Generator] improvement <[5] times> <after which this unit is consumed>","Can instantly construct a [Industrial Complex] improvement <[5] times> <after which this unit is consumed>","Can instantly construct a [Iuo] improvement <[5] times> <after which this unit is consumed>"]
 	},
 	//Spaceship parts
 		{
