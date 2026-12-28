@@ -275,7 +275,7 @@
         	"strength": 600,
         	"rangedStrength": 800,
         	"range": 4,
-        	"cost": 8000,
+        	"cost": 10000,
         	"requiredTech": "Distributed Computing",
 			"obsoleteTech": "Neural Interface",
 			"upgradesTo": "Autonomous Cruiser",
