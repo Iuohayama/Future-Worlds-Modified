@@ -166,7 +166,7 @@
         "startingSettlerCount": 3,
         "startingWorkerCount": 3,
         "startingMilitaryUnitCount": 5,
-        "startingMilitaryUnit": "Automation",
+        "startingMilitaryUnit": "Mechanized Infantry",
         "startingGold": 4000,
         "startingCulture": 1200,
         "settlerPopulation": 15,
