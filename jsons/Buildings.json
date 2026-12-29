@@ -244,11 +244,11 @@
 	},
 	{
 		"name": "Tidal Array",
-		"cost": 10000,
+		"cost": 20000,
 		"hurryCostModifier": 350,
-		"percentStatBonus": {"gold": 10},
-		"percentStatBonus": {"production": 10},
-		"gold": 25,
+		"percentStatBonus": {"gold": 20},
+		"percentStatBonus": {"production": 20},
+		"gold": 205,
 		"production": 5,
 		"uniques": ["[+30 Production, +30 Gold] from [Water resource] tiles [in this city]"],
 		"requiredBuilding": "Tidal Plant",
@@ -256,46 +256,46 @@
 	},	
 	{
 		"name": "Transgenic Nursery",
-		"cost": 10000,
+		"cost": 20000,
 		"hurryCostModifier": 400,
-		"uniques": ["[+50 Food] from [Forest] tiles [in this city]", "[+50 Production] from [Jungle] tiles [in this city]", "[+30 Food, +10 Production] from [Marsh] tiles [in this city]"],
+		"uniques": ["[+50 Food] from [Forest] tiles [in this city]", "[+300 Production] from [Jungle] tiles [in this city]", "[+30 Food, +40 Production] from [Marsh] tiles [in this city]"],
 		"requiredBuilding": "Cloning Lab",
 		"requiredTech": "Transgenics"
 	},
 	{
 		"name": "Cyberclinic",
-		"cost": 20000,
+		"cost": 40000,
 		"hurryCostModifier": 400,
-		"percentStatBonus": {"gold": 15},
+		"percentStatBonus": {"gold": 50},
 		"percentStatBonus": {"production": 30},
 		"requiredBuilding": "Research Lab",
 		"requiredTech": "Neural Interface"
 	},	
 	{
 		"name": "Drone Hive",
-		"cost": 20000,
+		"cost": 40000,
 		"hurryCostModifier": 320,
 		"production": 8,
 		"specialistSlots": {"Engineer": 1},
 		"cityStrength": 800,
         "cityHealth": 20,
-		"uniques": ["[+300 Production] from [Generator] tiles [in this city]","[+10]% Production when constructing [All] buildings [in this city]",
+		"uniques": ["[+600 Production] from [Generator] tiles [in this city]","[+30]% Production when constructing [All] buildings [in this city]",
 					"[+20]% Production when constructing [Robot Infantry] units [in this city]", "[+20]% Production when constructing [Automaton] units [in this city]"],
 		"requiredBuilding": "Autoplant",
 		"requiredTech": "Autonomous Systems"
 	},
 	{
 		"name": "Distribution Hub",
-		"cost": 23000,
+		"cost": 46000,
 		"hurryCostModifier": 400,
 		"specialistSlots": {"Engineer": 2},
-		"uniques": ["[+300 Production] per [4] population [in this city]", "[+400 Production] from [Industrial Complex] tiles [in this city]",  "Only available <in cities with a [Factory]>"],
+		"uniques": ["[+300 Production] per [4] population [in this city]", "[+600 Production] from [Industrial Complex] tiles [in this city]",  "Only available <in cities with a [Factory]>"],
 		"requiredBuilding": "Information Hub",
 		"requiredTech": "Nuclear Fusion"
 	},
 	{
 		"name": "Fusion Reactor",
-		"cost": 30000,
+		"cost": 60000,
 		"hurryCostModifier": 500,
 		"specialistSlots": {"Engineer": 2},
 		"percentStatBonus": {"production": 20},
@@ -313,7 +313,7 @@
 	},
 	{
 		"name": "Orbital Habitat",
-		"cost": 30000,
+		"cost": 60000,
 		"hurryCostModifier": 250,
 		"gold": 30,
 		"uniques": ["[+150 Food] from every specialist [in this city]", "Only available <in cities with a [Mycoprotein Vats]>"],
@@ -323,7 +323,7 @@
 
 	{
 		"name": "Biogenesis Pod",
-		"cost": 18000,
+		"cost": 36000,
 		"hurryCostModifier": 400,
 		"gold": 100,
 		// Land units gain Gengineered promotion
@@ -333,7 +333,7 @@
 	},
 	{
 		"name": "Bioenhancement Centre",
-		"cost": 18000,
+		"cost": 36000,
 		"hurryCostModifier": 340,
 		// Melee, Gun, Ranged, and Scout units receive the Biomod promotion
 		"uniques": ["[+100]% Production when constructing [Organic Infantry] units [in this city]", "[+100]% Production when constructing [Biotrooper] units [in this city]"],
@@ -342,17 +342,17 @@
 	},
 	{
 		"name": "Genejack Facility",
-		"cost": 21000,
+		"cost": 42000,
 		"hurryCostModifier": 340,
 		"gold": 20,
-		"uniques": ["[+100 Gold] from [Grassland] tiles [in this city]", "[+100 Gold] from [Plains] tiles [in this city]",
-			"[+10 Production] from [Desert] tiles [in this city]", "[+10 Production] from [Tundra] tiles [in this city]", "[+10 Production] from [Snow] tiles [in this city]", "Provides [2] [Nanomaterial]"],
+		"uniques": ["[+300 Gold] from [Grassland] tiles [in this city]", "[+300 Gold] from [Plains] tiles [in this city]",
+			"[+100 Production] from [Desert] tiles [in this city]", "[+100 Production] from [Tundra] tiles [in this city]", "[+100 Production] from [Snow] tiles [in this city]", "Provides [2] [Nanomaterial]"],
 		"requiredBuilding": "Biofactory",
 		"requiredTech": "Designer Lifeforms"
 	},
 	{
 		"name": "Telepresence Hub",
-		"cost": 50000,
+		"cost": 100000,
 		"hurryCostModifier": 400,
 		"production" : 12,
 		"uniques": ["[+100 Gold, +50 Production] from every [Cyberclinic]"],
@@ -361,11 +361,11 @@
 	},
 	{
 		"name": "AI Network",
-		"cost": 45000,
+		"cost": 90000,
 		"hurryCostModifier": 800,
 		"cityStrength": 2000,
 		"cityHealth": 30,
-		"science" : 1200,
+		"science" : 2000,
 		"culture" : 10,
 		"uniques": ["[+200 Science, +5 Culture] from every [AI Network]","[+20 Production, +20 Gold] from [Support Node] tiles [in this city]"],
 		"requiredBuilding": "Network Backbone",
@@ -373,7 +373,7 @@
 	},
 	{
 		"name": "Nanoforge",
-		"cost": 40000,
+		"cost": 80000,
 		"hurryCostModifier": 1000,
 		"specialistSlots": {"Engineer": 4},
 		"cityStrength": 3000,
@@ -385,16 +385,16 @@
 	},
 	{
 		"name": "Nucleonic Foundry",
-		"cost": 60000,
+		"cost": 120000,
 		"hurryCostModifier": 400,
-		"uniques": ["[+100 Production, +200 Gold] from [Aluminum] tiles [in this city]", "[+400 Production, +750 Gold] from [Uranium] tiles [in this city]", "Provides [12] [Nanomaterial]", "Consumes [2] [Uranium]"],
+		"uniques": ["[+100 Production, +500 Gold] from [Aluminum] tiles [in this city]", "[+400 Production, +750 Gold] from [Uranium] tiles [in this city]", "Provides [12] [Nanomaterial]", "Consumes [2] [Uranium]"],
 		"requiredBuilding": "Fusion Reactor",
 		"requiredTech": "Nanotechnology"
 	},
 
 	{
 		"name": "Birthing Pods",
-		"cost": 50000,
+		"cost": 100000,
 		"hurryCostModifier": 700,
 		"percentStatBonus": {"production": 25},
 		"percentStatBonus": {"gold": 25},
@@ -406,7 +406,7 @@
 	},
 	{
 		"name": "Brain Uploading Facility",
-		"cost": 50000,
+		"cost": 100000,
 		"hurryCostModifier": 700,
 		"uniques": ["[-25]% growth [in this city]", "[+50 Science, +50 Production, +50 Gold, +50 Culture, +50 Faith] per [4] population [in this city]"],
 		"requiredBuilding": "Cyberclinic",
@@ -414,7 +414,7 @@
 	},
 	{
 		"name": "Utility Fog Generator",
-		"cost": 100000,
+		"cost": 200000,
 		"hurryCostModifier": 700,
 		"production": 40,
 		"happiness": 2,
@@ -426,10 +426,10 @@
 	},
 	{
 		"name": "Metroplex Hub",
-		"cost": 40000,
+		"cost": 80000,
 		"hurryCostModifier": 320,
 		"specialistSlots": {"Merchant": 8},
-		"uniques": [ "[+40 Gold] per [4] population [in this city]", "[+40 Gold] from [Arcology] tiles [in this city]"],
+		"uniques": [ "[+3000 Gold] per [4] population [in this city]", "[+400 Gold] from [Arcology] tiles [in this city]"],
 		"requiredBuilding": "Distribution Hub",
 		"requiredTech": "Hyperstructures"
 	},
@@ -598,8 +598,8 @@
         "name": "Shimizu Mega City Pyramid",
         "isWonder": true,
 		"greatPersonPoints": { "Great Engineer": 300 },
-		"production": 500,
-		"gold": 1100,
+		"production": 1400,
+		"gold": 30000,
 		"science": 100,
 		"uniques": ["[+2 Happiness] from every [Autoplant]", "[+2 Happiness] from every [Drone Hive]", "[-100]% maintenance cost for [All] buildings [in this city]", "Must be next to [Coast]","Hyperstructure",
 			"Consumes [11] [Nanomaterial]", "Only available <in cities without a [Hyperstructure]>"],
@@ -610,7 +610,7 @@
         "name": "Sky City",
         "isWonder": true,
 		"greatPersonPoints": { "Great Engineer": 200 },
-		"uniques": ["[+500 Food, +300 Gold, +2 Happiness] from every [Vertical Farm]", "Gain a free [Vertical Farm] [in this city]", "Hyperstructure",
+		"uniques": ["[+500 Food, +3000 Gold, +2 Happiness] from every [Vertical Farm]", "Gain a free [Vertical Farm] [in this city]", "Hyperstructure",
 			"Consumes [10] [Nanomaterial]", "Only available <in cities without a [Hyperstructure]>"],
         "requiredTech": "Hyperstructures",
         "quote": ""
@@ -640,7 +640,7 @@
 		"name": "Central Command",
 		"cost": 4000,
 		"isNationalWonder": true,
-		"uniques": ["[+8 Culture] from every [Information Hub]", "[+40 Production] from every [Distribution Hub]", "[+200 Gold] from every [Metroplex Hub]",
+		"uniques": ["[+8 Culture] from every [Information Hub]", "[+40 Production] from every [Distribution Hub]", "[+500 Gold] from every [Metroplex Hub]",
 			"Only available <if [Information Hub] is constructed in all [non-[Puppeted]] cities>", "Only available <in [Capital] cities>", "Cost increases by [30] per owned city"],
 		"requiredTech": "Autonomous Systems"
 	},
@@ -660,7 +660,7 @@
 		"cost": 5000,
 		"isNationalWonder": true,
 		"specialistSlots": {"Scientist": 2},
-		"uniques": ["[+50 Science] from every [Research Module]", "[+100 Production] from every [Engineering Module]", "[+120 Production] from every [Fusion Reactor]", "[+120 Gold] from every [Comm Module]",
+		"uniques": ["[+500 Science] from every [Research Module]", "[+500 Production] from every [Engineering Module]", "[+1200 Production] from every [Fusion Reactor]", "[+1200 Gold] from every [Comm Module]",
 			"Consumes [3] [Nanomaterial]", "Only available <in cities with a [Space Station]>", "Consumes [2] [Nanomaterial]", "Cost increases by [30] per owned city"],
 		"requiredTech": "Energy Theory"
 	},
@@ -671,7 +671,7 @@
 		"science": 8,
 		"specialistSlots": {"Scientist": 5},
 		"uniques": ["Free [Great Scientist] appears", "[+50 Gold] from every [Academy]","[+50 Science] from every [Academy] <after discovering [Artificial Intelligence]>",
-			"[+1000 Gold] from every [Academy] <after discovering [Energy Theory]>", "Only available <if [Research Lab] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [30] per owned city"],
+			"[+10000 Gold] from every [Academy] <after discovering [Energy Theory]>", "Only available <if [Research Lab] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [30] per owned city"],
 		"requiredTech": "Particle Physics"
 	},	
 ]
