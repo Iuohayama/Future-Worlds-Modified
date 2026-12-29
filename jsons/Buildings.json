@@ -384,6 +384,20 @@
 		"requiredTech": "Nanotechnology"
 	},
 	{
+		"name": "Hyper-Nano-Forge",
+		"cost": 90000,
+		"hurryCostModifier": 900,
+		"specialistSlots": {"Engineer": 4},
+		"cityStrength": 4000,
+        "cityHealth": 30,
+		"uniques": ["[+25]% Production when constructing [Military] units [in this city]",
+		  "[+100]% Production when constructing [Giant Death Robot] units [in this city]"],
+		"uniqueTo": "China",
+		"replaces": "Nanoforge",
+		"requiredBuilding": "Autoplant",
+		"requiredTech": "Nanotechnology"
+	},
+	{
 		"name": "Nucleonic Foundry",
 		"cost": 120000,
 		"hurryCostModifier": 400,
