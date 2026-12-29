@@ -627,7 +627,7 @@
         	"interceptRange": 25,
         	"cost": 52000,
 			"movement": 2,
-        	"requiredTech": "Hyperstructures",
+        	"requiredTech": "Artificial Intelligence",
 			"requiredResource": "Nanomaterial",
         	"uniques": ["[100]% chance to intercept air attacks","[+150]% Strength <vs [Bomber] units>","[+150]% Strength <vs [Helicopter] units>"],
         	"attackSound": "missile"
@@ -693,6 +693,8 @@
         	"range": 25,
         	"cost": 4000,
         	"requiredTech": "Adamantium",
+		"obsoleteTech": "Hyperstructures",
+		"upgradesTo": "Planetary Missile",
 			"promotions": ["Evasion"],
         	"attackSound": "nuke"
     	},
@@ -733,8 +735,7 @@
 			"interceptRange": 20,
         	"cost": 210000,
         	"requiredTech": "Smart Materials",
-			"requiredResource": "Nanomaterial",
-        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [7] [Missile] units","Can carry [7] [Aircraft] units", "Withdraws before melee combat <with [80]% chance>"],
+        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [7] [Missile] units","Can carry [7] [Aircraft] units", "Withdraws before melee combat <with [80]% chance>","Consumes [3] [Nanomaterial","Consumes [1] [Uranium]"],
 			"promotions": ["Cover I", "Nanoswarm", "Command Nexus"],
         	"attackSound": "tankshot"
    	},
@@ -833,13 +834,25 @@
 		"attackSound": "missile"
 	},
 	{
+        	"name": "Planetary Missile",
+       		"unitType": "Missile",
+        	"strength": 170000,
+			"movement": 2,
+        	"rangedStrength": 170000,
+        	"range": 300,
+        	"cost": 30000,
+        	"requiredTech": "Hyperstructures",
+			"promotions": ["Evasion"],
+        	"attackSound": "nuke"
+	},
+	{
 		"name": "Automated Worker",
 		"unitType": "Civilian",
 		"movement": 25,
 		"uniques": [
 			"Can build [Land] improvements on tiles"
 		],
-		"cost": 10000,
+		"cost": 15000,
 		"strength": 500,
 		"requiredTech": "Autonomous Systems"
 		"uniques": ["Can instantly construct a [Generator] improvement <[5] times> <after which this unit is consumed>","Can instantly construct a [Industrial Complex] improvement <[5] times> <after which this unit is consumed>","Can instantly construct a [Arcology] improvement <[5] times> <after which this unit is consumed>","Can instantly construct a [Support Node] improvement <[5] times> <after which this unit is consumed>",			"Can instantly construct a [Genocentre] improvement <[5] times> <after which this unit is consumed>"]
