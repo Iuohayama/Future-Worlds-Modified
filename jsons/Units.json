@@ -668,7 +668,7 @@
         	"requiredTech": "Implants",
 			"upgradesTo": "Biodrone",
 			"obsoleteTech": "Terraforming",
-			"uniques": ["Can move after attacking","[+200]% strength <after discovering [Autonomous Systems]>"],
+			"uniques": ["Can move after attacking","[+100]% strength <after discovering [Autonomous Systems]>"],
 			"promotions": ["Indirect Fire","March"],
         	"attackSound": "jetgun"
     	},
