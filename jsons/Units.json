@@ -414,7 +414,6 @@
 		"strength": 200,
 		"cost": 750,
 		"requiredTech": "Globalization",
-		"upgradesTo": "Automation",
 		"obsoleteTech": "Autonomous Systems",
 		"uniques": ["May enter foreign tiles without open borders"],
 		"promotions": ["Amphibious"],
