@@ -177,10 +177,10 @@
 	{
 		"name": "Network Backbone",
 		"cost": 2500,
-		"science" : 2,
+		"science" : 40,
 		"culture" : 2,
 		"hurryCostModifier": 160,
-		"uniques": ["[+10 Science] from every [Research Server]", "[+10 Gold] from every [Communications Array]", "[+10 Culture] from every [Entertainment Server]"],
+		"uniques": ["[+240 Science] from every [Research Server]", "[+10 Gold] from every [Communications Array]", "[+10 Culture] from every [Entertainment Server]"],
 		"requiredBuilding": "Server Hub",
 		"requiredTech": "Cognitive Technology"
 	},
