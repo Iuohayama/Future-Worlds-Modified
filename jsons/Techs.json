@@ -174,6 +174,7 @@
 				{
                 		"name": "Orbital Development",
                 		"row": 9,
+						"uniques": ["[+30] Sight <for [all] units>"],
                 		"prerequisites": ["High-Energy Physics", "Artificial Environments"],
                 		"quote": "'We are all in the gutter, but some of us are looking at the stars.' - Oscar Wilde" 
             		}
@@ -202,7 +203,7 @@
 				{
                 		"name": "Autonomous Systems",
                 		"row": 6,
-						"uniques": ["[+2] Movement <for [Embarked] units>"],
+						"uniques": ["[+2] Movement <for [Embarked] units>","[+50]% Strength <for [all] units>"],
                 		"prerequisites": ["Cognitive Technology"],
                 		"quote": "'We can only see a short distance ahead, but we can see plenty there that needs to be done.' - Alan Turing" 
             		},
@@ -263,7 +264,7 @@
 				{
                 		"name": "Adamantium",
                 		"row": 9,
-						"uniques": ["[+1] Movement <for [Embarked] units>"],
+						"uniques": ["[+1] Movement <for [Embarked] units>","[+100]% Strength <for [all] units>"],
                 		"prerequisites": ["Nuclear Fusion","Autonomous Systems"],
                 		"quote": "'We are as indestructible as we believe ourselves to be.' - John Green" 
             		}
