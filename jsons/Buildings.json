@@ -447,7 +447,7 @@
         "name": "Helios Microwave Power Satellite",
         "isWonder": true,
 		"greatPersonPoints": {"Great Engineer": 40}, //Damages units next to cities switch a Solar Plant
-		"uniques": ["[+20 Gold, +20 Production] from [Desert] tiles [in this city]", "[+100]% Yield from every [Solar Plant]", "Gain a free [Solar Plant] [in this city]", "Must be next to [Desert]"],
+		"uniques": ["[+20 Gold, +20 Production] from [Desert] tiles [in this city]", "[+50]% Yield from every [Solar Plant]", "Gain a free [Solar Plant] [in this city]", "Must be next to [Desert]"],
         "requiredTech": "High-Energy Physics",
         "quote": ""
 	},
