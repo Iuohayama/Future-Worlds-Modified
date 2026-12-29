@@ -106,8 +106,8 @@
 		"requiredTech": "Nuclear Fission",
 		"upgradesTo": "Nuclear Missile",
 "obsoleteTech": "Advanced Ballistics",
-		"uniques": ["Nuclear weapon of Strength [2]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
-			"Blast radius [3]","Consumes [3] [Uranium]"],
+		"uniques": ["Nuclear weapon of Strength [4]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
+			"Blast radius [4]","Consumes [3] [Uranium]"],
 		"attackSound": "nuke"
 	},			
 
