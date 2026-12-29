@@ -17,7 +17,7 @@
 		"turnsToBuild": 7,
 		"techRequired": "Mobile Tactics",
 		"uniques": ["[+30 Science] <after discovering [Distributed Computing]>", "[+2 Science] <after adopting [Free Thought]>",
-			"[+1 Culture] <after discovering [Memetics]>", "Only available <with [0] to [0] neighboring [Communications Array] tiles>",
+			"[+2 Culture] <after discovering [Memetics]>", "Only available <with [0] to [0] neighboring [Communications Array] tiles>",
 			"Pillaging this improvement yields approximately [+50 Gold]"],
 		"shortcutKey": "C"
 	},
@@ -40,7 +40,7 @@
     	"production": 40,
 		"turnsToBuild": 7,
 		"techRequired": "Nanomaterials",
-		"uniques": ["[+5000 Gold] <after discovering [Nanotechnology]>", "[+30 Gold] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+200 Gold]"],
+		"uniques": ["[+5950 Gold] <after discovering [Nanotechnology]>", "[+30 Gold] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+200 Gold]"],
 		"shortcutKey": "G"
 	},
   {
@@ -70,7 +70,7 @@
   {
 		"name": "Industrial Complex",
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh"],
-    	"production": 140,
+    	"production": 540,
 		"turnsToBuild": 7,
 		"techRequired": "Artificial Environments",
 		"uniques": [ "[+70 Gold, +140 Production] <after discovering [Microscale Engineering]>","[+1800 Gold, +1500 Production] <after discovering [Autonomous Systems]>","[+100 Gold, +1500 Production] <after discovering [Nuclear Fusion]>", "Pillaging this improvement yields approximately [+500 Gold]"],
@@ -89,13 +89,13 @@
   {
 		"name": "Support Node",
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh"],
-		"production": 300,
-    	"gold": 70,
+		"production": 1000,
+    	"gold": 140,
 		"turnsToBuild": 14,
 		"techRequired": "Autonomous Systems",
     //Units heal Ten HP when healing next to it
-		"uniques": ["[+50 Gold, +100 Production] for each adjacent [City center]", "[+10 Production] from [Hill] tiles", "[+1 Science] <after adopting [Free Thought]>", "[+80 Gold] <after adopting [Commerce]>",
-			"Gives a defensive bonus of [50]%", "Only available <with [0] to [0] neighboring [Support Node] tiles>", "Pillaging this improvement yields approximately [+40 Gold]"],
+		"uniques": ["[+50 Gold, +3000 Production] for each adjacent [City center]", "[+10 Production] from [Hill] tiles", "[+50 Science] <after adopting [Free Thought]>", "[+200 Gold] <after adopting [Commerce]>",
+			"Gives a defensive bonus of [50]%", "Only available <with [0] to [0] neighboring [Support Node] tiles>", "Pillaging this improvement yields approximately [+400 Gold]"],
 		"shortcutKey": "S"
 	},
 ]
