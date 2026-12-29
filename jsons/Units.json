@@ -204,8 +204,7 @@
         	"requiredTech": "Electronics",
 		"upgradesTo": "Supercarrier",
         	"obsoleteTech": "Robotics",
-			"uniques": ["[+50]% strength <after discovering [Radar]>"],
-        	"uniques": ["Cannot attack","Can carry [2] [Aircraft] units"]
+        	"uniques": ["Cannot attack","Can carry [2] [Aircraft] units","[+50]% strength <after discovering [Radar]>"],
     },
 		{
         	"name": "Jet Fighter",
