@@ -257,7 +257,7 @@
 				{
                 		"name": "Nanotechnology",
                 		"row": 7,
-						"uniques": ["[+2] Movement <for [Embarked] units>"],
+						"uniques": ["[+2] Movement <for [Embarked] units>","[+100]% Strength <for [all] units>"],
                 		"prerequisites": ["Autonomous Systems", "Microscale Engineering"],
                 		"quote": "'The impact of nanotechnology is expected to exceed the impact the electronics revolution has had on our lives. - Richard Schwartz" 
             		},
@@ -300,6 +300,7 @@
                 		"name": "Smart Materials",
                 		"row": 6,
                 		"prerequisites": ["Autonomous Systems","Artificial Intelligence"],
+						"uniques": ["[+200]% Strength <for [all] units>"],
                 		"quote": "'For a smart material to be able to send out a more complex signal it needs to be nonlinear. If you hit a tuning fork twice as hard it will ring twice as loud but still at the same frequency. That's a linear response. If you hit a person twice as hard they're unlikely just to shout twice as loud. That property lets you learn more about the person than the tuning fork.' - Neil Gershenfeld" 
             		},
 				{
