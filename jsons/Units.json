@@ -415,7 +415,7 @@
 		"cost": 750,
 		"requiredTech": "Globalization",
 		"obsoleteTech": "Autonomous Systems",
-		"uniques": ["May enter foreign tiles without open borders"],
+		"uniques": ["May enter foreign tiles without open borders","[+100]% Strength <when [Embarked]>"],
 		"promotions": ["Amphibious"],
 		"attackSound": "machinegun"
 	},
