@@ -483,6 +483,7 @@
 		"requiredTech": "Cognitive Technology",
 		"upgradesTo": "Robot Infantry",
 		"obsoleteTech": "Artificial Intelligence",
+		"uniques": ["[+100]% strength <after discovering [Autonomous Systems]>"]
 		"requiredResource": "Aluminum",	
 		"promotions": ["Battle Network"],
 		"attackSound": "machinegun"
@@ -735,7 +736,7 @@
 			"interceptRange": 20,
         	"cost": 210000,
         	"requiredTech": "Smart Materials",
-        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [7] [Missile] units","Can carry [7] [Aircraft] units", "Withdraws before melee combat <with [80]% chance>","Consumes [3] [Nanomaterial","Consumes [1] [Uranium]"],
+        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [7] [Missile] units","Can carry [7] [Aircraft] units", "Withdraws before melee combat <with [80]% chance>","Consumes [5] [Nanomaterial]"],
 			"promotions": ["Cover I", "Nanoswarm", "Command Nexus"],
         	"attackSound": "tankshot"
    	},
