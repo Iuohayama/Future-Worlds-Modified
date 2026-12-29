@@ -335,13 +335,14 @@
                 		"name": "Computronium",
                 		"row": 3,
                 		"prerequisites": ["Digital Society", "Smart Materials"],
+					"uniques": ["[+50]% Strength <for [all] units>"],
                 		"quote": "'AI has by now succeeded in doing essentially everything that requires ‘thinking’ but has failed to do most of what people and animals do ‘without thinking’—that, somehow, is much harder!' - Donald Knuth" 
             		},
 				{
                 		"name": "Space Colonization",
                 		"row": 10,
                 		"prerequisites": ["Energy Theory", "Hyperstructures"],
-					"uniques": ["[+50]% Gold <in [all] cities>","[+50]% Growth <in [all] cities>"],
+					"uniques": ["[+50]% Gold <in [all] cities>","[+50]% Growth <in [all] cities>","[+50]% Strength <for [all] units>"],
                 		"quote": "'In bewilderment then he almost stopped - /nIn what cold clockwork of the stars and the nations /nWas he the hand pointing that second?' Ted Hughes, Bayonet Charge" 
             		}
         	]
