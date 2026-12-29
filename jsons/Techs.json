@@ -184,8 +184,8 @@
         	"columnNumber": 19,
         	"era": "Future era",
         	"techCost": 138000,
-       		"buildingCost": 1000,
-        	"wonderCost": 10000,
+       		"buildingCost": 4000,
+        	"wonderCost": 40000,
         	"techs": [
             			{
                 		"name": "Transgenics",
@@ -223,9 +223,9 @@
 	{
         	"columnNumber": 20,
         	"era": "Future era",
-        	"techCost": 240000,
-       		"buildingCost": 4000,
-        	"wonderCost": 50000,
+        	"techCost": 480000,
+       		"buildingCost": 8000,
+        	"wonderCost": 100000,
         	"techs": [
             			{
                 		"name": "Designer Lifeforms",
@@ -269,9 +269,9 @@
 	{
         	"columnNumber": 21,
         	"era": "Future era",
-        	"techCost": 420000,
-       		"buildingCost": 7000,
-        	"wonderCost": 100000,
+        	"techCost": 840000,
+       		"buildingCost": 14000,
+        	"wonderCost": 300000,
         	"techs": [
             			{
                 		"name": "Terraforming",
@@ -315,9 +315,9 @@
 	{
         	"columnNumber": 22,
         	"era": "Future era",
-        	"techCost": 900000,
-       		"buildingCost": 10000,
-        	"wonderCost": 150000,
+        	"techCost": 1800000,
+       		"buildingCost": 20000,
+        	"wonderCost": 300000,
         	"techs": [
             			{
                 		"name": "Homo Superior",
@@ -343,9 +343,9 @@
 	{
         	"columnNumber": 23,
         	"era": "Future era",
-        	"techCost": 1800000,
-        	"buildingCost": 12000,
-       		"wonderCost": 300000,
+        	"techCost": 3600000,
+        	"buildingCost": 24000,
+       		"wonderCost": 600000,
         		"techs": [
             			{
                 		"name": "Future Tech",
