@@ -392,8 +392,8 @@
         "cityHealth": 30,
 		"uniques": ["[+25]% Production when constructing [Military] units [in this city]",
 		  "[+100]% Production when constructing [Giant Death Robot] units [in this city]"],
-		"uniqueTo": "China",
-		"replaces": "Nanoforge",
+		"uniqueTo" : "China",
+		"replaces" : "Nanoforge",
 		"requiredBuilding": "Autoplant",
 		"requiredTech": "Nanotechnology"
 	},
