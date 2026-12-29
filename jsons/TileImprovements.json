@@ -6,17 +6,17 @@
     	"gold": 25,
 		"turnsToBuild": 14,
 		"techRequired": "Arcologies",
-		"uniques": ["[+50 Gold, +500 Food] for each adjacent [City center]", "[+30 Gold] from [Coastal] tiles", "Gives a defensive bonus of [100]%", "Only available <with [0] to [0] neighboring [Arcology] tiles>",
-			"Pillaging this improvement yields approximately [+500 Gold]"],
+		"uniques": ["[+150 Gold, +500 Food] for each adjacent [City center]", "[+60 Gold] from [Coastal] tiles", "Gives a defensive bonus of [100]%", "Only available <with [0] to [0] neighboring [Arcology] tiles>",
+			"Pillaging this improvement yields approximately [+1000 Gold]"],
 		"shortcutKey": "A"
 	},
   {
 		"name": "Communications Array",
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh"],
-    	"gold": 10,
+    	"gold": 25,
 		"turnsToBuild": 7,
 		"techRequired": "Mobile Tactics",
-		"uniques": ["[+3 Science] <after discovering [Distributed Computing]>", "[+2 Science] <after adopting [Free Thought]>",
+		"uniques": ["[+30 Science] <after discovering [Distributed Computing]>", "[+2 Science] <after adopting [Free Thought]>",
 			"[+1 Culture] <after discovering [Memetics]>", "Only available <with [0] to [0] neighboring [Communications Array] tiles>",
 			"Pillaging this improvement yields approximately [+50 Gold]"],
 		"shortcutKey": "C"
@@ -29,7 +29,7 @@
     	"food": 50,
 		"turnsToBuild": 7,
 		"techRequired": "Memetics",
-		"uniques": ["[+10 Food] <after discovering [Biomodification]>", "[+2 Culture] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+50 Gold]"],
+		"uniques": ["[+100 Food] <after discovering [Biomodification]>", "[+2 Culture] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+50 Gold]"],
 		"shortcutKey": "E"
 	},
   //Fungal Growth
@@ -40,18 +40,18 @@
     	"production": 40,
 		"turnsToBuild": 7,
 		"techRequired": "Nanomaterials",
-		"uniques": ["[+100 Gold] <after discovering [Nanotechnology]>", "[+30 Gold] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+200 Gold]"],
+		"uniques": ["[+5000 Gold] <after discovering [Nanotechnology]>", "[+30 Gold] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+200 Gold]"],
 		"shortcutKey": "G"
 	},
   {
 		"name": "Genocentre",
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh"],
-    	"gold": 50,
-    	"production": 5,
+    	"gold": 500,
+    	"production": 50,
     	"food": 170,
 		"turnsToBuild": 14,
 		"techRequired": "Transgenics",
-		"uniques": [ "[+20 Production] from [Horses] tiles", "[+20 Production] from [Cattle] tiles", "[+50 Food] from [Sheep] tiles", "[+50 Food] from [Wheat] tiles", "Gives a defensive bonus of [100]%",
+		"uniques": [ "[+4000 Production] from [Horses] tiles", "[+4000 Production] from [Cattle] tiles", "[+500 Food] from [Sheep] tiles", "[+500 Food] from [Wheat] tiles", "Gives a defensive bonus of [100]%",
 			"Improves [Horses] resource in this tile", "Improves [Cattle] resource in this tile", "Improves [Wheat] resource in this tile", "Improves [Sheep] resource in this tile",
 			"Only available <with [0] to [0] neighboring [Genocentre] tiles>", "Pillaging this improvement yields approximately [+200 Gold]"],
 		"shortcutKey": "G"
@@ -63,17 +63,17 @@
     	"food": 35,
 		"turnsToBuild": 7,
 		"techRequired": "Artificial Environments",
-		"uniques": [ "[+300 Gold] <after discovering [Arcologies]>", "[+10 Food] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+200 Gold]"],
+		"uniques": [ "[+3000 Gold] <after discovering [Arcologies]>", "[+10 Food] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+200 Gold]"],
 		"shortcutKey": "H"
 	},
 	//High-Energy Research Centre
   {
 		"name": "Industrial Complex",
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh"],
-    	"production": 70,
+    	"production": 140,
 		"turnsToBuild": 7,
 		"techRequired": "Artificial Environments",
-		"uniques": [ "[+70 Gold, +100 Production] <after discovering [Microscale Engineering]>", "Pillaging this improvement yields approximately [+200 Gold]"],
+		"uniques": [ "[+70 Gold, +140 Production] <after discovering [Microscale Engineering]>","[+1800 Gold, +1500 Production] <after discovering [Autonomous Systems]>","[+100 Gold, +1500 Production] <after discovering [Nuclear Fusion]>", "Pillaging this improvement yields approximately [+500 Gold]"],
 		"shortcutKey": "I"
 	},
    {
