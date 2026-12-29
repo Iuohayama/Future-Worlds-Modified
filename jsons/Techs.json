@@ -143,7 +143,7 @@
 	{
         	"columnNumber": 18,
         	"era": "Future era",
-        	"techCost": 17000,
+        	"techCost": 24000,
        		"buildingCost": 1000,
         	"wonderCost": 7500,
         	"techs": [
@@ -183,7 +183,7 @@
 	{
         	"columnNumber": 19,
         	"era": "Future era",
-        	"techCost": 138000,
+        	"techCost": 238000,
        		"buildingCost": 4000,
         	"wonderCost": 40000,
         	"techs": [
@@ -223,7 +223,7 @@
 	{
         	"columnNumber": 20,
         	"era": "Future era",
-        	"techCost": 480000,
+        	"techCost": 960000,
        		"buildingCost": 8000,
         	"wonderCost": 100000,
         	"techs": [
@@ -269,7 +269,7 @@
 	{
         	"columnNumber": 21,
         	"era": "Future era",
-        	"techCost": 840000,
+        	"techCost": 1500000,
        		"buildingCost": 14000,
         	"wonderCost": 300000,
         	"techs": [
@@ -315,7 +315,7 @@
 	{
         	"columnNumber": 22,
         	"era": "Future era",
-        	"techCost": 1800000,
+        	"techCost": 3000000,
        		"buildingCost": 20000,
         	"wonderCost": 300000,
         	"techs": [
@@ -343,7 +343,7 @@
 	{
         	"columnNumber": 23,
         	"era": "Future era",
-        	"techCost": 3600000,
+        	"techCost": 4000000,
         	"buildingCost": 24000,
        		"wonderCost": 600000,
         		"techs": [
