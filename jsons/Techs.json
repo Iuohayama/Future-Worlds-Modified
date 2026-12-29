@@ -230,25 +230,25 @@
             			{
                 		"name": "Designer Lifeforms",
                 		"row": 1,
-                		"prerequisites": ["Transgenics"],
+                		"prerequisites": ["Transgenics","Autonomous Systems"],
                 		"quote": "'Yeah, yeah, but your scientists were so preoccupied with whether or not they could that they didn't stop to think if they should.' - Dr Ian Malcom, Jurassic Park"
             		},
 				{
                 		"name": "Biomodification",
                 		"row": 3,
-                		"prerequisites": ["Transgenics", "Implants"],
+                		"prerequisites": ["Transgenics", "Implants","Autonomous Systems"],
                 		"quote": "'If it could be demonstrated that any complex organ existed, which could not possibly have been formed by numerous, successive, slight modifications, my theory would absolutely break down. But I can find no such case.' - Charles Darwin" 
             		},
 				{
                 		"name": "Cybernetics",
                 		"row": 4,
-                		"prerequisites": ["Neural Interface"],
+                		"prerequisites": ["Neural Interface","Autonomous Systems"],
                 		"quote": "'It would be possible to describe everything scientifically, but it would make no sense; it would be without meaning, as if you described a Beethoven symphony as a variation of wave pressure.' - Albert Einstein" 
             		},
 				{
                 		"name": "Artificial Intelligence",
                 		"row": 5,
-                		"prerequisites": ["Autonomous Systems"],
+                		"prerequisites": ["Autonomous Systems","Neural Interface"],
                 		"quote": "'I love mankind ... it's people I can't stand!!' - Charles M. Schulz" 
             		},
 				{
@@ -260,7 +260,7 @@
 				{
                 		"name": "Adamantium",
                 		"row": 9,
-                		"prerequisites": ["Nuclear Fusion"],
+                		"prerequisites": ["Nuclear Fusion","Autonomous Systems"],
                 		"quote": "'We are as indestructible as we believe ourselves to be.' - John Green" 
             		}
         	]
@@ -294,7 +294,7 @@
 				{
                 		"name": "Smart Materials",
                 		"row": 6,
-                		"prerequisites": ["Autonomous Systems"],
+                		"prerequisites": ["Autonomous Systems","Artificial Intelligence"],
                 		"quote": "'For a smart material to be able to send out a more complex signal it needs to be nonlinear. If you hit a tuning fork twice as hard it will ring twice as loud but still at the same frequency. That's a linear response. If you hit a person twice as hard they're unlikely just to shout twice as loud. That property lets you learn more about the person than the tuning fork.' - Neil Gershenfeld" 
             		},
 				{
