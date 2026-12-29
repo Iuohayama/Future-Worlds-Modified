@@ -341,7 +341,7 @@
                 		"name": "Space Colonization",
                 		"row": 10,
                 		"prerequisites": ["Energy Theory", "Hyperstructures"],
-					"uniques": ["[+50]% Gold <in [all] cities>"],
+					"uniques": ["[+50]% [Gold] <in [all] cities>"],
                 		"quote": "'In bewilderment then he almost stopped - /nIn what cold clockwork of the stars and the nations /nWas he the hand pointing that second?' Ted Hughes, Bayonet Charge" 
             		}
         	]
