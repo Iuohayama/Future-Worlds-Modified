@@ -215,7 +215,7 @@
 				{
                 		"name": "Nuclear Fusion",
                 		"row": 8,
-						"uniques": ["[+2] Movement <for [Embarked] units>"],
+						"uniques": ["[+1] Movement <for [All] units>"],
                 		"prerequisites": ["Microscale Engineering","Orbital Development"],
                 		"quote": "'The release of atomic energy has not created a new problem. It has merely made more urgent the necessity of solving an existing one.' - Albert Einstein" 
             		},
@@ -269,7 +269,7 @@
 				{
                 		"name": "Adamantium",
                 		"row": 9,
-						"uniques": ["[+1] Movement <for [Embarked] units>","[+100]% Strength <for [all] units>"],
+						"uniques": ["[+100]% Strength <for [all] units>"],
                 		"prerequisites": ["Nuclear Fusion","Autonomous Systems"],
                 		"quote": "'We are as indestructible as we believe ourselves to be.' - John Green" 
             		},
@@ -304,19 +304,20 @@
                 		"name": "Smart Materials",
                 		"row": 6,
                 		"prerequisites": ["Autonomous Systems","Artificial Intelligence"],
-						"uniques": ["[+200]% Strength <for [all] units>"],
+						"uniques": ["[+100]% Strength <for [all] units>"],
                 		"quote": "'For a smart material to be able to send out a more complex signal it needs to be nonlinear. If you hit a tuning fork twice as hard it will ring twice as loud but still at the same frequency. That's a linear response. If you hit a person twice as hard they're unlikely just to shout twice as loud. That property lets you learn more about the person than the tuning fork.' - Neil Gershenfeld" 
             		},
 				{
                 		"name": "Energy Theory",
                 		"row": 8,
                 		"prerequisites": ["Artificial Intelligence", "Nanotechnology"],
+						"uniques": ["[+200]% Strength <for [all] units>"],
                 		"quote": "'Instead of worrying about what you cannot control, shift your energy to what you can create.' - Roy T. Bennett" 
             		},
 				{
                 		"name": "Hyperstructures",
                 		"row": 10,
-                		"prerequisites": ["Adamantium", "Arcologies"],
+                		"prerequisites": ["Nanotechnology", "Arcologies"],
                 		"quote": "'The struggle itself towards the heights is enough to fill a man's heart.' - Albert Camus" 
             		}
         	]
