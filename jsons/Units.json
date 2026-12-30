@@ -838,10 +838,21 @@
 		"upgradesTo": "Null-Inertia Craft",	
 		"uniques": ["May Paradrop to [Land] tiles up to [80] tiles away","No movement cost to pillage","[1] additional attacks per turn"],
 		"attackSound": "machinegun"
+		},
+	,
+		{
+		"name": "Null-Inertia Craft",
+		"unitType": "Gunpowder",
+		"movement": 44,
+		"strength": 20000,
+		"cost": 250000,
+		"requiredResource": "Nanomaterial",
+		"requiredTech": "Energy Theory",	
+		"uniques": ["Withdraws before melee combat <with [93]% chance>","[10] additional attacks per turn"]
 		},							
 	{
 		"name": "Orbital Strike",
-		"unitType": "Missile",
+		"unitType": "Orbital",
 		"movement": 1,
 		"strength": 30000,
 		"rangedStrength": 30000,
@@ -858,7 +869,7 @@
 	},
 	{
 		"name": "Relativistic Kinetic Impacter",
-		"unitType": "Missile",
+		"unitType": "Orbital",
 		"movement": 1,
 		"strength": 60000,
 		"rangedStrength": 60000,
