@@ -80,7 +80,7 @@
 				"name": "The Internet",
 				"row": 4,
 				"prerequisites": ["Mobile Tactics","Robotics"],
-				"uniques": "[-300]% enemy spy effectiveness [in all cities]","[+300]% spy effectiveness"],
+				"uniques": ["[-300]% enemy spy effectiveness [in all cities]","[+300]% spy effectiveness"],
 				"quote": "'The Internet is becoming the town square for the global village of tomorrow' - Bill Gates"
 			},
      				{
