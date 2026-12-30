@@ -106,7 +106,7 @@
 		"requiredTech": "Nuclear Fission",
 		"upgradesTo": "Nuclear Missile",
 "obsoleteTech": "Advanced Ballistics",
-		"uniques": ["Nuclear weapon of Strength [4]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
+		"uniques": ["Nuclear weapon of Strength [10]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
 			"Blast radius [4]","Consumes [3] [Uranium]"],
 		"attackSound": "nuke"
 	},			
@@ -247,7 +247,7 @@
 		"cost": 2000,
 		"requiredTech": "Advanced Ballistics",
 		"upgradesTo": "Guided Missile",
-		"uniques": ["Nuclear weapon of Strength [4]",
+		"uniques": ["Nuclear weapon of Strength [8]",
 		"Blast radius [3]",
 		"Consumes [1] [Uranium]"
 		],	
@@ -267,7 +267,7 @@
 		"requiredResource": "Uranium",
 		"upgradesTo": "Orbital Strike",
 "obsoleteTech": "Nuclear Fusion",
-		"uniques": ["Nuclear weapon of Strength [8]", "Self-destructs when attacking",
+		"uniques": ["Nuclear weapon of Strength [20]", "Self-destructs when attacking",
 			"Blast radius [3]"],
 		"attackSound": "nuke"
 	},
@@ -829,7 +829,7 @@
 		"range": 150,
 		"cost": 168000,
 		"requiredTech": "Nuclear Fusion",
-		"uniques": ["Nuclear weapon of Strength [40]",
+		"uniques": ["Nuclear weapon of Strength [120]",
 		"Blast radius [4]",
 		"Consumes [4] [Aluminum]"
 		],	
@@ -856,11 +856,11 @@
 		],
 		"cost": 15000,
 		"requiredTech": "Autonomous Systems",
-		"uniques": ["Can instantly construct a [Generator] improvement <[5] times> <after which this unit is consumed>",
-			"Can instantly construct a [Industrial Complex] improvement <[5] times> <after which this unit is consumed>",
-			"Can instantly construct a [Arcology] improvement <[5] times> <after which this unit is consumed>",
-			"Can instantly construct a [Support Node] improvement <[5] times> <after which this unit is consumed>",
-			"Can instantly construct a [Genocentre] improvement <[5] times> <after which this unit is consumed>","Can build [all] improvements at a [+1000]% rate",
+		"uniques": ["Can instantly construct a [Generator] improvement <[1] times> <after which this unit is consumed>",
+			"Can instantly construct a [Industrial Complex] improvement <[1] times> <after which this unit is consumed>",
+			"Can instantly construct a [Arcology] improvement <[1] times> <after which this unit is consumed>",
+			"Can instantly construct a [Support Node] improvement <[1] times> <after which this unit is consumed>",
+			"Can instantly construct a [Genocentre] improvement <[1] times> <after which this unit is consumed>","Can build [all] improvements at a [+1000]% rate",
 		]
 	},
 	//Spaceship parts
