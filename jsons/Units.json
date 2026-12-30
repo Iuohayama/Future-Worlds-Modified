@@ -551,7 +551,7 @@
 		"replaces": "Robot Infantry"
 	},
 		{
-        	"name": "Gray-Matter Swarn",
+        	"name": "Gray-Matter Swarm",
         	"unitType": "Nano-Ranged",
         	"range": 3,
         	"movement": 44,
@@ -560,6 +560,19 @@
         	"cost": 100000,
         	"requiredTech": "Smart Materials",
 			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[5] additional attacks per turn"],
+			"requiredResource": "Nanomaterial",
+			"promotions": ["Indirect Fire","Inertialess Gravity","Casual Telemetry"],
+    	},
+	{
+        	"name": "Coherent-Horizon Array",
+        	"unitType": "Nano-Ranged",
+        	"range": 10,
+        	"movement": 44,
+        	"strength": 80000,
+        	"rangedStrength": 140000,
+        	"cost": 400000,
+        	"requiredTech": "Energy Theory",
+			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[1] additional attacks per turn","Must set up to ranged attack"],
 			"requiredResource": "Nanomaterial",
 			"promotions": ["Indirect Fire","Inertialess Gravity","Casual Telemetry"],
     	},
@@ -675,7 +688,7 @@
         	"cost": 400000,
         	"requiredTech": "Adamantium",
 		"obsoleteTech": "Energy Theory",
-			"upgradesTo": "Null-Inertia Craft",
+			"upgradesTo": "Coherent-Horizon Array",
        	 	"uniques": ["Can move after attacking","No defensive terrain bonus","Consumes [5] [Nanomaterial]", "Consumes [1] [Uranium]","[1] additional attacks per turn"],
         	"attackSound": "gdrAttack"
     },
