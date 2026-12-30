@@ -709,7 +709,7 @@
         	"range": 25,
         	"cost": 4000,
         	"requiredTech": "Adamantium",
-		"upgradesTo": "Planetary Missile I",
+			"obsoleteTech": "Energy Theory",
 			"promotions": ["Evasion"],
         	"attackSound": "missile"
     	},
@@ -876,7 +876,7 @@
 		"uniques": [
 			"Can build [Land] improvements on tiles"
 		],
-		"cost": 20000,
+		"cost": 21000,
 		"requiredTech": "Autonomous Systems",
 		"uniques": ["Can instantly construct a [Generator] improvement <[1] times> <after which this unit is consumed>",
 			"Can instantly construct a [Industrial Complex] improvement <[1] times> <after which this unit is consumed>",
