@@ -740,20 +740,18 @@
 		"obsoleteTech": "Energy Theory",
 		"requiredResource": "Nanomaterial",
 		"uniques": ["Ignores terrain cost", "Withdraws before melee combat <with [70]% chance>"],
-		"promotions": ["March", "Nanoswarm"],
-		"attackSound": "machinegun"
+		"promotions": ["March", "Nanoswarm"]
 	},
 		{
         	"name": "Nexus",
         	"unitType": "Helicopter",
         	"movement": 40,
-        	"strength": 5000,
+        	"strength": 100000,
 			"interceptRange": 20,
-        	"cost": 250000,
+        	"cost": 500000,
         	"requiredTech": "Smart Materials",
         	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [1] [Missile] units","Can carry [1] [Aircraft] units", "Withdraws before melee combat <with [90]% chance>","Consumes [1] [Nanomaterial]"],
 			"promotions": ["Cover I", "Nanoswarm", "Command Nexus"],
-        	"attackSound": "tankshot"
    	},
 		{
 		"name": "Organic Infantry",
@@ -849,10 +847,27 @@
 		"range": 150,
 		"cost": 168000,
 		"requiredTech": "Nuclear Fusion",
-		"obsoleteTech": "Artificial Intelligence",
+		"obsoleteTech": "Adamantium",
+		"upgradesTo": "Relativistic Kinetic Impacter",
 		"uniques": ["Nuclear weapon of Strength [100]",
 		"Blast radius [2]",
 		"Consumes [4] [Aluminum]","Can only attack [City center] tiles"
+	],	
+		"attackSound": "missile"
+	},
+	{
+		"name": "Relativistic Kinetic Impacter",
+		"unitType": "Missile",
+		"movement": 1,
+		"strength": 60000,
+		"rangedStrength": 60000,
+		"range": 150,
+		"cost": 300000,
+		"requiredTech": "Adamantium",
+		"obsoleteTech": "Energy Theory",
+		"uniques": ["Nuclear weapon of Strength [200]",
+		"Blast radius [2]",
+		"Consumes [1] [Nanomaterial]","Can only attack [City center] tiles"
 	],	
 		"attackSound": "missile"
 	},
