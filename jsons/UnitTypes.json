@@ -8,9 +8,13 @@
         ]
     },
         {
-        "name": "Orbital",
+        "name": "Orbital Strike",
         "movementType": "Air",
         "uniques": ["Self-destructs when attacking"] 
+        },
+        {
+        "name": "Orbital",
+        "movementType": "Air", 
         },
         {
         "name": "Nano",
