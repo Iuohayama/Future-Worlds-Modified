@@ -501,7 +501,7 @@
 		"cost": 52000,
 		"requiredTech": "Adamantium",
 		"obsoleteTech": "Energy Theory",
-		"uniques": ["Withdraws before melee combat <with [50]% chance>"],	
+		"uniques": ["Withdraws before melee combat <with [50]% chance>","[1] additional attacks per turn"],	
 		"requiredResource": "Nanomaterial",	
 		"attackSound": "machinegun"
 		},
@@ -513,7 +513,7 @@
 		"cost": 40000,
 		"requiredTech": "Adamantium",
 		"obsoleteTech": "Energy Theory",
-		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [65]% chance>"],
+		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [65]% chance>","[2] additional attacks per turn"],
 		"requiredResource": "Nanomaterial",
 		"attackSound": "jetgun",	
 		"uniqueTo": "China",
@@ -527,7 +527,7 @@
 		"cost": 30000,
 		"requiredTech": "Artificial Intelligence",
 		"obsoleteTech": "Energy Theory",
-		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [80]% chance>"],
+		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [65]% chance>","[2] additional attacks per turn"],
 		"requiredResource": "Nanomaterial",
 		"promotions": ["Battle Network"],
 		"attackSound": "missile",	
@@ -538,12 +538,12 @@
         	"name": "Biodrone",
         	"unitType": "Ranged Gunpowder",
         	"range": 6,
-        	"movement": 18,
-        	"strength": 4000,
-        	"rangedStrength": 7000,
-        	"cost": 90000,
+        	"movement": 40,
+        	"strength": 40000,
+        	"rangedStrength": 70000,
+        	"cost": 100000,
         	"requiredTech": "Smart Materials",
-			"uniques": ["Can move after attacking","Withdraws before melee combat <with [60]% chance>"],
+			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[5] additional attacks per turn"],
 			"requiredResource": "Nanomaterial",
 			"promotions": ["Indirect Fire","March"],
         	"attackSound": "machinegun"
@@ -552,7 +552,7 @@
 		"name": "Bio-Titan",
 		"unitType": "Sword",
 		"movement": 4,
-		"strength": 16000,
+		"strength": 18000,
 		"cost": 600000,
 		"requiredTech": "Biomodification",
 		"obsoleteTech": "Energy Theory",
@@ -612,7 +612,7 @@
         	"requiredTech": "Neural Interface",
 			"obsoleteTech": "Energy Theory",
 			"requiredResource": "Nanomaterial",
-        	"uniques": [ "Can see invisible [Submarine] units","[+75]% Strength <when attacking>","Can only attack [Water] tiles", "[+5] Sight","Can carry [4] [Missile] units", "Withdraws before melee combat <with [50]% chance>"],
+        	"uniques": [ "Can see invisible [Submarine] units","[+75]% Strength <when attacking>","Can only attack [Water] tiles", "[+5] Sight","Can carry [4] [Missile] units", "Withdraws before melee combat <with [50]% chance>","Can move after attacking","[1] additional attacks per turn"],
         	"attackSound": "missile"
     	},
 		{
@@ -643,7 +643,7 @@
         	"requiredTech": "Artificial Intelligence",
 			"obsoleteTech": "Energy Theory",
 			"requiredResource": "Nanomaterial",
-        	"uniques": ["[100]% chance to intercept air attacks","[+150]% Strength <vs [Bomber] units>","[+150]% Strength <vs [Helicopter] units>"],
+        	"uniques": ["[100]% chance to intercept air attacks","[+150]% Strength <vs [Bomber] units>","[+150]% Strength <vs [Helicopter] units>","[1] additional attacks per turn"],
         	"attackSound": "missile"
     	},
 	//Genoswarm for the Bio-titan
@@ -655,7 +655,7 @@
         	"cost": 400000,
         	"requiredTech": "Adamantium",
 		"obsoleteTech": "Energy Theory",
-       	 	"uniques": ["Can move after attacking","No defensive terrain bonus","Consumes [5] [Nanomaterial]", "Consumes [1] [Uranium]"],
+       	 	"uniques": ["Can move after attacking","No defensive terrain bonus","Consumes [5] [Nanomaterial]", "Consumes [1] [Uranium]","[1] additional attacks per turn"],
         	"attackSound": "gdrAttack"
     },
 		{
@@ -667,7 +667,7 @@
         	"requiredTech": "Cybernetics",
 			"obsoleteTech": "Energy Theory",
 		"requiredResource": "Nanomaterial",
-        	"uniques": [ "[+600]% Strength <vs [Armored] units>","No defensive terrain bonus","Can move after attacking","[-33]% Strength <vs cities> <when attacking>","Ignores terrain cost", "Withdraws before melee combat <with [50]% chance>"],
+        	"uniques": [ "[+600]% Strength <vs [Armored] units>","No defensive terrain bonus","Can move after attacking","[-33]% Strength <vs cities> <when attacking>","Ignores terrain cost", "Withdraws before melee combat <with [50]% chance>","[1] additional attacks per turn"],
         	"attackSound": "shipguns"
    	},
 		{
@@ -746,11 +746,11 @@
         	"name": "Nexus",
         	"unitType": "Helicopter",
         	"movement": 40,
-        	"strength": 100000,
+        	"strength": 200000,
 			"interceptRange": 20,
         	"cost": 500000,
         	"requiredTech": "Smart Materials",
-        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [1] [Missile] units","Can carry [1] [Aircraft] units", "Withdraws before melee combat <with [90]% chance>","Consumes [1] [Nanomaterial]"],
+        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [1] [Missile] units","Can carry [1] [Aircraft] units", "Withdraws before melee combat <with [93]% chance>","Consumes [1] [Nanomaterial]","[7] additional attacks per turn"],
 			"promotions": ["Cover I", "Nanoswarm", "Command Nexus"],
    	},
 		{
@@ -775,7 +775,7 @@
 		"requiredTech": "Artificial Intelligence",
 		"obsoleteTech": "Energy Theory",
 		"requiredResource": "Nanomaterial",	
-		"uniques": ["Withdraws before melee combat <with [50]% chance>"],	
+		"uniques": ["Withdraws before melee combat <with [50]% chance>","[1] additional attacks per turn"],	
 		"promotions": ["Battle Network"],
 		"attackSound": "machinegun"
 	},
@@ -835,7 +835,7 @@
 		"requiredResource": "Nanomaterial",
 		"requiredTech": "Nanotechnology",
 		"obsoleteTech": "Energy Theory",
-		"uniques": ["May Paradrop to [Land] tiles up to [80] tiles away","No movement cost to pillage"],
+		"uniques": ["May Paradrop to [Land] tiles up to [80] tiles away","No movement cost to pillage","[1] additional attacks per turn"],
 		"attackSound": "machinegun"
 		},							
 	{
