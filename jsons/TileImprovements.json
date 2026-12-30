@@ -99,13 +99,24 @@
 		"shortcutKey": "S"
 	},
 	{  
+	"name": "Supercity",
+		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh","Oasis","Flood Plains","Hill"],
+		"production": 2000,
+    	"gold": 4500,
+		"turnsToBuild": 100,
+		"techRequired": "Cybernetics",
+		"uniques": ["[+4500 Gold, +2000 Production, +100 Culture] for each adjacent [City center]", "[+2000 Production] from [Hill] tiles", "[+5 Science] <after adopting [Free Thought]>","[+4500 Gold] <after adopting [Commerce]>",
+			"Gives a defensive bonus of [50]%","Pillaging this improvement yields approximately [+2000 Gold]"],
+		"shortcutKey": "C"
+	},
+	{  
 	"name": "Hypercity",
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh","Oasis","Flood Plains","Hill"],
 		"production": 4000,
     	"gold": 9000,
 		"turnsToBuild": 100,
-		"techRequired": "Cybernetics",
-		"uniques": ["[+9000 Gold, +4000 Production, +100 Culture] for each adjacent [City center]", "[+4000 Production] from [Hill] tiles", "[+5 Science] <after adopting [Free Thought]>","[+9000 Gold] <after adopting [Commerce]>",
+		"techRequired": "Hyperstructures",
+		"uniques": ["[+9000 Gold, +4000 Production, +300 Culture] for each adjacent [City center]", "[+4000 Production] from [Hill] tiles", "[+50 Science] <after adopting [Free Thought]>","[+9000 Gold] <after adopting [Commerce]>",
 			"Gives a defensive bonus of [110]%","Pillaging this improvement yields approximately [+4000 Gold]"],
 		"shortcutKey": "C"
 	},
