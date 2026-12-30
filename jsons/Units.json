@@ -580,7 +580,7 @@
 		"cost": 96000,
 		"requiredTech": "Designer Lifeforms",
 		"upgradesTo": "Bio-Titan",
-		"obsoleteTech": "Biomodification",
+		"obsoleteTech": "Energy Theory",
 		"uniques": ["Heals [80] damage if it kills a unit","Ignores terrain cost"],
 		"promotions": ["March","Volley"],
 		"attackSound": "machinegun" //zombie grunt
@@ -736,6 +736,7 @@
 		"cost": 90000,
 		"requiredTech": "Nanotechnology",
 		"upgradesTo": "Nexus",
+		"obsoleteTech": "Energy Theory",
 		"requiredResource": "Nanomaterial",
 		"uniques": ["Ignores terrain cost", "Withdraws before melee combat <with [70]% chance>"],
 		"promotions": ["March", "Nanoswarm"],
@@ -874,13 +875,13 @@
 		"uniques": [
 			"Can build [Land] improvements on tiles"
 		],
-		"cost": 15000,
+		"cost": 20000,
 		"requiredTech": "Autonomous Systems",
 		"uniques": ["Can instantly construct a [Generator] improvement <[1] times> <after which this unit is consumed>",
 			"Can instantly construct a [Industrial Complex] improvement <[1] times> <after which this unit is consumed>",
 			"Can instantly construct a [Arcology] improvement <[1] times> <after which this unit is consumed>",
 			"Can instantly construct a [Support Node] improvement <[1] times> <after which this unit is consumed>",
-			"Can instantly construct a [Genocentre] improvement <[1] times> <after which this unit is consumed>","Can build [all] improvements at a [+1000]% rate",
+			"Can instantly construct a [Genocentre] improvement <[1] times> <after which this unit is consumed>","Can instantly construct a [Academy] improvement <[1] times> <after which this unit is consumed>","Can build [all] improvements at a [+1000]% rate",
 			"Uncapturable"]
 	},
 	//Spaceship parts
