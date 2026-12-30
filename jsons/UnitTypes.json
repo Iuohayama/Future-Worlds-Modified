@@ -6,5 +6,10 @@
             "Aircraft",
             "Self-destructs when attacking"
         ]
-    }
+    },
+        {
+        "name": "Orbital",
+        "movementType": "Air",
+        "uniques": ["Self-destructs when attacking"] 
+        }      
 ]
