@@ -430,8 +430,8 @@
 			"rangedStrength": 100,
         	"cost": 1200,
         	"requiredTech": "Robotics",
-			"upgradesTo": "Nexus",
-        	"obsoleteTech": "Smart Materials",
+			"upgradesTo": "Drone Carrier",
+        	"obsoleteTech": "Artificial Intelligence",
 			"requiredResource": "Uranium",
         	"uniques": ["Can carry [4] [Aircraft] units", "[50]% chance to intercept air attacks","[+500]% strength <after discovering [Autonomous Systems]>"]
     	},
@@ -536,17 +536,16 @@
 	},
 		{
         	"name": "Nano-Drone",
-        	"unitType": "Ranged Gunpowder",
-        	"range": 6,
+        	"unitType": "Nano-Ranged",
+        	"range": 3,
         	"movement": 44,
-        	"strength": 40000,
-        	"rangedStrength": 70000,
+        	"strength": 80000,
+        	"rangedStrength": 14000,
         	"cost": 100000,
         	"requiredTech": "Smart Materials",
 			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[5] additional attacks per turn"],
 			"requiredResource": "Nanomaterial",
-			"promotions": ["Indirect Fire","March"],
-        	"attackSound": "machinegun"
+			"promotions": ["Indirect Fire","Inertialess Gravity"],
     	},
 		{
 		"name": "Bio-Titan",
@@ -744,14 +743,14 @@
 	},
 		{
         	"name": "Nexus",
-        	"unitType": "Helicopter",
+        	"unitType": "Nano",
         	"movement": 44,
-        	"strength": 200000,
+        	"strength": 400000,
 			"interceptRange": 20,
         	"cost": 500000,
         	"requiredTech": "Smart Materials",
-        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [1] [Missile] units","Can carry [1] [Aircraft] units", "Withdraws before melee combat <with [93]% chance>","Consumes [1] [Nanomaterial]","[7] additional attacks per turn"],
-			"promotions": ["Cover I", "Nanoswarm", "Command Nexus"],
+        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [1] [Missile] units","Can carry [1] [Aircraft] units", "Withdraws before melee combat <with [93]% chance>","Consumes [1] [Nanomaterial]","[7] additional attacks per turn","Unable to capture cities"],
+			"promotions": ["Cover I", "Nanoswarm", "Command Nexus","Inertialess Drive"],
    	},
 		{
 		"name": "Organic Infantry",
@@ -842,12 +841,13 @@
 	,
 		{
 		"name": "Null-Inertia Craft",
-		"unitType": "Gunpowder",
+		"unitType": "Nano",
 		"movement": 44,
-		"strength": 20000,
+		"strength": 80000,
 		"cost": 250000,
 		"requiredResource": "Nanomaterial",
-		"requiredTech": "Energy Theory",	
+		"requiredTech": "Energy Theory",
+		"promotions": ["Battle Network","Inertialess Drive"],
 		"uniques": ["Withdraws before melee combat <with [93]% chance>","[10] additional attacks per turn"]
 		},							
 	{
@@ -878,8 +878,8 @@
 		"requiredTech": "Adamantium",
 		"obsoleteTech": "Energy Theory",
 		"uniques": ["Nuclear weapon of Strength [200]",
-		"Blast radius [2]",
-		"Consumes [1] [Nanomaterial]","Can only attack [City center] tiles"
+		"Blast radius [1]",
+		"Consumes [3] [Nanomaterial]","Can only attack [City center] tiles"
 	],	
 		"attackSound": "missile"
 	},
@@ -901,16 +901,15 @@
 		"unitType": "Civilian",
 		"movement": 25,
 		"uniques": [
-			"Can build [Land] improvements on tiles"
-		],
-		"cost": 21000,
-		"requiredTech": "Autonomous Systems",
-		"uniques": ["Can instantly construct a [Generator] improvement <[1] times> <after which this unit is consumed>",
+			"Can build [Land] improvements on tiles",
+		"Can instantly construct a [Generator] improvement <[1] times> <after which this unit is consumed>",
 			"Can instantly construct a [Industrial Complex] improvement <[1] times> <after which this unit is consumed>",
 			"Can instantly construct a [Arcology] improvement <[1] times> <after which this unit is consumed>",
 			"Can instantly construct a [Support Node] improvement <[1] times> <after which this unit is consumed>",
 			"Can instantly construct a [Genocentre] improvement <[1] times> <after which this unit is consumed>","Can instantly construct a [Academy] improvement <[1] times> <after which this unit is consumed>","Can build [all] improvements at a [+1000]% rate",
-			"Uncapturable"]
+			"Uncapturable"],
+		"cost": 31000,
+		"requiredTech": "Autonomous Systems"
 	},
 	//Spaceship parts
 		{
