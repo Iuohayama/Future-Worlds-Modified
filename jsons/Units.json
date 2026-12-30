@@ -535,7 +535,7 @@
 		"replaces": "Robot Infantry"
 	},
 		{
-        	"name": "Biodrone",
+        	"name": "Nano-Drone",
         	"unitType": "Ranged Gunpowder",
         	"range": 6,
         	"movement": 44,
@@ -679,7 +679,7 @@
         	"rangedStrength": 1000,
         	"cost": 1000,
         	"requiredTech": "Implants",
-			"upgradesTo": "Biodrone",
+			"upgradesTo": "Nano-Drone",
 			"obsoleteTech": "Smart Materials",
 			"uniques": ["Can move after attacking","[+100]% strength <after discovering [Autonomous Systems]>"],
 			"promotions": ["Indirect Fire","March"],
@@ -835,6 +835,7 @@
 		"requiredResource": "Nanomaterial",
 		"requiredTech": "Nanotechnology",
 		"obsoleteTech": "Energy Theory",
+		"upgradesTo": "Null-Inertia Craft",	
 		"uniques": ["May Paradrop to [Land] tiles up to [80] tiles away","No movement cost to pillage","[1] additional attacks per turn"],
 		"attackSound": "machinegun"
 		},							
