@@ -272,15 +272,26 @@
 						"uniques": ["[+1] Movement <for [Embarked] units>","[+100]% Strength <for [all] units>"],
                 		"prerequisites": ["Nuclear Fusion","Autonomous Systems"],
                 		"quote": "'We are as indestructible as we believe ourselves to be.' - John Green" 
-            		}
+            		},
+					{
+                		"name": "Digital Society",
+                		"row": 10,
+                		"prerequisites": ["Neural Interface"],
+                		"quote": "'Reality is chaos, and we’ve created an algorithm that keeps us informed of as much of that chaos as possible, from the second we wake up to the second we go to bed, and then we wonder why we’re anxious.' - Matty Healy" 
+            		},
+				{
+                		"name": "Human Augmentation",
+                		"row": 8,
+                		"prerequisites": ["Autonomous Systems"],
+                		"quote": "'It's not the machines you need to fear. It's the people. Other people. The augmented men and women that will come afterwards.' - Dave Pryor" 
         	]
     	},
 
 	{
         	"columnNumber": 21,
         	"era": "Future era",
-        	"techCost": 1500000,
-       		"buildingCost": 14000,
+        	"techCost": 3000000,
+       		"buildingCost": 140000,
         	"wonderCost": 300000,
         	"techs": [
             			{
@@ -288,18 +299,6 @@
                 		"row": 1,
                 		"prerequisites": ["Designer Lifeforms", "Biomodification"],
                 		"quote": "'I am sorry you have to live in the time of terraforming, and not in the spring that follows.' - Annalee Newitz"
-            		},
-				{
-                		"name": "Human Augmentation",
-                		"row": 3,
-                		"prerequisites": ["Biomodification", "Cybernetics"],
-                		"quote": "'It's not the machines you need to fear. It's the people. Other people. The augmented men and women that will come afterwards.' - Dave Pryor" 
-            		},
-				{
-                		"name": "Digital Society",
-                		"row": 5,
-                		"prerequisites": ["Cybernetics", "Artificial Intelligence"],
-                		"quote": "'Reality is chaos, and we’ve created an algorithm that keeps us informed of as much of that chaos as possible, from the second we wake up to the second we go to bed, and then we wonder why we’re anxious.' - Matty Healy" 
             		},
 				{
                 		"name": "Smart Materials",
@@ -327,8 +326,8 @@
         	"columnNumber": 22,
         	"era": "Future era",
         	"techCost": 3000000,
-       		"buildingCost": 20000,
-        	"wonderCost": 300000,
+       		"buildingCost": 200000,
+        	"wonderCost": 3000000,
         	"techs": [
             			{
                 		"name": "Homo Superior",
@@ -357,8 +356,8 @@
         	"columnNumber": 23,
         	"era": "Future era",
         	"techCost": 4000000,
-        	"buildingCost": 24000,
-       		"wonderCost": 600000,
+        	"buildingCost": 240000,
+       		"wonderCost": 6000000,
         		"techs": [
             			{
                 		"name": "Future Tech",
