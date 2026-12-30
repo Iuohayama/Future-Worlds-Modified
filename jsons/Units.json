@@ -148,7 +148,7 @@
 		"upgradesTo": "Missile Destroyer",
         	"obsoleteTech": "Particle Physics",
         	"uniques": [ "Can see invisible [Submarine] units", "[100]% chance to intercept air attacks", "Withdraws before melee combat <with [80]% chance>","[+100]% Strength <vs [Submarine] units>","[+50]% strength <after discovering [Radar]>"],
-        	"attackSound": "shipguns"
+        	"attackSound": "tankshot"
     },
 		{
         	"name": "Battleship",
@@ -385,13 +385,14 @@
 		{
 		"name": "Power Armor Infantry",
 		"unitType": "Gunpowder",
-		"movement": 4,
+		"movement": 5,
 		"strength": 600,
 		"cost": 7000
 		"requiredTech": "Nanomaterials",
 		"upgradesTo": "Battlesuit",
 		"obsoleteTech": "Adamantium",
-		"requiredResource": "Nanomaterial",	
+		"requiredResource": "Nanomaterial",
+		"uniques": ["[+200]% strength <after discovering [Autonomous Systems]>","[+1] Movement <after discovering [Nuclear Fusion]>"],	
 		"attackSound": "machinegun"
 	},
 		{
@@ -431,7 +432,7 @@
 			"upgradesTo": "Nexus",
         	"obsoleteTech": "Smart Materials",
 			"requiredResource": "Uranium",
-        	"uniques": ["Can carry [4] [Aircraft] units", "[50]% chance to intercept air attacks"]
+        	"uniques": ["Can carry [4] [Aircraft] units", "[50]% chance to intercept air attacks","[+500]% strength <after discovering [Autonomous Systems]>"]
     	},
 		{
         	"name": "VTOL",
@@ -443,7 +444,7 @@
 			"upgradesTo": "Hovertank",
 			"obsoleteTech": "Cybernetics",
        		"requiredResource": "Nanomaterial",
-        	"uniques": [ "[+250]% Strength <vs [Armored] units>","No defensive terrain bonus","Can move after attacking","Unable to capture cities","Ignores terrain cost"],
+        	"uniques": [ "[+250]% Strength <vs [Armored] units>","[+200]% strength <after discovering [Autonomous Systems]>","No defensive terrain bonus","Can move after attacking","Unable to capture cities","Ignores terrain cost"],
         	"attackSound": "machinegun"
    	},
 
@@ -471,7 +472,7 @@
         	"cost": 78000,
         	"requiredTech": "Autonomous Systems",
 			"requiredResource": "Nanomaterial",
-        	"uniques": ["Can see invisible [Submarine] units", "[100]% chance to intercept air attacks","Can carry [8] [Missile] units","Withdraws before melee combat <with [80]% chance>"],
+        	"uniques": ["Can see invisible [Submarine] units", "[100]% chance to intercept air attacks","Can carry [8] [Missile] units","Withdraws before melee combat <with [80]% chance>","Can move after attacking"],
         	"promotions": ["Indirect Fire"],
         	"attackSound": "artillery"	
     	},
@@ -484,7 +485,7 @@
 		"requiredTech": "Cognitive Technology",
 		"upgradesTo": "Robot Infantry",
 		"obsoleteTech": "Artificial Intelligence",
-		"uniques": ["[+200]% strength <after discovering [Autonomous Systems]>"],
+		"uniques": ["[+200]% strength <after discovering [Autonomous Systems]>","[+2] Movement <after discovering [Nuclear Fusion]>"],
 		"requiredResource": "Aluminum",	
 		"promotions": ["Battle Network"],
 		"attackSound": "machinegun"
@@ -696,9 +697,9 @@
         	"cost": 4000,
         	"requiredTech": "Adamantium",
 		"obsoleteTech": "Hyperstructures",
-		"upgradesTo": "Planetary Missile",
+		"upgradesTo": "Planetary Missile I",
 			"promotions": ["Evasion"],
-        	"attackSound": "nuke"
+        	"attackSound": "missile"
     	},
 		{
         	"name": "Mech Artillery",
@@ -830,18 +831,18 @@
 		"cost": 168000,
 		"requiredTech": "Nuclear Fusion",
 		"uniques": ["Nuclear weapon of Strength [120]",
-		"Blast radius [4]",
+		"Blast radius [2]",
 		"Consumes [4] [Aluminum]"
 		],	
 		"attackSound": "missile"
 	},
 	{
-        	"name": "Planetary Missile",
+        	"name": "Planetary Missile I",
        		"unitType": "Missile",
         	"strength": 170000,
 			"movement": 2,
         	"rangedStrength": 170000,
-        	"range": 300,
+        	"range": 200,
         	"cost": 30000,
         	"requiredTech": "Hyperstructures",
 			"promotions": ["Evasion"],
@@ -861,7 +862,7 @@
 			"Can instantly construct a [Arcology] improvement <[1] times> <after which this unit is consumed>",
 			"Can instantly construct a [Support Node] improvement <[1] times> <after which this unit is consumed>",
 			"Can instantly construct a [Genocentre] improvement <[1] times> <after which this unit is consumed>","Can build [all] improvements at a [+1000]% rate",
-		]
+			"Uncapturable"]
 	},
 	//Spaceship parts
 		{
