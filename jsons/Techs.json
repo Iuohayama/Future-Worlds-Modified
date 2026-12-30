@@ -298,13 +298,13 @@
             			{
                 		"name": "Terraforming",
                 		"row": 1,
-                		"prerequisites": ["Designer Lifeforms", "Biomodification"],
+                		"prerequisites": ["Smart Materials"],
                 		"quote": "'I am sorry you have to live in the time of terraforming, and not in the spring that follows.' - Annalee Newitz"
             		},
 				{
                 		"name": "Smart Materials",
                 		"row": 6,
-                		"prerequisites": ["Autonomous Systems","Artificial Intelligence"],
+                		"prerequisites": ["Autonomous Systems","Artificial Intelligence","Energy Theory"],
 						"uniques": ["[+100]% Strength <for [all] units>"],
                 		"quote": "'For a smart material to be able to send out a more complex signal it needs to be nonlinear. If you hit a tuning fork twice as hard it will ring twice as loud but still at the same frequency. That's a linear response. If you hit a person twice as hard they're unlikely just to shout twice as loud. That property lets you learn more about the person than the tuning fork.' - Neil Gershenfeld" 
             		},
@@ -318,7 +318,7 @@
 				{
                 		"name": "Hyperstructures",
                 		"row": 10,
-                		"prerequisites": ["Nanotechnology", "Arcologies"],
+                		"prerequisites": ["Smart Materials"],
                 		"quote": "'The struggle itself towards the heights is enough to fill a man's heart.' - Albert Camus" 
             		}
         	]
@@ -334,13 +334,13 @@
             			{
                 		"name": "Homo Superior",
                 		"row": 1,
-                		"prerequisites": ["Terraforming", "Human Augmentation"],
+                		"prerequisites": ["Terraforming","Smart Materials"],
                 		"quote": "'What's with these guys? It's like one of my Japanese animes!' - Otacon, Metal Gear Solid"
             		},
 				{
                 		"name": "Computronium",
                 		"row": 3,
-                		"prerequisites": ["Digital Society", "Smart Materials"],
+                		"prerequisites": ["Smart Materials"],
 					"uniques": ["[+50]% Strength <for [all] units>"],
                 		"quote": "'AI has by now succeeded in doing essentially everything that requires ‘thinking’ but has failed to do most of what people and animals do ‘without thinking’—that, somehow, is much harder!' - Donald Knuth" 
             		},
@@ -348,7 +348,7 @@
                 		"name": "Space Colonization",
                 		"row": 10,
                 		"prerequisites": ["Energy Theory", "Hyperstructures"],
-					"uniques": ["[+50]% Gold <in [all] cities>","[+50]% Growth <in [all] cities>","[+50]% Strength <for [all] units>","[+150] Sight <for [all] units>","[+10] Movement <for [Embarked] units>","[+5] Movement <for [all] units>"],
+					"uniques": ["[+100]% Gold <in [all] cities>","[+100]% Growth <in [all] cities>","[+50]% Strength <for [all] units>","[+150] Sight <for [all] units>","[+10] Movement <for [Embarked] units>","[+15] Movement <for [all] units>"],
                 		"quote": "'In bewilderment then he almost stopped - /nIn what cold clockwork of the stars and the nations /nWas he the hand pointing that second?' Ted Hughes, Bayonet Charge" 
             		}
         	]
