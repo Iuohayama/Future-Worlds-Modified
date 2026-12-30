@@ -538,7 +538,7 @@
         	"name": "Biodrone",
         	"unitType": "Ranged Gunpowder",
         	"range": 6,
-        	"movement": 40,
+        	"movement": 44,
         	"strength": 40000,
         	"rangedStrength": 70000,
         	"cost": 100000,
@@ -745,7 +745,7 @@
 		{
         	"name": "Nexus",
         	"unitType": "Helicopter",
-        	"movement": 40,
+        	"movement": 44,
         	"strength": 200000,
 			"interceptRange": 20,
         	"cost": 500000,
