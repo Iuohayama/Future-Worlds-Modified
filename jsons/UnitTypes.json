@@ -11,5 +11,13 @@
         "name": "Orbital",
         "movementType": "Air",
         "uniques": ["Self-destructs when attacking"] 
-        }      
+        },
+        {
+        "name": "Nano",
+        "movementType": "Land"
+    },
+     {
+        "name": "Nano-Ranged",
+        "movementType": "Land"
+    }
 ]
