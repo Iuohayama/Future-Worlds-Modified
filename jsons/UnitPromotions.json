@@ -26,7 +26,7 @@
 			"Can pass through impassable tiles",
             "May travel on Water tiles without embarking",
 			"Eliminates combat penalty for attacking across a coast",
-			"Eliminates combat penalty for attacking over a river","No defense terrain bonus","Ignores terrain costs",
+			"Eliminates combat penalty for attacking over a river","No defense terrain bonus","Ignores terrain costs",["May Paradrop to [All] tiles up to [160] tiles away",
 			"[All] tiles cost [1] movement","[This Unit] heals [50] HP <upon turn end>","[This Unit] heals [50] HP <upon turn end> <in [Mountain] tiles>"],
         ]
     }
