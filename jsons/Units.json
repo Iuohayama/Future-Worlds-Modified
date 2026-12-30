@@ -457,6 +457,7 @@
         	"interceptRange": 4,
         	"cost": 60000,
         	"requiredTech": "Autonomous Systems", 
+			"obsoleteTech": "Energy Theory",
 			"requiredResource": "Nanomaterial",
         	"uniques": [ "Can see invisible [Submarine] units", "[100]% chance to intercept air attacks", "Withdraws before melee combat <with [90]% chance>",
 				"[+100]% Strength <vs [Submarine] units>","Can carry [2] [Missile] units"],
@@ -471,6 +472,7 @@
         	"range": 12,
         	"cost": 78000,
         	"requiredTech": "Autonomous Systems",
+			"obsoleteTech": "Energy Theory",
 			"requiredResource": "Nanomaterial",
         	"uniques": ["Can see invisible [Submarine] units", "[100]% chance to intercept air attacks","Can carry [8] [Missile] units","Withdraws before melee combat <with [80]% chance>","Can move after attacking"],
         	"promotions": ["Indirect Fire"],
@@ -497,6 +499,7 @@
 		"strength": 6400,
 		"cost": 52000,
 		"requiredTech": "Adamantium",
+		"obsoleteTech": "Energy Theory",
 		"uniques": ["Withdraws before melee combat <with [50]% chance>"],	
 		"requiredResource": "Nanomaterial",	
 		"attackSound": "machinegun"
@@ -508,7 +511,8 @@
 		"strength": 8000,
 		"cost": 40000,
 		"requiredTech": "Adamantium",
-		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [80]% chance>"],
+		"obsoleteTech": "Energy Theory",
+		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [65]% chance>"],
 		"requiredResource": "Nanomaterial",
 		"attackSound": "jetgun",	
 		"uniqueTo": "China",
@@ -521,6 +525,7 @@
 		"strength": 6800,
 		"cost": 30000,
 		"requiredTech": "Artificial Intelligence",
+		"obsoleteTech": "Energy Theory",
 		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [80]% chance>"],
 		"requiredResource": "Nanomaterial",
 		"promotions": ["Battle Network"],
@@ -535,8 +540,8 @@
         	"movement": 18,
         	"strength": 4000,
         	"rangedStrength": 7000,
-        	"cost": 30000,
-        	"requiredTech": "Terraforming",
+        	"cost": 90000,
+        	"requiredTech": "Smart Materials",
 			"uniques": ["Can move after attacking","Withdraws before melee combat <with [60]% chance>"],
 			"requiredResource": "Nanomaterial",
 			"promotions": ["Indirect Fire","March"],
@@ -548,7 +553,8 @@
 		"movement": 4,
 		"strength": 16000,
 		"cost": 600000,
-		"requiredTech": "Terraforming",
+		"requiredTech": "Biomodification",
+		"obsoleteTech": "Energy Theory",
 		"uniques": ["Heals [50] damage if it kills a unit","Ignores terrain cost","No movement cost to pillage", "Consumes [4] [Nanomaterial]", "Consumes [1] [Uranium]"], //spawns genoswarms
 		"promotions": ["March","Volley"],
 		"attackSound": "machinegun" //zombie grunt
@@ -560,6 +566,7 @@
 		"strength": 4000,
 		"cost": 102000,
 		"requiredTech": "Biomodification",
+		"obsoleteTech": "Energy Theory",
 		"uniques": ["Heals [50] damage if it kills a unit","May enter foreign tiles without open borders"],
 		"requiredResource": "Nanomaterial",	
 		"promotions": ["March","Amphibious"],
@@ -573,7 +580,7 @@
 		"cost": 96000,
 		"requiredTech": "Designer Lifeforms",
 		"upgradesTo": "Bio-Titan",
-		"obsoleteTech": "Terraforming",
+		"obsoleteTech": "Biomodification",
 		"uniques": ["Heals [80] damage if it kills a unit","Ignores terrain cost"],
 		"promotions": ["March","Volley"],
 		"attackSound": "machinegun" //zombie grunt
@@ -586,7 +593,8 @@
         	"rangedStrength": 3400,
         	"range": 8,
         	"cost": 52000,
-        	"requiredTech": "Hyperstructures",
+        	"requiredTech": "Cybernetics",
+			"obsoleteTech": "Energy Theory",
 			"requiredResource": "Nanomaterial"
         	"uniques": ["No defensive terrain bonus","[+200]% Strength <vs cities> <when attacking>","[-1] Sight","Can carry [5] [Missile] units","No movement cost to pillage"],
 			"promotions": ["Indirect Fire", "Total Siege"],
@@ -601,9 +609,10 @@
         	"rangedStrength": 4000,
         	"cost": 52000,
         	"requiredTech": "Neural Interface",
+			"obsoleteTech": "Energy Theory",
 			"requiredResource": "Nanomaterial",
         	"uniques": [ "Can see invisible [Submarine] units","[+75]% Strength <when attacking>","Can only attack [Water] tiles", "[+5] Sight","Can carry [4] [Missile] units", "Withdraws before melee combat <with [50]% chance>"],
-        	"attackSound": "torpedo"
+        	"attackSound": "missile"
     	},
 		{
         	"name": "Drone Fighter",
@@ -615,10 +624,10 @@
         	"cost": 10000,
 			"movement": 2,
         	"requiredTech": "Cognitive Technology",
-			"obsoleteTech": "Hyperstructures",
+			"obsoleteTech": "Artificial Intelligence",
 			"upgradesTo": "Attack Fighter"
 			"requiredResource": "Nanomaterial",
-        	"uniques": ["[100]% chance to intercept air attacks","[+150]% Strength <vs [Bomber] units>","[+150]% Strength <vs [Helicopter] units>"],
+        	"uniques": ["[100]% chance to intercept air attacks","[+150]% Strength <vs [Bomber] units>","[+150]% Strength <vs [Helicopter] units>","[+200]% strength <after discovering [Autonomous Systems]>"],
         	"attackSound": "jetgun"
     	},
 	{
@@ -631,6 +640,7 @@
         	"cost": 52000,
 			"movement": 2,
         	"requiredTech": "Artificial Intelligence",
+			"obsoleteTech": "Energy Theory",
 			"requiredResource": "Nanomaterial",
         	"uniques": ["[100]% chance to intercept air attacks","[+150]% Strength <vs [Bomber] units>","[+150]% Strength <vs [Helicopter] units>"],
         	"attackSound": "missile"
@@ -643,6 +653,7 @@
         	"strength": 44000,
         	"cost": 400000,
         	"requiredTech": "Adamantium",
+		"obsoleteTech": "Energy Theory",
        	 	"uniques": ["Can move after attacking","No defensive terrain bonus","Consumes [5] [Nanomaterial]", "Consumes [1] [Uranium]"],
         	"attackSound": "gdrAttack"
     },
@@ -653,6 +664,7 @@
         	"strength": 4000,
         	"cost": 72000,
         	"requiredTech": "Cybernetics",
+			"obsoleteTech": "Energy Theory",
 		"requiredResource": "Nanomaterial",
         	"uniques": [ "[+600]% Strength <vs [Armored] units>","No defensive terrain bonus","Can move after attacking","[-33]% Strength <vs cities> <when attacking>","Ignores terrain cost", "Withdraws before melee combat <with [50]% chance>"],
         	"attackSound": "shipguns"
@@ -667,7 +679,7 @@
         	"cost": 1000,
         	"requiredTech": "Implants",
 			"upgradesTo": "Biodrone",
-			"obsoleteTech": "Terraforming",
+			"obsoleteTech": "Smart Materials",
 			"uniques": ["Can move after attacking","[+100]% strength <after discovering [Autonomous Systems]>"],
 			"promotions": ["Indirect Fire","March"],
         	"attackSound": "jetgun"
@@ -696,7 +708,6 @@
         	"range": 25,
         	"cost": 4000,
         	"requiredTech": "Adamantium",
-		"obsoleteTech": "Hyperstructures",
 		"upgradesTo": "Planetary Missile I",
 			"promotions": ["Evasion"],
         	"attackSound": "missile"
@@ -711,7 +722,7 @@
         	"cost": 10000,
         	"requiredTech": "Microscale Engineering",
 			"upgradesTo": "Crawler",
-			"obsoleteTech": "Hyperstructures",
+			"obsoleteTech": "Cybernetics",
 			"requiredResource": "Nanomaterial",
         	"uniques": ["No defensive terrain bonus","[+200]% Strength <vs cities> <when attacking>","[-1] Sight","Can carry [2] [Missile] units"],
 			"promotions": [ "Indirect Fire"],
@@ -762,6 +773,7 @@
 		"strength": 5400,
 		"cost": 102000,
 		"requiredTech": "Artificial Intelligence",
+		"obsoleteTech": "Energy Theory",
 		"requiredResource": "Nanomaterial",	
 		"uniques": ["Withdraws before melee combat <with [50]% chance>"],	
 		"promotions": ["Battle Network"],
@@ -776,6 +788,7 @@
         	"cost": 78000,
 			"movement": 3,
         	"requiredTech": "Nuclear Fusion",
+			"obsoleteTech": "Energy Theory",
         	"requiredResource": "Nanomaterial",
         	"uniques": ["Damage taken from interception reduced by [75]%","Cannot be carried by [Carrier] units","[+125] Sight","Can see over obstacles"],
 			"promotions": ["Evasion"],
@@ -787,6 +800,7 @@
 		"movement": 2,
 		"strength": 2800,
 		"cost": 24000,
+		"obsoleteTech": "Energy Theory",
 		"requiredTech": "Designer Lifeforms",
 		"promotions": ["Cover I"],
 		"attackSound": "machinegun"
@@ -798,6 +812,7 @@
 		"strength": 3400,
 		"cost": 24000,
 		"requiredTech": "Designer Lifeforms",
+		"obsoleteTech": "Energy Theory",
 		"attackSound": "machinegun" 
 	},
 		{
@@ -807,6 +822,7 @@
 		"strength": 2400,
 		"cost": 24000,
 		"requiredTech": "Designer Lifeforms",
+		"obsoleteTech": "Energy Theory",
 		"uniques": ["Can move after attacking","Ignores terrain cost"],
 		"attackSound": "machinegun" 
 	},
@@ -818,6 +834,7 @@
 		"cost": 42000,
 		"requiredResource": "Nanomaterial",
 		"requiredTech": "Nanotechnology",
+		"obsoleteTech": "Energy Theory",
 		"uniques": ["May Paradrop to [Land] tiles up to [80] tiles away","No movement cost to pillage"],
 		"attackSound": "machinegun"
 		},							
@@ -830,6 +847,7 @@
 		"range": 150,
 		"cost": 168000,
 		"requiredTech": "Nuclear Fusion",
+		"obsoleteTech": "Artificial Intelligence",
 		"uniques": ["Nuclear weapon of Strength [120]",
 		"Blast radius [2]",
 		"Consumes [4] [Aluminum]"
@@ -843,8 +861,9 @@
 			"movement": 2,
         	"rangedStrength": 170000,
         	"range": 200,
-        	"cost": 30000,
-        	"requiredTech": "Hyperstructures",
+        	"cost": 40000,
+        	"requiredTech": "Adamantium",
+			"obsoleteTech": "Energy Theory",
 			"promotions": ["Evasion"],
         	"attackSound": "nuke"
 	},
@@ -868,7 +887,7 @@
 		{
         	"name": "SS Booster",
         	"unitType": "Civilian",
-        	"movement": 3,
+        	"movement": 100,
         	"cost": 300000,
         	"requiredTech": "Energy Theory",
         	"uniques": ["Spaceship part", "Cannot be purchased", "Only available <if [Apollo Program] is constructed>", "Uncapturable",
@@ -877,7 +896,7 @@
 		{
         	"name": "SS Cockpit",
         	"unitType": "Civilian",
-        	"movement": 3,
+        	"movement": 100,
         	"cost": 300000,
         	"requiredTech": "Computronium",
         	"uniques": ["Spaceship part", "Cannot be purchased", "Only available <if [Apollo Program] is constructed>", "Uncapturable",
@@ -886,7 +905,7 @@
 		{
         	"name": "SS Engine",
         	"unitType": "Civilian",
-        	"movement": 3,
+        	"movement": 100,
         	"cost": 300000,
         	"requiredTech": "Space Colonization",
 			"requiredResource": "Nanomaterial",
@@ -896,7 +915,7 @@
 	{
         	"name": "SS Stasis Chamber",
         	"unitType": "Civilian",
-        	"movement": 3,
+        	"movement": 100,
         	"cost": 300000,
         	"requiredTech": "Homo Superior",
 			"requiredResource": "Nanomaterial",
