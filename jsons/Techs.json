@@ -16,6 +16,8 @@
 				"name": "Telecommunications",
 				"row": 3,
 				"prerequisites": ["Ecology","Nuclear Fission"],
+				"uniques": [
+    "[-35]% enemy spy effectiveness [in all cities]"],
 				"quote": "'The more we elaborate our means of communication, the less we communicate.' - J.B. Priestly"
 			},
 				{
