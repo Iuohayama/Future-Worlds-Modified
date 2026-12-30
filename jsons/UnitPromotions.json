@@ -17,7 +17,7 @@
   },
   {
     "name": "Command Nexus",
-    "uniques": ["[-50]% Strength bonus for [Hostile] units within [9] tiles"]
+    "uniques": ["[-50]% Strength bonus for [Hostile] units within [10] tiles"]
   },
 [
     {
@@ -29,6 +29,12 @@
 			"Eliminates combat penalty for attacking over a river","No defense terrain bonus","Ignores terrain costs",["May Paradrop to [All] tiles up to [160] tiles away",
 			"[All] tiles cost [1] movement","[This Unit] heals [50] HP <upon turn end>","[This Unit] heals [50] HP <upon turn end> <in [Mountain] tiles>"],
         ]
-    }
-]
+    },
+	{
+  "name": "Casual Telemetry",
+  "uniques": [
+    "[+10]% Strength <for every [Military] unit> <within [8] tiles>"
+  ]
+	}
+	
 ]
