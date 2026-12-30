@@ -17,7 +17,18 @@
   },
   {
     "name": "Command Nexus",
-    "uniques": ["[-30]% Strength bonus for [Hostile] units within [5] tiles"]
-  }
-
+    "uniques": ["[-50]% Strength bonus for [Hostile] units within [9] tiles"]
+  },
+[
+    {
+        "name": "Inertialess Drive",
+        "uniques": [
+			"Can pass through impassable tiles",
+            "May travel on Water tiles without embarking",
+			"Eliminates combat penalty for attacking across a coast",
+			"Eliminates combat penalty for attacking over a river",
+			"[All] tiles cost [1] movement","[This Unit] heals [50] HP <upon turn end>","[This Unit] heals [50] HP <upon turn end> <in [Mountain] tiles>"],
+        ]
+    }
+]
 ]
