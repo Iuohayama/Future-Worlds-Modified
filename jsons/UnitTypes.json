@@ -3,7 +3,6 @@
         "name": "Missile",
         "movementType": "Air",
         "uniques": [
-            "Aircraft",
             "Self-destructs when attacking"
         ]
     },
