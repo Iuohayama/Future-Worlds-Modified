@@ -111,13 +111,13 @@
 	},
 	{  
 	"name": "Hypercity",
-		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh","Oasis","Flood Plains","Hill"],
-		"production": 4000,
-    	"gold": 9000,
-		"turnsToBuild": 100,
+		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh","Oasis","Flood Plains","Hill","Mountain"],
+		"production": 40000,
+    	"gold": 90000,
+		"turnsToBuild": 200,
 		"techRequired": "Hyperstructures",
-		"uniques": ["[+9000 Gold, +4000 Production, +300 Culture] for each adjacent [City center]", "[+4000 Production] from [Hill] tiles", "[+50 Science] <after adopting [Free Thought]>","[+9000 Gold] <after adopting [Commerce]>",
-			"Gives a defensive bonus of [110]%","Pillaging this improvement yields approximately [+4000 Gold]"],
+		"uniques": ["[+90000 Gold, +40000 Production, +300 Culture] for each adjacent [City center]", "[+40000 Production] from [Hill] tiles", "[+500 Science] <after adopting [Free Thought]>","[+90000 Gold] <after adopting [Commerce]>",
+			"Gives a defensive bonus of [110]%","Pillaging this improvement yields approximately [+40000 Gold]"],
 		"shortcutKey": "C"
 	},
 ]
