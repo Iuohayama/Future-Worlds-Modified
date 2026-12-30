@@ -442,10 +442,9 @@
         	"strength": 3000,
         	"cost": 50000,
         	"requiredTech": "Artificial Intelligence",
-			"upgradesTo": "Nano-Drone",
+			"upgradesTo": "Gray-Matter Swarm",
         	"obsoleteTech": "Energy Theory",
-			"requiredResource": "Uranium",
-        	"uniques": ["Can carry [4] [Aircraft] units", "[50]% chance to intercept air attacks"]
+        	"uniques": ["Can carry [4] [Aircraft] units", "[50]% chance to intercept air attacks","Consumes [3] [Nanomaterial]"]
     	},
 		{
         	"name": "VTOL",
@@ -471,6 +470,7 @@
         	"cost": 60000,
         	"requiredTech": "Autonomous Systems", 
 			"obsoleteTech": "Energy Theory",
+			"upgradesTo": "Null-Inertia Craft",
 			"requiredResource": "Nanomaterial",
         	"uniques": [ "Can see invisible [Submarine] units", "[100]% chance to intercept air attacks", "Withdraws before melee combat <with [90]% chance>",
 				"[+100]% Strength <vs [Submarine] units>","Can carry [2] [Missile] units"],
@@ -486,6 +486,7 @@
         	"cost": 78000,
         	"requiredTech": "Autonomous Systems",
 			"obsoleteTech": "Energy Theory",
+			"upgradesTo": "Gray-Matter Swarm",
 			"requiredResource": "Nanomaterial",
         	"uniques": ["Can see invisible [Submarine] units", "[100]% chance to intercept air attacks","Can carry [8] [Missile] units","Withdraws before melee combat <with [80]% chance>","Can move after attacking"],
         	"promotions": ["Indirect Fire"],
@@ -513,6 +514,7 @@
 		"cost": 52000,
 		"requiredTech": "Adamantium",
 		"obsoleteTech": "Energy Theory",
+		"upgradesTo": "Null-Inertia Craft",	
 		"uniques": ["Withdraws before melee combat <with [50]% chance>","[1] additional attacks per turn"],	
 		"requiredResource": "Nanomaterial",	
 		"attackSound": "machinegun"
@@ -525,6 +527,7 @@
 		"cost": 40000,
 		"requiredTech": "Adamantium",
 		"obsoleteTech": "Energy Theory",
+		"upgradesTo": "Null-Inertia Craft",
 		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [65]% chance>","[2] additional attacks per turn"],
 		"requiredResource": "Nanomaterial",
 		"attackSound": "jetgun",	
@@ -539,6 +542,7 @@
 		"cost": 30000,
 		"requiredTech": "Artificial Intelligence",
 		"obsoleteTech": "Energy Theory",
+		"upgradesTo": "Null-Inertia Craft",
 		"uniques": ["Never appears as a Barbarian unit", "Withdraws before melee combat <with [65]% chance>","[2] additional attacks per turn"],
 		"requiredResource": "Nanomaterial",
 		"promotions": ["Battle Network"],
@@ -547,7 +551,7 @@
 		"replaces": "Robot Infantry"
 	},
 		{
-        	"name": "Nano-Drone",
+        	"name": "Gray-Matter Swarn",
         	"unitType": "Nano-Ranged",
         	"range": 3,
         	"movement": 44,
@@ -557,7 +561,7 @@
         	"requiredTech": "Smart Materials",
 			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[5] additional attacks per turn"],
 			"requiredResource": "Nanomaterial",
-			"promotions": ["Indirect Fire","Inertialess Gravity"],
+			"promotions": ["Indirect Fire","Inertialess Gravity","Casual Telemetry"],
     	},
 		{
 		"name": "Bio-Titan",
@@ -567,6 +571,7 @@
 		"cost": 600000,
 		"requiredTech": "Biomodification",
 		"obsoleteTech": "Energy Theory",
+		"upgradesTo": "Null-Inertia Craft",	
 		"uniques": ["Heals [50] damage if it kills a unit","Ignores terrain cost","No movement cost to pillage", "Consumes [4] [Nanomaterial]", "Consumes [1] [Uranium]"], //spawns genoswarms
 		"promotions": ["March","Volley"],
 		"attackSound": "machinegun" //zombie grunt
@@ -579,6 +584,7 @@
 		"cost": 102000,
 		"requiredTech": "Biomodification",
 		"obsoleteTech": "Energy Theory",
+		"upgradesTo": "Null-Inertia Craft",	
 		"uniques": ["Heals [50] damage if it kills a unit","May enter foreign tiles without open borders"],
 		"requiredResource": "Nanomaterial",	
 		"promotions": ["March","Amphibious"],
@@ -593,6 +599,7 @@
 		"requiredTech": "Designer Lifeforms",
 		"upgradesTo": "Bio-Titan",
 		"obsoleteTech": "Energy Theory",
+		"upgradesTo": "Null-Inertia Craft",	
 		"uniques": ["Heals [80] damage if it kills a unit","Ignores terrain cost"],
 		"promotions": ["March","Volley"],
 		"attackSound": "machinegun" //zombie grunt
@@ -607,6 +614,7 @@
         	"cost": 52000,
         	"requiredTech": "Cybernetics",
 			"obsoleteTech": "Energy Theory",
+			"upgradesTo": "Gray-Matter Swarm",
 			"requiredResource": "Nanomaterial"
         	"uniques": ["No defensive terrain bonus","[+200]% Strength <vs cities> <when attacking>","[-1] Sight","Can carry [5] [Missile] units","No movement cost to pillage"],
 			"promotions": ["Indirect Fire", "Total Siege"],
@@ -622,6 +630,7 @@
         	"cost": 52000,
         	"requiredTech": "Neural Interface",
 			"obsoleteTech": "Energy Theory",
+			"upgradesTo": "Gray-Matter Swarm",
 			"requiredResource": "Nanomaterial",
         	"uniques": [ "Can see invisible [Submarine] units","[+75]% Strength <when attacking>","Can only attack [Water] tiles", "[+5] Sight","Can carry [4] [Missile] units", "Withdraws before melee combat <with [50]% chance>","Can move after attacking","[1] additional attacks per turn"],
         	"attackSound": "missile"
@@ -666,6 +675,7 @@
         	"cost": 400000,
         	"requiredTech": "Adamantium",
 		"obsoleteTech": "Energy Theory",
+			"upgradesTo": "Null-Inertia Craft",
        	 	"uniques": ["Can move after attacking","No defensive terrain bonus","Consumes [5] [Nanomaterial]", "Consumes [1] [Uranium]","[1] additional attacks per turn"],
         	"attackSound": "gdrAttack"
     },
@@ -677,6 +687,7 @@
         	"cost": 72000,
         	"requiredTech": "Cybernetics",
 			"obsoleteTech": "Energy Theory",
+			"upgradesTo": "Null-Inertia Craft",
 		"requiredResource": "Nanomaterial",
         	"uniques": [ "[+600]% Strength <vs [Armored] units>","No defensive terrain bonus","Can move after attacking","[-33]% Strength <vs cities> <when attacking>","Ignores terrain cost", "Withdraws before melee combat <with [50]% chance>","[1] additional attacks per turn"],
         	"attackSound": "shipguns"
@@ -690,7 +701,7 @@
         	"rangedStrength": 1000,
         	"cost": 1000,
         	"requiredTech": "Implants",
-			"upgradesTo": "Nano-Drone",
+			"upgradesTo": "Gray-Matter Swarm",
 			"obsoleteTech": "Smart Materials",
 			"uniques": ["Can move after attacking","[+100]% strength <after discovering [Autonomous Systems]>"],
 			"promotions": ["Indirect Fire","March"],
@@ -757,12 +768,12 @@
         	"name": "Nexus",
         	"unitType": "Nano",
         	"movement": 44,
-        	"strength": 400000,
+        	"strength": 4000000,
 			"interceptRange": 20,
         	"cost": 500000,
         	"requiredTech": "Smart Materials",
         	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [1] [Missile] units","Can carry [1] [Aircraft] units", "Withdraws before melee combat <with [93]% chance>","Consumes [1] [Nanomaterial]","[7] additional attacks per turn","Unable to capture cities"],
-			"promotions": ["Cover I", "Nanoswarm", "Command Nexus","Inertialess Drive"],
+			"promotions": ["Cover I", "Nanoswarm", "Command Nexus","Inertialess Drive","Casual Telemetry"],
    	},
 		{
 		"name": "Organic Infantry",
@@ -785,6 +796,7 @@
 		"cost": 102000,
 		"requiredTech": "Artificial Intelligence",
 		"obsoleteTech": "Energy Theory",
+		"upgradesTo": "Null-Inertia Craft",	
 		"requiredResource": "Nanomaterial",	
 		"uniques": ["Withdraws before melee combat <with [50]% chance>","[1] additional attacks per turn"],	
 		"promotions": ["Battle Network"],
@@ -812,6 +824,7 @@
 		"strength": 2800,
 		"cost": 24000,
 		"obsoleteTech": "Energy Theory",
+		"upgradesTo": "Null-Inertia Craft",	
 		"requiredTech": "Designer Lifeforms",
 		"promotions": ["Cover I"],
 		"attackSound": "machinegun"
@@ -824,6 +837,7 @@
 		"cost": 24000,
 		"requiredTech": "Designer Lifeforms",
 		"obsoleteTech": "Energy Theory",
+		"upgradesTo": "Null-Inertia Craft",	
 		"attackSound": "machinegun" 
 	},
 		{
@@ -834,6 +848,7 @@
 		"cost": 24000,
 		"requiredTech": "Designer Lifeforms",
 		"obsoleteTech": "Energy Theory",
+		"upgradesTo": "Null-Inertia Craft",	
 		"uniques": ["Can move after attacking","Ignores terrain cost"],
 		"attackSound": "machinegun" 
 	},
@@ -855,11 +870,11 @@
 		"name": "Null-Inertia Craft",
 		"unitType": "Nano",
 		"movement": 44,
-		"strength": 80000,
+		"strength": 800000,
 		"cost": 250000,
 		"requiredResource": "Nanomaterial",
 		"requiredTech": "Energy Theory",
-		"promotions": ["Battle Network","Inertialess Drive"],
+		"promotions": ["Casual Telemetry","Inertialess Drive"],
 		"uniques": ["Withdraws before melee combat <with [93]% chance>","[10] additional attacks per turn"]
 		},							
 	{
@@ -902,7 +917,7 @@
 			"movement": 2,
         	"rangedStrength": 170000,
         	"range": 200,
-        	"cost": 40000,
+        	"cost": 300000,
         	"requiredTech": "Adamantium",
 			"obsoleteTech": "Energy Theory",
 			"promotions": ["Evasion"],
