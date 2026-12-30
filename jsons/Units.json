@@ -90,7 +90,7 @@
 		"upgradesTo": "Nuclear Missile",
 "obsoleteTech": "Advanced Ballistics",
 		"uniques": ["Nuclear weapon of Strength [1]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
-			"Blast radius [2]","Consumes [2] [Uranium]"],
+			"Blast radius [2]","Consumes [2] [Uranium]","Can only attack [City center] tiles"],
 		"attackSound": "nuke"
 	},
 		{
@@ -107,7 +107,7 @@
 		"upgradesTo": "Nuclear Missile",
 "obsoleteTech": "Advanced Ballistics",
 		"uniques": ["Nuclear weapon of Strength [10]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
-			"Blast radius [4]","Consumes [3] [Uranium]"],
+			"Blast radius [4]","Consumes [3] [Uranium]","Can only attack [City center] tiles"],
 		"attackSound": "nuke"
 	},			
 
@@ -249,16 +249,16 @@
 		"upgradesTo": "Guided Missile",
 		"uniques": ["Nuclear weapon of Strength [8]",
 		"Blast radius [3]",
-		"Consumes [1] [Uranium]"
-		],	
+		"Consumes [1] [Uranium]",
+		"Can only attack [City center] tiles"],	
 		"attackSound": "nuke"
 	},
 		{
 		"name": "Russian Nuclear Missile",
 		"unitType": "Missile",
 		"movement": 1,
-		"strength": 1200,
-		"rangedStrength": 1200,
+		"strength": 2400,
+		"rangedStrength": 2400,
 		"range": 50,
 		"cost": 2000,
 		"uniqueTo": "Russia",
@@ -268,7 +268,8 @@
 		"upgradesTo": "Orbital Strike",
 "obsoleteTech": "Nuclear Fusion",
 		"uniques": ["Nuclear weapon of Strength [20]", "Self-destructs when attacking",
-			"Blast radius [3]"],
+			"Blast radius [3]",
+		"Can only attack [City center] tiles"],
 		"attackSound": "nuke"
 	},
 		{
@@ -748,9 +749,9 @@
         	"movement": 40,
         	"strength": 5000,
 			"interceptRange": 20,
-        	"cost": 210000,
+        	"cost": 250000,
         	"requiredTech": "Smart Materials",
-        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [7] [Missile] units","Can carry [7] [Aircraft] units", "Withdraws before melee combat <with [80]% chance>","Consumes [5] [Nanomaterial]"],
+        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [1] [Missile] units","Can carry [1] [Aircraft] units", "Withdraws before melee combat <with [90]% chance>","Consumes [1] [Nanomaterial]"],
 			"promotions": ["Cover I", "Nanoswarm", "Command Nexus"],
         	"attackSound": "tankshot"
    	},
@@ -849,10 +850,10 @@
 		"cost": 168000,
 		"requiredTech": "Nuclear Fusion",
 		"obsoleteTech": "Artificial Intelligence",
-		"uniques": ["Nuclear weapon of Strength [120]",
+		"uniques": ["Nuclear weapon of Strength [100]",
 		"Blast radius [2]",
-		"Consumes [4] [Aluminum]"
-		],	
+		"Consumes [4] [Aluminum]","Can only attack [City center] tiles"
+	],	
 		"attackSound": "missile"
 	},
 	{
