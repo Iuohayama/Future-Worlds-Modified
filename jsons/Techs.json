@@ -312,7 +312,7 @@
                 		"name": "Energy Theory",
                 		"row": 8,
                 		"prerequisites": ["Artificial Intelligence", "Nanotechnology"],
-						"uniques": ["[+200]% Strength <for [all] units>"],
+						"uniques": ["[+200]% Strength <for [all] units>","[All] units gain the [Inertialess Drive] promotion","All newly-trained [All] units [in all cities] receive the [Inertialess Drive] promotion"],
                 		"quote": "'Instead of worrying about what you cannot control, shift your energy to what you can create.' - Roy T. Bennett" 
             		},
 				{
