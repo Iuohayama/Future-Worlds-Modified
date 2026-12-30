@@ -17,7 +17,7 @@
 				"row": 3,
 				"prerequisites": ["Ecology","Nuclear Fission"],
 				"uniques": [
-    "[-35]% enemy spy effectiveness [in all cities]"],
+    "[-300]% enemy spy effectiveness [in all cities]","[+300]% spy effectiveness"],
 				"quote": "'The more we elaborate our means of communication, the less we communicate.' - J.B. Priestly"
 			},
 				{
@@ -36,6 +36,7 @@
 				"name": "Lasers",
 				"row": 6,
 				"prerequisites": ["Computers"],
+				"uniques": ["[-100]% enemy spy effectiveness [in all cities]","[+100]% spy effectiveness"],
 				"quote": "'The night is far spent, the day is at hand; let us therefore cast off the works of darkness, and let us put on the armor of light.' - The Holy Bible: Romans, 13:12"
 			},
 				{
@@ -79,6 +80,7 @@
 				"name": "The Internet",
 				"row": 4,
 				"prerequisites": ["Mobile Tactics","Robotics"],
+				"uniques": "[-300]% enemy spy effectiveness [in all cities]","[+300]% spy effectiveness"],
 				"quote": "'The Internet is becoming the town square for the global village of tomorrow' - Bill Gates"
 			},
      				{
@@ -91,6 +93,7 @@
 				"name": "Stealth",
 				"row": 8,
 				"prerequisites": ["Advanced Ballistics","Satellites"],
+				"uniques": ["[-600]% enemy spy effectiveness [in all cities]","[+600]% spy effectiveness"],
 				"quote": "'Be extremely subtle, even to the point of formlessness. Be extremely mysterious, even to the point of soundlessness. Thereby you can be the director of the opponent's fate.' - Sun Tzu"
 			}
 		]
@@ -205,7 +208,7 @@
 				{
                 		"name": "Autonomous Systems",
                 		"row": 6,
-						"uniques": ["[+2] Movement <for [Embarked] units>","[+50]% Strength <for [all] units>"],
+						"uniques": ["[+2] Movement <for [Embarked] units>","[+50]% Strength <for [all] units>","[-1000]% enemy spy effectiveness [in all cities]","[+1000]% spy effectiveness"],
                 		"prerequisites": ["Cognitive Technology"],
                 		"quote": "'We can only see a short distance ahead, but we can see plenty there that needs to be done.' - Alan Turing" 
             		},
