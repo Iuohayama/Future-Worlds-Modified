@@ -102,7 +102,7 @@
 	{
         	"columnNumber": 17,
         	"era": "Information era",
-        	"techCost": 16000,
+        	"techCost": 20000,
        		"buildingCost": 900,
         	"wonderCost": 4000,
         	"techs": [
@@ -189,7 +189,7 @@
 	{
         	"columnNumber": 19,
         	"era": "Future era",
-        	"techCost": 238000,
+        	"techCost": 48000,
        		"buildingCost": 4000,
         	"wonderCost": 40000,
         	"techs": [
@@ -231,7 +231,7 @@
 	{
         	"columnNumber": 20,
         	"era": "Future era",
-        	"techCost": 960000,
+        	"techCost": 156000,
        		"buildingCost": 8000,
         	"wonderCost": 100000,
         	"techs": [
@@ -291,9 +291,9 @@
 	{
         	"columnNumber": 21,
         	"era": "Future era",
-        	"techCost": 7000000,
+        	"techCost": 985000,
        		"buildingCost": 140000,
-        	"wonderCost": 500000,
+        	"wonderCost": 10000000,
         	"techs": [
             			{
                 		"name": "Terraforming",
@@ -327,7 +327,7 @@
 	{
         	"columnNumber": 22,
         	"era": "Future era",
-        	"techCost": 11000000,
+        	"techCost": 2000000,
        		"buildingCost": 200000,
         	"wonderCost": 3000000,
         	"techs": [
