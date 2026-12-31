@@ -147,7 +147,7 @@
         	"requiredTech": "Combustion", 
 		"upgradesTo": "Missile Destroyer",
         	"obsoleteTech": "Particle Physics",
-        	"uniques": [ "Can see invisible [Submarine] units", "[100]% chance to intercept air attacks", "Withdraws before melee combat <with [80]% chance>","[+100]% Strength <vs [Submarine] units>","[+50]% strength <after discovering [Radar]>"],
+        	"uniques": [ "Can see invisible [Submarine] units", "[100]% chance to intercept air attacks", "Withdraws before melee combat <with [80]% chance>","[+100]% Strength <vs [Submarine] units>","[+50]% strength <upon discovering [Radar]>"],
         	"attackSound": "tankshot"
     },
 		{
@@ -385,7 +385,7 @@
 		"upgradesTo": "Battlesuit",
 		"obsoleteTech": "Adamantium",
 		"requiredResource": "Nanomaterial",
-		"uniques": ["[+200]% strength <after discovering [Autonomous Systems]>","[+1] Movement <after discovering [Nuclear Fusion]>"],	
+		"uniques": ["[+200]% strength <upon discovering [Autonomous Systems]>","[+1] Movement <after discovering [Nuclear Fusion]>"],	
 		"attackSound": "machinegun"
 	},
 		{
@@ -398,7 +398,7 @@
 			"upgradesTo": "Giant Death Robot",
 			"obsoleteTech": "Adamantium",
         	"requiredResource": "Nanomaterial",
-        	"uniques": ["Can move after attacking","No defensive terrain bonus","[+200]% strength <after discovering [Autonomous Systems]>"],
+        	"uniques": ["Can move after attacking","No defensive terrain bonus","[+200]% strength <upon discovering [Autonomous Systems]>"],
         	"attackSound": "tankshot" //something electrical
     	},
 		{
@@ -425,7 +425,7 @@
 			"upgradesTo": "Drone Carrier",
         	"obsoleteTech": "Artificial Intelligence",
 			"requiredResource": "Uranium",
-        	"uniques": ["Can carry [4] [Aircraft] units", "[50]% chance to intercept air attacks","[+500]% strength <after discovering [Autonomous Systems]>"]
+        	"uniques": ["Can carry [4] [Aircraft] units", "[50]% chance to intercept air attacks","[+500]% strength <upon discovering [Autonomous Systems]>"]
     	},
 	{
         //Was put here on accident	
@@ -449,7 +449,7 @@
 			"upgradesTo": "Hovertank",
 			"obsoleteTech": "Cybernetics",
        		"requiredResource": "Nanomaterial",
-        	"uniques": [ "[+250]% Strength <vs [Armored] units>","[+200]% strength <after discovering [Autonomous Systems]>","No defensive terrain bonus","Can move after attacking","Unable to capture cities","Ignores terrain cost"],
+        	"uniques": [ "[+250]% Strength <vs [Armored] units>","[+200]% strength <upon discovering [Autonomous Systems]>","No defensive terrain bonus","Can move after attacking","Unable to capture cities","Ignores terrain cost"],
         	"attackSound": "machinegun"
    	},
 
@@ -494,7 +494,7 @@
 		"requiredTech": "Cognitive Technology",
 		"upgradesTo": "Robot Infantry",
 		"obsoleteTech": "Artificial Intelligence",
-		"uniques": ["[+200]% strength <after discovering [Autonomous Systems]>","[+2] Movement <after discovering [Nuclear Fusion]>"],
+		"uniques": ["[+200]% strength <upon discovering [Autonomous Systems]>","[+2] Movement <after discovering [Nuclear Fusion]>"],
 		"requiredResource": "Aluminum",	
 		"promotions": ["Battle Network"],
 		"attackSound": "machinegun"
@@ -652,7 +652,7 @@
 			"obsoleteTech": "Artificial Intelligence",
 			"upgradesTo": "Attack Fighter"
 			"requiredResource": "Nanomaterial",
-        	"uniques": ["[100]% chance to intercept air attacks","[+150]% Strength <vs [Bomber] units>","[+150]% Strength <vs [Helicopter] units>","[+200]% strength <after discovering [Autonomous Systems]>"],
+        	"uniques": ["[100]% chance to intercept air attacks","[+150]% Strength <vs [Bomber] units>","[+150]% Strength <vs [Helicopter] units>","[+200]% strength <upon discovering [Autonomous Systems]>"],
         	"attackSound": "jetgun"
     	},
 	{
@@ -708,7 +708,7 @@
         	"requiredTech": "Implants",
 			"upgradesTo": "Gray-Matter Swarm",
 			"obsoleteTech": "Smart Materials",
-			"uniques": ["Can move after attacking","[+100]% strength <after discovering [Autonomous Systems]>"],
+			"uniques": ["Can move after attacking","[+100]% strength <upon discovering [Autonomous Systems]>"],
 			"promotions": ["Indirect Fire","March"],
         	"attackSound": "jetgun"
     	},
