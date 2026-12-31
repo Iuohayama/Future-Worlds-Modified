@@ -100,7 +100,7 @@
 	},
 	{  
 	"name": "Supercity",
-		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh","Oasis","Flood Plains","Hill"],
+		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow","Hill"],
 		"production": 2000,
     	"gold": 4500,
 		"turnsToBuild": 125,
@@ -111,13 +111,23 @@
 	},
 	{  
 	"name": "Hypercity",
-		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh","Oasis","Flood Plains","Hill","Mountain","Coast","Ocean"],
+		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow","Hill","Mountain","Coast","Ocean"],
 		"production": 40000,
     	"gold": 180000,
 		"turnsToBuild": 125,
 		"techRequired": "Hyperstructures",
 		"uniques": ["[+180000 Gold, +40000 Production, +300 Culture] for each adjacent [City center]", "[+40000 Production] from [Hill] tiles", "[+500 Science] <after adopting [Free Thought]>","[+180000 Gold] <after adopting [Commerce]>",
-			"Gives a defensive bonus of [110]%","Unpillagable"],
+			"Gives a defensive bonus of [120]%","Adjacent enemy units ending their turn take [30] damage","Unpillagable"],
+		"shortcutKey": "C"
+	},
+	{  
+	"name": "Isotropic Node",
+		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow","Hill","Mountain","Coast","Ocean"],
+		"production": 10000,
+    	"gold": 1800,
+		"turnsToBuild": 50,
+		"techRequired": "Smart Materials",
+		"uniques": ["Gives a defensive bonus of [1000]%","Adjacent enemy units ending their turn take [90] damage","Unpillagable"],
 		"shortcutKey": "C"
 	},
 ]
