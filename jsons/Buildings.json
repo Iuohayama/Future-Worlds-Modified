@@ -457,6 +457,15 @@
 		"gold" : 50000,
 		"requiredTech": "Energy Theory"
 	},
+	{
+  "name": "Baryonic Compactor",
+  "cost": 800000,
+  "requiredTech": "Energy Theory",
+  "uniques": [
+    "Instantly consumes [5] [Nanomaterial] <every [1] turns> <if [5] [Nanomaterial] is available>",
+    "Instantly provides [1] [Degenerate Matter] <every [1] turns> <if [5] [Nanomaterial] is available>",
+  ]
+	},
 	//Wonders
 	{
         "name": "Enrichment Centre",
