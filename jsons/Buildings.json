@@ -432,7 +432,7 @@
 		"hurryCostModifier": 700,
 		"production": 40,
 		"happiness": 2,
-		"cityStrength": 40000,
+		"cityStrength": 50000,
 		"cityHealth": 100,
 		"uniques": ["[+50]% Production when constructing [All] buildings [in this city]", "Provides [15] [Nanomaterial]"],
 		"requiredBuilding": "Drone Hive",
@@ -450,21 +450,36 @@
     //New Buildings
 	{	
 	"name": "Dyson Swarm Relay",
-		"cost": 400000,
+		"cost": 250000,
 		"hurryCostModifier": 1000,
 		"cityStrength": 10000,
+		"cityHealth": 250,
 		"production" : 100000,
-		"gold" : 50000,
+		"gold" : 100000,
 		"requiredTech": "Energy Theory"
 	},
 	{
   "name": "Baryonic Compactor",
   "cost": 800000,
+"hurryCostModifier": 1000,
+	"gold": 50000,
+	"production": 50000,	
   "requiredTech": "Energy Theory",
   "uniques": [
     "Instantly consumes [5] [Nanomaterial] <every [1] turns> <if [5] [Nanomaterial] is available>",
     "Instantly provides [1] [Degenerate Matter] <every [1] turns> <if [5] [Nanomaterial] is available>",
   ]
+	},
+	{
+		"name": "Geodesic Field Protector",
+		"cost": 800000,
+		"hurryCostModifier": 2000,
+		"gold": 5000,
+		"happiness": 2,
+		"cityStrength": 500000,
+		"cityHealth": 1000,
+		"uniques": ["[+100]% Strength for cities <in this city> <vs [Orbital]>","[+100]% Strength for cities <in this city> <vs [Orbital Strike]>"],
+		"requiredTech": "Energy Theory"
 	},
 	//Wonders
 	{
