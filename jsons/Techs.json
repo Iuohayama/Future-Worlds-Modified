@@ -86,13 +86,13 @@
      				{
 				"name": "Particle Physics",
 				"row": 6,
-				"prerequisites": ["Telecommunications","Robotics","Mobile Tactics"],
+				"prerequisites": ["Telecommunications","Robotics","Mobile Tactics","Lasers"],
 				"quote": "'Every particle of matter is attracted by or gravitates to every other particle of matter with a force inversely proportional to the squares of their distances.' - Isaac Newton"
 			},
      				 {
 				"name": "Stealth",
 				"row": 8,
-				"prerequisites": ["Advanced Ballistics","Satellites"],
+				"prerequisites": ["Advanced Ballistics","Satellites","Lasers"],
 				"uniques": ["[-600]% enemy spy effectiveness [in all cities]","[+600]% spy effectiveness"],
 				"quote": "'Be extremely subtle, even to the point of formlessness. Be extremely mysterious, even to the point of soundlessness. Thereby you can be the director of the opponent's fate.' - Sun Tzu"
 			}
