@@ -81,24 +81,24 @@
 		"name": "Atomic Bomb",
 		"unitType": "Atomic Bomber",
 		"movement": 1,
-		"strength": 150,
-		"rangedStrength": 150,
+		"strength": 300,
+		"rangedStrength": 300,
 		"range": 10,
 		"cost": 600,
 		"requiredTech": "Nuclear Fission",
 		"promotions" : ["Evasion"],
 		"upgradesTo": "Nuclear Missile",
 "obsoleteTech": "Advanced Ballistics",
-		"uniques": ["Nuclear weapon of Strength [1]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
-			"Blast radius [2]","Consumes [2] [Uranium]","Can only attack [City center] tiles"],
+		"uniques": ["Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
+			"Consumes [2] [Uranium]","Can only attack [City center] tiles"],
 		"attackSound": "nuke"
 	},
 		{
 		"name": "Tsar Bomba",
 		"unitType": "Atomic Bomber",
 		"movement": 1,
-		"strength": 300,
-		"rangedStrength": 300,
+		"strength": 1000,
+		"rangedStrength": 1000,
 		"range": 12,
 		"cost": 800,
 		"uniqueTo": "Russia",
@@ -106,8 +106,8 @@
 		"requiredTech": "Nuclear Fission",
 		"upgradesTo": "Nuclear Missile",
 "obsoleteTech": "Advanced Ballistics",
-		"uniques": ["Nuclear weapon of Strength [10]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
-			"Blast radius [4]","Consumes [3] [Uranium]","Can only attack [City center] tiles"],
+		"uniques": ["Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
+			"Consumes [3] [Uranium]","Can only attack [City center] tiles"],
 		"attackSound": "nuke"
 	},			
 
@@ -241,16 +241,13 @@
 		"name": "Nuclear Missile",
 		"unitType": "Missile",
 		"movement": 1,
-		"strength": 600,
-		"rangedStrength": 600,
+		"strength": 690,
+		"rangedStrength": 690,
 		"range": 50,
 		"cost": 2000,
 		"requiredTech": "Advanced Ballistics",
 		"upgradesTo": "Guided Missile",
-		"uniques": ["Nuclear weapon of Strength [8]",
-		"Blast radius [3]",
-		"Consumes [1] [Uranium]",
-		"Can only attack [City center] tiles"],	
+		"uniques": ["Can only attack [City center] tiles"],	
 		"attackSound": "nuke"
 	},
 		{
@@ -267,9 +264,7 @@
 		"requiredResource": "Uranium",
 		"upgradesTo": "Orbital Strike",
 "obsoleteTech": "Nuclear Fusion",
-		"uniques": ["Nuclear weapon of Strength [20]", "Self-destructs when attacking",
-			"Blast radius [3]",
-		"Can only attack [City center] tiles"],
+		"uniques": ["Can only attack [City center] tiles"],
 		"attackSound": "nuke"
 	},
 		{
@@ -900,10 +895,7 @@
 		"requiredTech": "Nuclear Fusion",
 		"obsoleteTech": "Adamantium",
 		"upgradesTo": "Relativistic Kinetic Impacter",
-		"uniques": ["Nuclear weapon of Strength [100]",
-		"Blast radius [2]",
-		"Consumes [4] [Aluminum]","Can only attack [City center] tiles"
-	],	
+		"uniques": ["Consumes [4] [Aluminum]","Can only attack [City center] tiles"],	
 		"attackSound": "missile"
 	},
 	{
@@ -916,10 +908,7 @@
 		"cost": 1200000,
 		"requiredTech": "Adamantium",
 		"obsoleteTech": "Energy Theory",
-		"uniques": ["Nuclear weapon of Strength [200]",
-		"Blast radius [1]",
-		"Consumes [3] [Nanomaterial]","Can only attack [City center] tiles"
-	],	
+		"uniques": ["Consumes [3] [Nanomaterial]","Can only attack [City center] tiles"],	
 		"attackSound": "missile"
 	},
 	{
