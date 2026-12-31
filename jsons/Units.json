@@ -882,12 +882,12 @@
 		{
 		"name": "Null-Inertia Craft",
 		"unitType": "Nano",
-		"movement": 44,
+		"movement": 47,
 		"strength": 1500000,
 		"cost": 250000,
 		"requiredTech": "Energy Theory",
 		"promotions": ["Casual Telemetry","Inertialess Drive"],
-		"uniques": ["Withdraws before melee combat <with [93]% chance>","[10] additional attacks per turn","Consumes [1] [Degenerative Matter]","Consumes [1] [Exotic Matter]"]
+		"uniques": ["Withdraws before melee combat <with [95]% chance>","[10] additional attacks per turn","Consumes [1] [Degenerative Matter]","Consumes [1] [Exotic Matter]"]
 		},							
 	{
 		"name": "Orbital Strike",
