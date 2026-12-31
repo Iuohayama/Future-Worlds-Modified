@@ -103,9 +103,11 @@
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow","Hill"],
 		"production": 2000,
     	"gold": 4500,
+		"science": 100,
+		"food": 50,
 		"turnsToBuild": 125,
 		"techRequired": "Cybernetics",
-		"uniques": ["[+4500 Gold, +2000 Production, +100 Culture] for each adjacent [City center]", "[+2000 Production] from [Hill] tiles", "[+5 Science] <after adopting [Free Thought]>","[+4500 Gold] <after adopting [Commerce]>",
+		"uniques": ["[+4500 Gold, +2000 Production, +100 Culture] for each adjacent [City center]", "[+2000 Production] from [Hill] tiles", "[+50 Science] <after adopting [Free Thought]>","[+4500 Gold] <after adopting [Commerce]>",
 			"Gives a defensive bonus of [50]%","Unpillagable"],
 		"shortcutKey": "C"
 	},
@@ -114,6 +116,8 @@
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow","Hill","Mountain","Coast","Ocean"],
 		"production": 40000,
     	"gold": 180000,
+		"science": 400,
+		"food": 300,
 		"turnsToBuild": 125,
 		"techRequired": "Hyperstructures",
 		"uniques": ["[+180000 Gold, +40000 Production, +300 Culture] for each adjacent [City center]", "[+40000 Production] from [Hill] tiles", "[+500 Science] <after adopting [Free Thought]>","[+180000 Gold] <after adopting [Commerce]>",
@@ -125,9 +129,10 @@
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow","Hill","Mountain","Coast","Ocean"],
 		"production": 10000,
     	"gold": 1800,
+		"science" 100:,
 		"turnsToBuild": 50,
 		"techRequired": "Smart Materials",
-		"uniques": ["Gives a defensive bonus of [1000]%","Adjacent enemy units ending their turn take [90] damage","Unpillagable"],
+		"uniques": ["Gives a defensive bonus of [1000]%","Adjacent enemy units ending their turn take [90] damage","Can be built outside your borders","Unpillagable"],
 		"shortcutKey": "C"
 	},
 ]
