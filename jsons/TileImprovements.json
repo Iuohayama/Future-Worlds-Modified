@@ -40,7 +40,7 @@
     	"production": 40,
 		"turnsToBuild": 7,
 		"techRequired": "Nanomaterials",
-		"uniques": ["[+5950 Gold] <after discovering [Nanotechnology]>", "[+30 Gold] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+200 Gold]"],
+		"uniques": ["[+5950 Gold] <after discovering [Nanotechnology]>", "[+30 Gold] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+200 Gold]","Tile provides yield without assigned population"],
 		"shortcutKey": "G"
 	},
   {
@@ -95,7 +95,7 @@
 		"techRequired": "Autonomous Systems",
     //Units heal Ten HP when healing next to it
 		"uniques": ["[+50 Gold, +3000 Production] for each adjacent [City center]", "[+10 Production] from [Hill] tiles", "[+50 Science] <after adopting [Free Thought]>", "[+200 Gold] <after adopting [Commerce]>",
-			"Gives a defensive bonus of [50]%", "Only available <with [0] to [0] neighboring [Support Node] tiles>", "Pillaging this improvement yields approximately [+400 Gold]"],
+			"Gives a defensive bonus of [50]%", "Only available <with [0] to [0] neighboring [Support Node] tiles>","Tile provides yield without assigned population", "Pillaging this improvement yields approximately [+400 Gold]"],
 		"shortcutKey": "S"
 	},
 	{  
@@ -108,7 +108,7 @@
 		"turnsToBuild": 125,
 		"techRequired": "Cybernetics",
 		"uniques": ["[+4500 Gold, +2000 Production, +100 Culture] for each adjacent [City center]", "[+2000 Production] from [Hill] tiles", "[+50 Science] <after adopting [Free Thought]>","[+4500 Gold] <after adopting [Commerce]>",
-			"Gives a defensive bonus of [50]%","Unpillagable"],
+			"Gives a defensive bonus of [50]%","Tile provides yield without assigned population","Unpillagable"],
 		"shortcutKey": "C"
 	},
 	{  
@@ -121,8 +121,8 @@
 		"turnsToBuild": 125,
 		"techRequired": "Hyperstructures",
 		"uniques": ["[+180000 Gold, +40000 Production, +300 Culture] for each adjacent [City center]", "[+40000 Production] from [Hill] tiles", "[+500 Science] <after adopting [Free Thought]>","[+180000 Gold] <after adopting [Commerce]>",
-			"Gives a defensive bonus of [120]%","Adjacent enemy units ending their turn take [30] damage","Unpillagable"],
-		"shortcutKey": "C"
+			"Gives a defensive bonus of [120]%","Adjacent enemy units ending their turn take [30] damage","Tile provides yield without assigned population","Unpillagable"],
+		"shortcutKey": "H"
 	},
 	{  
 	"name": "Isotropic Node",
@@ -132,7 +132,7 @@
 		"science" 100:,
 		"turnsToBuild": 50,
 		"techRequired": "Smart Materials",
-		"uniques": ["Gives a defensive bonus of [1000]%","Adjacent enemy units ending their turn take [90] damage","Can be built outside your borders","Unpillagable"],
-		"shortcutKey": "C"
+		"uniques": ["Gives a defensive bonus of [1000]%","Adjacent enemy units ending their turn take [90] damage","Can be built outside your borders","Tile provides yield without assigned population","Unpillagable"],
+		"shortcutKey": "D"
 	},
 ]
