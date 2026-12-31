@@ -15,6 +15,16 @@
         "name": "Orbital",
         "movementType": "Air", 
         },
+    {
+        "name": "Nuke",
+        "movementType": "Land",
+        "uniques": ["Can pass through impassable tiles",
+    "May travel on Water tiles without embarking",
+    "All tiles cost 1 movement",
+    "No defensive terrain bonus",
+    "Cannot capture cities",   
+    "Destroys [All] cities instead of capturing","Can only attack [City center]"] 
+        },
         {
         "name": "Nano",
         "movementType": "Land"
