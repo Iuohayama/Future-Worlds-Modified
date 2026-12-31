@@ -481,6 +481,14 @@
 		"uniques": ["[+100]% Strength for cities <in this city> <vs [Orbital]>","[+100]% Strength for cities <in this city> <vs [Orbital Strike]>"],
 		"requiredTech": "Energy Theory"
 	},
+	{
+	"name": "VR Training Centre",
+		"cost": 2000,
+		"hurryCostModifier": 250,
+		"uniques": ["New [Military] units start with [50] XP [in this city]"],
+		"requiredBuilding": "Military Academy",
+		"requiredTech": "Energy"
+	},
 	//Wonders
 	{
         "name": "Enrichment Centre",
@@ -674,7 +682,22 @@
         "requiredTech": "Hyperstructures",
         "quote": ""
 	},
-
+    //New Wondere
+	{
+  "name": "Dyson Swarm",
+  "isWonder": true,
+  "cost": 4000000,
+  "requiredTech": "Hyperstructures",
+  "uniques": [
+    "Cannot be hurried",
+    "[+1000]% [Production] [in all cities]",
+    "[+1000]% [Science] [in all cities]",
+    "[+1000]% [Gold] [in all cities]",
+    "[+1000]% Strength <for [All] units>",
+    "Provides a [Dyson Swarm Relay] in every city"
+  ],
+  "quote": "A civilization that harvests the entire output of its parent star no longer measures power in megawatts, but in solar luminosities."
+},
 	//National Wonders
 	{
 		"name": "Borehole",
@@ -715,12 +738,12 @@
 	},
 	{
 		"name": "Particle Accelerator",
-		"cost": 400,
+		"cost": 800,
 		"isNationalWonder": true,
 		"science": 8,
 		"specialistSlots": {"Scientist": 5},
 		"uniques": ["Free [Great Scientist] appears", "[+50 Gold] from every [Academy]","[+50 Science] from every [Academy] <after discovering [Artificial Intelligence]>",
-			"[+10000 Gold] from every [Academy] <after discovering [Energy Theory]>", "Only available <if [Research Lab] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [30] per owned city"],
+			"[+100000 Gold] from every [Academy] <after discovering [Energy Theory]>", "Only available <if [Research Lab] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [30] per owned city"],
 		"requiredTech": "Particle Physics"
 	},	
 ]
