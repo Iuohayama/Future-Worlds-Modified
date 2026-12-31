@@ -712,7 +712,7 @@
     "[+1000]% [Science] [in all cities]",
     "[+1000]% [Gold] [in all cities]",
     "[+1000]% Strength <for [All] units>",
-    "Provides a [Dyson Swarm Relay] in every city","Gain control over [100] tiles [in this city]"
+    "Provides a [Dyson Swarm Relay] in every city","Gain control over [5000] tiles [in this city]"
   ],
   "quote": "A civilization that harvests the entire output of its parent star no longer measures power in megawatts, but in solar luminosities."
 },
