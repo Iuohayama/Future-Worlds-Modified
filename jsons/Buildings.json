@@ -275,7 +275,7 @@
 		"name": "Drone Hive",
 		"cost": 40000,
 		"hurryCostModifier": 320,
-		"production": 8,
+		"production": 100,
 		"specialistSlots": {"Engineer": 1},
 		"cityStrength": 1200,
         "cityHealth": 20,
@@ -362,8 +362,8 @@
 	{
 		"name": "AI Network",
 		"cost": 90000,
-		"hurryCostModifier": 800,
-		"cityStrength": 8000,
+		"hurryCostModifier": 1600,
+		"cityStrength": 16000,
 		"cityHealth": 100,
 		"science" : 2000,
 		"culture" : 10,
@@ -432,7 +432,7 @@
 		"hurryCostModifier": 700,
 		"production": 40,
 		"happiness": 2,
-		"cityStrength": 30000,
+		"cityStrength": 40000,
 		"cityHealth": 100,
 		"uniques": ["[+50]% Production when constructing [All] buildings [in this city]", "Provides [15] [Nanomaterial]"],
 		"requiredBuilding": "Drone Hive",
@@ -447,7 +447,16 @@
 		"requiredBuilding": "Distribution Hub",
 		"requiredTech": "Cybernetics"
 	},
-
+    //New Buildings
+	{	
+	"name": "Dyson Swarm Relay",
+		"cost": 400000,
+		"hurryCostModifier": 1000,
+		"cityStrength": 10000,
+		"production" : 100000,
+		"gold" : 50000,
+		"requiredTech": "Energy Theory"
+	},
 	//Wonders
 	{
         "name": "Enrichment Centre",
