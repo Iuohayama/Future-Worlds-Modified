@@ -79,7 +79,7 @@
     },
 		{
 		"name": "Atomic Bomb",
-		"unitType": "Atomic Bomber",
+		"unitType": "Nuke",
 		"movement": 1,
 		"strength": 300,
 		"rangedStrength": 300,
@@ -95,7 +95,7 @@
 	},
 		{
 		"name": "Tsar Bomba",
-		"unitType": "Atomic Bomber",
+		"unitType": "Nuke",
 		"movement": 1,
 		"strength": 1000,
 		"rangedStrength": 1000,
@@ -239,7 +239,7 @@
     },
 	    {
 		"name": "Nuclear Missile",
-		"unitType": "Missile",
+		"unitType": "Nuke",
 		"movement": 1,
 		"strength": 690,
 		"rangedStrength": 690,
@@ -252,7 +252,7 @@
 	},
 		{
 		"name": "Russian Nuclear Missile",
-		"unitType": "Missile",
+		"unitType": "Nuke",
 		"movement": 1,
 		"strength": 2400,
 		"rangedStrength": 2400,
@@ -900,7 +900,7 @@
 		},							
 	{
 		"name": "Orbital Strike",
-		"unitType": "Orbital Strike",
+		"unitType": "Nuke",
 		"movement": 1,
 		"strength": 30000,
 		"rangedStrength": 30000,
@@ -914,7 +914,7 @@
 	},
 	{
 		"name": "Relativistic Kinetic Impacter",
-		"unitType": "Orbital",
+		"unitType": "Nuke",
 		"movement": 1,
 		"strength": 60000,
 		"rangedStrength": 60000,
@@ -955,12 +955,12 @@
 	},
 		{
         	"name": "Zenith Reflector",
-        	"unitType": "Orbital",
+        	"unitType": "Nuke",
         	"strength": 9000000,
         	"rangedStrength": 900000,
        		"range": 200,
         	"cost": 600000,
-			"movement": 3,
+			"movement": 100,
         	"requiredTech": "Energy Theory",
         	"uniques": ["Damage taken from interception reduced by [75]%","[+200] Sight","Can see over obstacles","Consumes [2] [Degenerative Matter]","Consumes [1] [Exotic Matter]","[2] Additional attack per turn","[This Unit] heals [100] HP <upon entering combat> <when attacking>"],
 			"promotions": ["Evasion"],
