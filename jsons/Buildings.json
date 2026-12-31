@@ -564,8 +564,10 @@
 	{
         "name": "Orbital Refinery",
         "isWonder": true,
+		"costs": 200000,
+		"greatPersonPoints": { "Great Engineer": 1000 },
 		"specialistSlots": {"Engineer": 30},
-		"uniques": ["[+400 Production] from every [Factory]", "[+5000 Production] from every [Nanomaterial Plant]", "Provides [100] [Nanomaterial]"],
+		"uniques": ["[+1000 Production] from every [Factory]", "[+5000 Production] from every [Nanomaterial Plant]", "Provides [125] [Nanomaterial]"],
         "requiredTech": "Human Augmentation",
         "quote": ""
 	},
