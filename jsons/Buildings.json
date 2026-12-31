@@ -503,7 +503,7 @@
 		"cityHealth": 1000,
 		"uniques": ["[+50]% Production from every Trade Route","[+100]% Strength for cities <in this city> <vs [Orbital Strike]>","[+10]% Strength for cities","[1] population [in all cities] <upon turn start> <every [1] turns>",
 		"[50] population [in all cities]","Population loss from nuclear attacks [-1000]% [in this city]",
-"Damage to garrison from nuclear attacks [-1000]% [in this city],"Gain control over [5] tiles [in this city]",
+"Damage to garrison from nuclear attacks [-1000]% [in this city]","Gain control over [5] tiles [in this city]",
 	    "[100]% Food is carried over after population increases [in this city]"],
 		"requiredTech": "Energy Theory"
 	},
