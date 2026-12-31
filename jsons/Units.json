@@ -293,8 +293,8 @@
     "May travel on Water tiles without embarking",
     "All tiles cost 1 movement",
     "No defensive terrain bonus",
-    "[Enemies in a [1]-tile radius] takes [40] damage <upon attacking>",
-    "Destroys [non-[Capital]] cities instead of capturing",
+    "[Enemies in a [4]-tile radius] takes [40] damage <upon attacking>",
+    "Destroys [All] cities instead of capturing",
     "Self-destructs when attacking"
   ]
 	},
