@@ -134,7 +134,7 @@
 		"upgradesTo": "VTOL",
 		"obsoleteTech": "Distributed Computing",
        		"requiredResource": "Aluminum",
-        	"uniques": [ "[+250]% Strength <vs [Armored] units>","No defensive terrain bonus","Can move after attacking","Unable to capture cities","Withdraws before melee combat <with [40]% chance>","[+150]% strength <after discovering [Mobile Tactics]>"],
+        	"uniques": [ "[+250]% Strength <vs [Armored] units>","No defensive terrain bonus","Can move after attacking","Unable to capture cities","Withdraws before melee combat <with [40]% chance>","[+150]% strength <upon discovering [Mobile Tactics]>"],
         	"attackSound": "machinegun"
     },
 	 	{
@@ -161,7 +161,7 @@
         	"requiredTech": "Electronics",
 		"upgradesTo": "Missile Cruiser",
         	"obsoleteTech": "Robotics",
-			"uniques": ["[+50]% strength <after discovering [Radar]>"],
+			"uniques": ["[+50]% strength <upon discovering [Radar]>"],
 		"requiredResource": "Oil",
         	"promotions": ["Indirect Fire"],
         	"attackSound": "shipguns"
@@ -192,7 +192,7 @@
         	"requiredTech": "Telecommunications",
 		"upgradesTo": "Cybersub",
         	"obsoleteTech": "Neural Interface",
-        	"uniques": ["[+75]% Strength <when attacking>","Can only attack [Water] tiles", "[+1] Sight","Can carry [3] [Missile] units","[+200]% strength <after discovering [High-Energy Physics]>","[+200]% strength <after discovering [Autonomous Systems]>"],
+        	"uniques": ["[+75]% Strength <when attacking>","Can only attack [Water] tiles", "[+1] Sight","Can carry [3] [Missile] units","[+200]% strength <upon discovering [High-Energy Physics]>","[+200]% strength <upon discovering [Autonomous Systems]>"],
         	"attackSound": "torpedo"
     },
 		{
@@ -204,7 +204,7 @@
         	"requiredTech": "Electronics",
 		"upgradesTo": "Supercarrier",
         	"obsoleteTech": "Robotics",
-        	"uniques": ["Cannot attack","Can carry [2] [Aircraft] units","[+50]% strength <after discovering [Radar]>"],
+        	"uniques": ["Cannot attack","Can carry [2] [Aircraft] units","[+50]% strength <upon discovering [Radar]>"],
     },
 		{
         	"name": "Jet Fighter",
@@ -284,7 +284,7 @@
 	{
   "name": "Ballistic Warhead",
   "unitType": "Armored",
-  "movement": 8,
+  "movement": 16,
   "strength": 120,
   "cost": 500,
   "requiredTech": "Rocketry",
@@ -293,8 +293,8 @@
     "May travel on Water tiles without embarking",
     "All tiles cost 1 movement",
     "No defensive terrain bonus",
-    "[Adjacent enemy units] takes [40] damage <upon attacking>",
-    "Destroys [All] cities instead of capturing",
+    "[Adjacent [All] units] takes [40] damage <upon attacking>",
+    "Destroys [All] cities instead of capturing","Cannot capture cities",
     "Self-destructs when attacking"],
 	"attackSound": "nuke"
 	},
