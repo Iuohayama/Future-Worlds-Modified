@@ -103,10 +103,10 @@
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh","Oasis","Flood Plains","Hill"],
 		"production": 2000,
     	"gold": 4500,
-		"turnsToBuild": 100,
+		"turnsToBuild": 125,
 		"techRequired": "Cybernetics",
 		"uniques": ["[+4500 Gold, +2000 Production, +100 Culture] for each adjacent [City center]", "[+2000 Production] from [Hill] tiles", "[+5 Science] <after adopting [Free Thought]>","[+4500 Gold] <after adopting [Commerce]>",
-			"Gives a defensive bonus of [50]%","Pillaging this improvement yields approximately [+2000 Gold]"],
+			"Gives a defensive bonus of [50]%","Unpillagable"],
 		"shortcutKey": "C"
 	},
 	{  
@@ -117,7 +117,7 @@
 		"turnsToBuild": 125,
 		"techRequired": "Hyperstructures",
 		"uniques": ["[+180000 Gold, +40000 Production, +300 Culture] for each adjacent [City center]", "[+40000 Production] from [Hill] tiles", "[+500 Science] <after adopting [Free Thought]>","[+180000 Gold] <after adopting [Commerce]>",
-			"Gives a defensive bonus of [110]%","Pillaging this improvement yields approximately [+40000 Gold]"],
+			"Gives a defensive bonus of [110]%","Unpillagable"],
 		"shortcutKey": "C"
 	},
 ]
