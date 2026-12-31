@@ -431,8 +431,9 @@
         	"uniques": ["Can carry [4] [Aircraft] units", "[50]% chance to intercept air attacks","[+500]% strength <after discovering [Autonomous Systems]>"]
     	},
 	{
-        	"name": "Drone Carrier",
-        	"unitType": "Land",
+        //Was put here on accident	
+		"name": "Drone Carrier",
+        	"unitType": "Gunpowder",
         	"movement": 10,
         	"strength": 3000,
         	"cost": 50000,
@@ -555,7 +556,7 @@
         	"cost": 400000,
         	"requiredTech": "Smart Materials",
 			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[5] additional attacks per turn","Consumes [1] [Degenerative Matter]","Consumes [1] [Exotic Matter]"],
-			"promotions": ["Indirect Fire","Inertialess Gravity","Casual Telemetry"],
+			"promotions": ["Indirect Fire","Inertialess Drive","Casual Telemetry"],
     	},
 	{
         	"name": "Coherent-Horizon Array",
@@ -567,7 +568,7 @@
         	"cost": 1500000,
         	"requiredTech": "Energy Theory",
 			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[1] additional attacks per turn","Must set up to ranged attack","Consumes [1] [Degenerative Matter]","Consumes [2] [Exotic Matter]"],
-			"promotions": ["Indirect Fire","Inertialess Gravity","Casual Telemetry"],
+			"promotions": ["Indirect Fire","Inertialess Drive","Casual Telemetry"],
     	},
 		{
 		"name": "Bio-Titan",
