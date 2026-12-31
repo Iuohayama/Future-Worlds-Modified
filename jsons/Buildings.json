@@ -436,7 +436,7 @@
 		"cityHealth": 100,
 		"uniques": ["[+50]% Production when constructing [All] buildings [in this city]", "Provides [15] [Nanomaterial]",
 		"Population loss from nuclear attacks [-2000]% [in this city]",
-"Damage to garrison from nuclear attacks [-2000]% [in this city]",],
+"Damage to garrison from nuclear attacks [-2000]% [in this city]","Gain control over [5] tiles [in this city]"],
 		"requiredBuilding": "Drone Hive",
 		"requiredTech": "Cybernetics"
 	},
@@ -503,7 +503,7 @@
 		"cityHealth": 1000,
 		"uniques": ["[+50]% Production from every Trade Route","[+100]% Strength for cities <in this city> <vs [Orbital Strike]>","[+10]% Strength for cities","[1] population [in all cities] <upon turn start> <every [1] turns>",
 		"[50] population [in all cities]","Population loss from nuclear attacks [-1000]% [in this city]",
-"Damage to garrison from nuclear attacks [-1000]% [in this city]",
+"Damage to garrison from nuclear attacks [-1000]% [in this city],"Gain control over [5] tiles [in this city]",
 	    "[100]% Food is carried over after population increases [in this city]"],
 		"requiredTech": "Energy Theory"
 	},
@@ -700,7 +700,7 @@
         "requiredTech": "Hyperstructures",
         "quote": ""
 	},
-    //New Wondere
+    //New Wonders
 	{
   "name": "Dyson Swarm",
   "isWonder": true,
@@ -712,7 +712,7 @@
     "[+1000]% [Science] [in all cities]",
     "[+1000]% [Gold] [in all cities]",
     "[+1000]% Strength <for [All] units>",
-    "Provides a [Dyson Swarm Relay] in every city"
+    "Provides a [Dyson Swarm Relay] in every city,"Gain control over [100] tiles [in this city]"
   ],
   "quote": "A civilization that harvests the entire output of its parent star no longer measures power in megawatts, but in solar luminosities."
 },
