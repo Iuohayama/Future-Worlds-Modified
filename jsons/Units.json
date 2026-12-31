@@ -281,9 +281,23 @@
         	"uniques": ["[-100]% maintenance costs"],
         	"attackSound": "missile"
     },
-
-
-	
+	{
+  "name": "Ballistic Warhead",
+  "unitType": "Armored",
+  "movement": 8,
+  "strength": 120,
+  "cost": 500,
+  "requiredTech": "Rocketry",
+  "uniques": [
+    "Can pass through impassable tiles",
+    "May travel on Water tiles without embarking",
+    "All tiles cost 1 movement",
+    "No defensive terrain bonus",
+    "[Enemies in a [1]-tile radius] takes [40] damage <upon attacking>",
+    "Destroys [non-[Capital]] cities instead of capturing",
+    "Self-destructs when attacking"
+  ]
+	},
 	// New Units
 	// Information era
 
