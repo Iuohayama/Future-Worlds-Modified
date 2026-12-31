@@ -80,7 +80,7 @@
 		{
 		"name": "Atomic Bomb",
 		"unitType": "Nuke",
-		"movement": 1,
+		"movement": 7,
 		"strength": 300,
 		"rangedStrength": 300,
 		"range": 10,
@@ -96,7 +96,7 @@
 		{
 		"name": "Tsar Bomba",
 		"unitType": "Nuke",
-		"movement": 1,
+		"movement": 6,
 		"strength": 1000,
 		"rangedStrength": 1000,
 		"range": 12,
@@ -240,7 +240,7 @@
 	    {
 		"name": "Nuclear Missile",
 		"unitType": "Nuke",
-		"movement": 1,
+		"movement": 16,
 		"strength": 690,
 		"rangedStrength": 690,
 		"range": 50,
@@ -253,7 +253,7 @@
 		{
 		"name": "Russian Nuclear Missile",
 		"unitType": "Nuke",
-		"movement": 1,
+		"movement": 16,
 		"strength": 2400,
 		"rangedStrength": 2400,
 		"range": 50,
@@ -281,23 +281,6 @@
         	"uniques": ["[-100]% maintenance costs"],
         	"attackSound": "missile"
     },
-	{
-  "name": "Ballistic Warhead",
-  "unitType": "Armored",
-  "movement": 16,
-  "strength": 120,
-  "cost": 500,
-  "requiredTech": "Rocketry",
-  "uniques": [
-    "Can pass through impassable tiles",
-    "May travel on Water tiles without embarking",
-    "All tiles cost 1 movement",
-    "No defensive terrain bonus",
-    "[Adjacent [All] units] takes [40] damage <upon attacking>",
-    "Destroys [All] cities instead of capturing","Cannot capture cities",
-    "Self-destructs when attacking"],
-	"attackSound": "nuke"
-	},
 	// New Units
 	// Information era
 
@@ -901,7 +884,7 @@
 	{
 		"name": "Orbital Strike",
 		"unitType": "Nuke",
-		"movement": 1,
+		"movement": 80,
 		"strength": 30000,
 		"rangedStrength": 30000,
 		"range": 150,
@@ -915,7 +898,7 @@
 	{
 		"name": "Relativistic Kinetic Impacter",
 		"unitType": "Nuke",
-		"movement": 1,
+		"movement": 90,
 		"strength": 60000,
 		"rangedStrength": 60000,
 		"range": 150,
