@@ -955,7 +955,7 @@
 	},
 		{
         	"name": "Zenith Reflector",
-        	"unitType": "Nuke",
+        	"unitType": "Orbital",
         	"strength": 9000000,
         	"rangedStrength": 900000,
        		"range": 200,
