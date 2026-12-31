@@ -569,7 +569,7 @@
         	"movement": 44,
         	"strength": 80000,
         	"rangedStrength": 140000,
-        	"cost": 400000,
+        	"cost": 600000,
         	"requiredTech": "Energy Theory",
 			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[1] additional attacks per turn","Must set up to ranged attack","Consumes [1] [Degenerative Matter]","Consumes [2] [Exotic Matter]"],
 			"promotions": ["Indirect Fire","Inertialess Gravity","Casual Telemetry"],
@@ -673,6 +673,7 @@
 			"movement": 2,
         	"requiredTech": "Artificial Intelligence",
 			"obsoleteTech": "Energy Theory",
+			"upgradesTo": "Zenith Reflector",
 			"requiredResource": "Nanomaterial",
         	"uniques": ["[100]% chance to intercept air attacks","[+150]% Strength <vs [Bomber] units>","[+150]% Strength <vs [Helicopter] units>","[1] additional attacks per turn"],
         	"attackSound": "missile"
