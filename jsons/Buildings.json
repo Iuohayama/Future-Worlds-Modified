@@ -704,7 +704,7 @@
 	{
   "name": "Dyson Swarm",
   "isWonder": true,
-  "cost": 12000000,
+  "cost": 16000000,
   "requiredTech": "Hyperstructures",
   "uniques": [
     "Cannot be hurried",
