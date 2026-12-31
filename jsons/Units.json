@@ -559,8 +559,7 @@
         	"rangedStrength": 14000,
         	"cost": 100000,
         	"requiredTech": "Smart Materials",
-			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[5] additional attacks per turn"],
-			"requiredResource": "Degenerative Matter",
+			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[5] additional attacks per turn","Consumes [1] [Degenerative Matter]","Consumes [1] [Exotic Matter]"],
 			"promotions": ["Indirect Fire","Inertialess Gravity","Casual Telemetry"],
     	},
 	{
@@ -572,7 +571,7 @@
         	"rangedStrength": 140000,
         	"cost": 400000,
         	"requiredTech": "Energy Theory",
-			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[1] additional attacks per turn","Must set up to ranged attack","Consumes [2] [Degenerative Matter]"],
+			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[1] additional attacks per turn","Must set up to ranged attack","Consumes [1] [Degenerative Matter]","Consumes [2] [Exotic Matter]"],
 			"promotions": ["Indirect Fire","Inertialess Gravity","Casual Telemetry"],
     	},
 		{
@@ -886,7 +885,7 @@
 		"cost": 250000,
 		"requiredTech": "Energy Theory",
 		"promotions": ["Casual Telemetry","Inertialess Drive"],
-		"uniques": ["Withdraws before melee combat <with [93]% chance>","[10] additional attacks per turn","Consumes [1] [Degenerative Matter]"]
+		"uniques": ["Withdraws before melee combat <with [93]% chance>","[10] additional attacks per turn","Consumes [1] [Degenerative Matter]","Consumes [1] [Exotic Matter]"]
 		},							
 	{
 		"name": "Orbital Strike",
@@ -949,6 +948,19 @@
 		"cost": 31000,
 		"requiredTech": "Autonomous Systems"
 	},
+		{
+        	"name": "Zenith Reflector",
+        	"unitType": "Orbital",
+        	"strength": 100000,
+        	"rangedStrength": 100000,
+       		"range": 200,
+        	"cost": 1000000,
+			"movement": 3,
+        	"requiredTech": "Energy Theory",
+        	"uniques": ["Damage taken from interception reduced by [75]%","[+200] Sight","Can see over obstacles","Consumes [2] [Degenerative Matter]","Consumes [1] [Exotic Matter]"],
+			"promotions": ["Evasion"],
+        	"attackSound": "gdrAttack"
+    },
 	//Spaceship parts
 		{
         	"name": "SS Booster",
