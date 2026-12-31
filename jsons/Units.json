@@ -247,7 +247,7 @@
 		"cost": 2000,
 		"requiredTech": "Advanced Ballistics",
 		"upgradesTo": "Guided Missile",
-		"uniques": ["Can only attack [City center] tiles"],	
+		"uniques": ["Can only attack [City center] tiles","Self-destructs when attacking"],	
 		"attackSound": "nuke"
 	},
 		{
@@ -264,7 +264,7 @@
 		"requiredResource": "Uranium",
 		"upgradesTo": "Orbital Strike",
 "obsoleteTech": "Nuclear Fusion",
-		"uniques": ["Can only attack [City center] tiles"],
+		"uniques": ["Can only attack [City center] tiles","Self-destructs when attacking"],
 		"attackSound": "nuke"
 	},
 		{
@@ -909,7 +909,7 @@
 		"requiredTech": "Nuclear Fusion",
 		"obsoleteTech": "Adamantium",
 		"upgradesTo": "Relativistic Kinetic Impacter",
-		"uniques": ["Consumes [4] [Aluminum]","Can only attack [City center] tiles"],	
+		"uniques": ["Consumes [4] [Aluminum]","Can only attack [City center] tiles","Self-destructs when attacking"],	
 		"attackSound": "missile"
 	},
 	{
@@ -922,7 +922,7 @@
 		"cost": 1200000,
 		"requiredTech": "Adamantium",
 		"obsoleteTech": "Energy Theory",
-		"uniques": ["Consumes [3] [Nanomaterial]","Can only attack [City center] tiles"],	
+		"uniques": ["Consumes [3] [Nanomaterial]","Can only attack [City center] tiles","Self-destructs when attacking"],	
 		"attackSound": "missile"
 	},
 	{
