@@ -129,7 +129,7 @@
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow","Hill","Mountain","Coast","Ocean"],
 		"production": 10000,
     	"gold": 1800,
-		"science" 100:,
+		"science": 100,
 		"turnsToBuild": 50,
 		"techRequired": "Smart Materials",
 		"uniques": ["Gives a defensive bonus of [1000]%","Adjacent enemy units ending their turn take [90] damage","Can be built outside your borders","Tile provides yield without assigned population","Unpillagable"],
