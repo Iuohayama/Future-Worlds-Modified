@@ -560,7 +560,7 @@
         	"cost": 100000,
         	"requiredTech": "Smart Materials",
 			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[5] additional attacks per turn"],
-			"requiredResource": "Nanomaterial",
+			"requiredResource": "Degenerative Matter",
 			"promotions": ["Indirect Fire","Inertialess Gravity","Casual Telemetry"],
     	},
 	{
@@ -572,8 +572,7 @@
         	"rangedStrength": 140000,
         	"cost": 400000,
         	"requiredTech": "Energy Theory",
-			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[1] additional attacks per turn","Must set up to ranged attack"],
-			"requiredResource": "Nanomaterial",
+			"uniques": ["Can move after attacking","Withdraws before melee combat <with [93]% chance>","[1] additional attacks per turn","Must set up to ranged attack","Consumes [2] [Degenerative Matter]"],
 			"promotions": ["Indirect Fire","Inertialess Gravity","Casual Telemetry"],
     	},
 		{
@@ -771,21 +770,21 @@
 		"strength": 4000,
 		"cost": 90000,
 		"requiredTech": "Nanotechnology",
-		"upgradesTo": "Nexus",
+		"upgradesTo": "NXS",
 		"obsoleteTech": "Energy Theory",
 		"requiredResource": "Nanomaterial",
 		"uniques": ["Ignores terrain cost", "Withdraws before melee combat <with [70]% chance>"],
 		"promotions": ["March", "Nanoswarm"]
 	},
 		{
-        	"name": "Nexus",
+        	"name": "NXS",
         	"unitType": "Nano",
         	"movement": 44,
         	"strength": 4000000,
 			"interceptRange": 20,
         	"cost": 500000,
         	"requiredTech": "Smart Materials",
-        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost","Can carry [1] [Missile] units","Can carry [1] [Aircraft] units", "Withdraws before melee combat <with [93]% chance>","Consumes [1] [Nanomaterial]","[7] additional attacks per turn","Unable to capture cities"],
+        	"uniques": [ "[40]% chance to intercept air attacks","No defensive terrain bonus","Ignores terrain cost", "Withdraws before melee combat <with [93]% chance>","Consumes [3] [Degenerative Matter]","Consumes [1] [Antimatter]","[7] additional attacks per turn","Unable to capture cities"],
 			"promotions": ["Cover I", "Nanoswarm", "Command Nexus","Inertialess Drive","Casual Telemetry"],
    	},
 		{
@@ -885,10 +884,9 @@
 		"movement": 44,
 		"strength": 800000,
 		"cost": 250000,
-		"requiredResource": "Nanomaterial",
 		"requiredTech": "Energy Theory",
 		"promotions": ["Casual Telemetry","Inertialess Drive"],
-		"uniques": ["Withdraws before melee combat <with [93]% chance>","[10] additional attacks per turn"]
+		"uniques": ["Withdraws before melee combat <with [93]% chance>","[10] additional attacks per turn","Consumes [1] [Degenerative Matter]"]
 		},							
 	{
 		"name": "Orbital Strike",
