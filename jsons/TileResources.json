@@ -5,12 +5,34 @@
 		"revealedBy": "Nanomaterials",
 		"production": 1
 	},
-
-
-
-
-
-
-
-
+	{
+  "name": "Exotic Matter",
+  "resourceType": "Strategic",
+  "revealedBy": "Energy Theory",
+  "uniques": [
+    "Stockpiled",
+    "Cannot be traded",
+    "Cannot be found on map"
+  ]
+	},
+	{
+  "name": "Degenerative Matter",
+  "resourceType": "Strategic",
+  "revealedBy": "Cybernetics",
+  "uniques": [
+    "Stockpiled",
+    "Cannot be traded",
+    "Cannot be found on map"
+  ]
+	},
+	{
+  "name": "Antimatter",
+  "resourceType": "Strategic",
+  "revealedBy": "Energy Theory",
+  "uniques": [
+    "Stockpiled",
+    "Cannot be traded",
+    "Cannot be found on map"
+  ]
+	}
 ]
