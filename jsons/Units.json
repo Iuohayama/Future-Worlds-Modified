@@ -295,8 +295,8 @@
     "No defensive terrain bonus",
     "[Enemies in a [4]-tile radius] takes [40] damage <upon attacking>",
     "Destroys [All] cities instead of capturing",
-    "Self-destructs when attacking"
-  ]
+    "Self-destructs when attacking"],
+	"attackSound": "nuke"
 	},
 	// New Units
 	// Information era
