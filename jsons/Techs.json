@@ -311,7 +311,9 @@
                 		"name": "Energy Theory",
                 		"row": 8,
                 		"prerequisites": ["Artificial Intelligence", "Nanotechnology"],
-						"uniques": ["[+200]% Strength <for [all] units>","[All] units gain the [Inertialess Drive] promotion","All newly-trained [All] units [in all cities] receive the [Inertialess Drive] promotion","[-9000000]% enemy spy effectiveness [in all cities]","[+9000000]% spy effectiveness"],
+						"uniques": ["[+200]% Strength <for [all] units>","[All] units gain the [Inertialess Drive] promotion","All newly-trained [All] units [in all cities] receive the [Inertialess Drive] promotion","[-9000000]% enemy spy effectiveness [in all cities]","[+9000000]% spy effectiveness",
+						"All cities expand their borders by [12] tiles",
+                        "Newly founded cities receive [12] additional tiles"],
                 		"quote": "'Instead of worrying about what you cannot control, shift your energy to what you can create.' - Roy T. Bennett" 
             		},
 				{
