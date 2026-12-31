@@ -291,9 +291,9 @@
 	{
         	"columnNumber": 21,
         	"era": "Future era",
-        	"techCost": 3000000,
+        	"techCost": 7000000,
        		"buildingCost": 140000,
-        	"wonderCost": 300000,
+        	"wonderCost": 500000,
         	"techs": [
             			{
                 		"name": "Terraforming",
@@ -312,7 +312,7 @@
                 		"name": "Energy Theory",
                 		"row": 8,
                 		"prerequisites": ["Artificial Intelligence", "Nanotechnology"],
-						"uniques": ["[+200]% Strength <for [all] units>","[All] units gain the [Inertialess Drive] promotion","All newly-trained [All] units [in all cities] receive the [Inertialess Drive] promotion"],
+						"uniques": ["[+200]% Strength <for [all] units>","[All] units gain the [Inertialess Drive] promotion","All newly-trained [All] units [in all cities] receive the [Inertialess Drive] promotion","[-9000000]% enemy spy effectiveness [in all cities]","[+9000000]% spy effectiveness"],
                 		"quote": "'Instead of worrying about what you cannot control, shift your energy to what you can create.' - Roy T. Bennett" 
             		},
 				{
@@ -327,7 +327,7 @@
 	{
         	"columnNumber": 22,
         	"era": "Future era",
-        	"techCost": 3000000,
+        	"techCost": 11000000,
        		"buildingCost": 200000,
         	"wonderCost": 3000000,
         	"techs": [
@@ -357,7 +357,7 @@
 	{
         	"columnNumber": 23,
         	"era": "Future era",
-        	"techCost": 4000000,
+        	"techCost": 9000000,
         	"buildingCost": 240000,
        		"wonderCost": 6000000,
         		"techs": [
