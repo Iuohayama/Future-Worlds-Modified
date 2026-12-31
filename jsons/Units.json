@@ -817,7 +817,7 @@
 	},
 		{
         	"name": "Suborbital Bomber",
-        	"unitType": "Bomber",
+        	"unitType": "Orbital",
         	"strength": 10000,
         	"rangedStrength": 10000,
        		"range": 100,
@@ -892,7 +892,7 @@
 		},							
 	{
 		"name": "Orbital Strike",
-		"unitType": "Orbital",
+		"unitType": "Orbital Strike",
 		"movement": 1,
 		"strength": 30000,
 		"rangedStrength": 30000,
