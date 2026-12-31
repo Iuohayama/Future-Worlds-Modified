@@ -67,7 +67,7 @@
 		"hurryCostModifier": 200,
 		"cityStrength": 400,
         "cityHealth": 35,
-		"uniques": ["Population loss from nuclear attacks [-10]% [in this city]",
+		"uniques": ["Population loss from nuclear attacks [-50]% [in this city]",
 			"Only available <in cities with a [Server Hub]>"],
 		"requiredBuilding": "Bomb Shelter",
 		"requiredTech": "Artificial Environments"
@@ -434,7 +434,9 @@
 		"happiness": 2,
 		"cityStrength": 50000,
 		"cityHealth": 100,
-		"uniques": ["[+50]% Production when constructing [All] buildings [in this city]", "Provides [15] [Nanomaterial]"],
+		"uniques": ["[+50]% Production when constructing [All] buildings [in this city]", "Provides [15] [Nanomaterial]",
+		"Population loss from nuclear attacks [-2000]% [in this city]",
+"Damage to garrison from nuclear attacks [-2000]% [in this city]",],
 		"requiredBuilding": "Drone Hive",
 		"requiredTech": "Cybernetics"
 	},
@@ -460,34 +462,50 @@
 	},
 	{
   "name": "Baryonic Compactor",
-  "cost": 800000,
+  "cost": 1500000,
 "hurryCostModifier": 1000,
 	"gold": 50000,
 	"production": 50000,	
   "requiredTech": "Energy Theory",
   "uniques": [
     "Instantly consumes [5] [Nanomaterial] <every [1] turns> <if [5] [Nanomaterial] is available>",
-    "Instantly provides [1] [Degenerate Matter] <every [1] turns> <if [5] [Nanomaterial] is available>",
+    "Instantly provides [1] [Degenerative Matter] <every [1] turns> <if [5] [Nanomaterial] is available>",
   ]
 	},
 	{
 		"name": "Geodesic Field Protector",
-		"cost": 800000,
+		"cost": 1500000,
 		"hurryCostModifier": 2000,
 		"gold": 5000,
 		"happiness": 2,
-		"cityStrength": 500000,
+		"cityStrength": 1000000,
 		"cityHealth": 1000,
-		"uniques": ["[+100]% Strength for cities <in this city> <vs [Orbital]>","[+100]% Strength for cities <in this city> <vs [Orbital Strike]>"],
+		"uniques": ["[+100]% Strength for cities <in this city> <vs [Orbital]>","[+100]% Strength for cities <in this city> <vs [Orbital Strike]>",
+		"Population loss from nuclear attacks [-5000000]% [in this city]",
+"Damage to garrison from nuclear attacks [-5000000]% [in this city]"],
 		"requiredTech": "Energy Theory"
 	},
 	{
-	"name": "VR Training Centre",
-		"cost": 2000,
-		"hurryCostModifier": 250,
-		"uniques": ["New [Military] units start with [50] XP [in this city]"],
-		"requiredBuilding": "Military Academy",
-		"requiredTech": "Energy"
+	"name": "Matter-Assembly Foundry",
+		"cost": 400000,
+		"hurryCostModifier": 2000,
+		"uniques": ["New [Military] units start with [50] XP [in this city]","[+50]% Production when constructing [Military] units [in this city]"],
+		"requiredTech": "Energy Theory"
+	},
+	{
+		"name": "Metric Transit Hub",
+		"cost": 1500000,
+		"hurryCostModifier": 2000,
+		"gold": 5000,
+		"happiness": 2,
+		"food": 2000
+		"cityStrength": 100000,
+		"cityHealth": 1000,
+		"uniques": ["[+50]% Production from every Trade Route","[+100]% Strength for cities <in this city> <vs [Orbital Strike]>","[+10]% Strength for cities","[1] population [in all cities] <upon turn start> <every [1] turns>",
+		"[50] population [in all cities]","Population loss from nuclear attacks [-1000]% [in this city]",
+"Damage to garrison from nuclear attacks [-1000]% [in this city]",
+	    "[100]% Food is carried over after population increases [in this city]"],
+		"requiredTech": "Energy Theory"
 	},
 	//Wonders
 	{
@@ -686,7 +704,7 @@
 	{
   "name": "Dyson Swarm",
   "isWonder": true,
-  "cost": 4000000,
+  "cost": 12000000,
   "requiredTech": "Hyperstructures",
   "uniques": [
     "Cannot be hurried",
@@ -740,9 +758,10 @@
 		"name": "Particle Accelerator",
 		"cost": 800,
 		"isNationalWonder": true,
-		"science": 8,
+		"science": 35,
+		"percentStatBonus": {"science": 100},
 		"specialistSlots": {"Scientist": 5},
-		"uniques": ["Free [Great Scientist] appears", "[+50 Gold] from every [Academy]","[+50 Science] from every [Academy] <after discovering [Artificial Intelligence]>",
+		"uniques": ["Free [Great Scientist] appears", "[+50 Gold] from every [Academy]","[+500 Science] from every [Academy] <after discovering [Artificial Intelligence]>",
 			"[+100000 Gold] from every [Academy] <after discovering [Energy Theory]>", "Only available <if [Research Lab] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [30] per owned city"],
 		"requiredTech": "Particle Physics"
 	},	
