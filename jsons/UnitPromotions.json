@@ -31,6 +31,6 @@
 	{
   "name": "Casual Telemetry",
   "uniques": [
-    "[+10]% Strength <for every [Military] unit> <within [10] tiles>"]
+    "[+10]% Strength <for every [{Friendly} Military] units> <within [40] tiles>"]
 	}
 ]
