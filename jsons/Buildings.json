@@ -435,8 +435,7 @@
 		"cityStrength": 50000,
 		"cityHealth": 100,
 		"uniques": ["[+50]% Production when constructing [All] buildings [in this city]", "Provides [15] [Nanomaterial]",
-		"Population loss from nuclear attacks [-2000]% [in this city]",
-"Damage to garrison from nuclear attacks [-2000]% [in this city]","Gain control over [19] tiles [in this city]"],
+		"Gain control over [19] tiles [in this city]"],
 		"requiredBuilding": "Drone Hive",
 		"requiredTech": "Cybernetics"
 	},
@@ -454,7 +453,7 @@
 	"name": "Dyson Swarm Relay",
 		"cost": 250000,
 		"hurryCostModifier": 1000,
-		"cityStrength": 10000,
+		"cityStrength": 30000,
 		"cityHealth": 250,
 		"production" : 100000,
 		"gold" : 100000,
@@ -467,10 +466,8 @@
 	"gold": 50000,
 	"production": 50000,	
   "requiredTech": "Energy Theory",
-  "uniques": [
-    "Instantly consumes [5] [Nanomaterial] <every [1] turns> <if [5] [Nanomaterial] is available>",
-    "Instantly provides [1] [Degenerative Matter] <every [1] turns> <if [5] [Nanomaterial] is available>",
-  ]
+  "uniques": ["Instantly consumes [5] [Nanomaterial] <every [1] turns> <when above [4] [Nanomaterial]>",
+    "Instantly provides [1] [Degenerate Matter] <every [1] turns> <when above [4] [Nanomaterial]>"]
 	},
 	{
 		"name": "Geodesic Field Protector",
@@ -502,8 +499,8 @@
 		"cityStrength": 100000,
 		"cityHealth": 1000,
 		"uniques": ["[+50]% Production from every Trade Route","[+100]% Strength for cities <in this city> <vs [Orbital Strike]>","[+10]% Strength for cities","[1] population [in all cities] <upon turn start> <every [1] turns>",
-		"[50] population [in all cities]","Population loss from nuclear attacks [-1000]% [in this city]",
-"Damage to garrison from nuclear attacks [-1000]% [in this city]","Gain control over [5] tiles [in this city]",
+		"[100] population [in all cities]","Population loss from nuclear attacks [-1000]% [in this city]",
+"Damage to garrison from nuclear attacks [-1000]% [in this city]","Gain control over [15] tiles [in this city]",
 	    "[100]% Food is carried over after population increases [in this city]"],
 		"requiredTech": "Energy Theory"
 	},
@@ -608,7 +605,7 @@
 		"costs": 200000,
 		"greatPersonPoints": { "Great Engineer": 1000 },
 		"specialistSlots": {"Engineer": 30},
-		"uniques": ["[+1000 Production] from every [Factory]", "[+5000 Production] from every [Nanomaterial Plant]", "Provides [125] [Nanomaterial]"],
+		"uniques": ["[+1000 Production] from every [Factory]", "[+5000 Production] from every [Nanomaterial Plant]", "Provides [125] [Nanomaterial]", "Gain control over [60] tiles [in this city]"],
         "requiredTech": "Human Augmentation",
         "quote": ""
 	},
@@ -654,8 +651,8 @@
         "isWonder": true,
 		"greatPersonPoints": { "Great Scientist": 50 },
 		//Golden Age Points for every pop. in this city
-		"uniques": ["Empire enters golden age", "[+50]% Golden Age length", "Must be next to [River]","Hyperstructure",
-			"Consumes [6] [Nanomaterial]", "Only available <in cities without a [Hyperstructure]>"],
+		"uniques": ["Empire enters golden age", "[+50]% Golden Age length", "Must be next to [River]", "Gain control over [15] tiles [in this city]", "Hyperstructure",
+			"Consumes [6] [Degenerative Matter]", "Only available <in cities without a [Hyperstructure]>"],
         "requiredTech": "Hyperstructures",
         "quote": ""
 	},
@@ -664,8 +661,8 @@
         "isWonder": true,
 		"greatPersonPoints": { "Great Scientist": 50 },
 		"uniques": ["[+6 Culture, +1200 Gold] from [Coast] tiles [in this city]", "[+100 Culture, +30 Gold] from [Ocean] tiles [in this city]",
-			"[+1000 Culture, +40000 Gold, +100 Food, +30 Production] from [Atoll] tiles [in this city]", "Must be next to [Coast]","Hyperstructure",
-			"Consumes [7] [Nanomaterial]", "Only available <in cities without a [Hyperstructure]>"],
+			"[+1000 Culture, +40000 Gold, +100 Food, +30 Production] from [Atoll] tiles [in this city]", "Must be next to [Coast]", "Gain control over [25] tiles [in this city]", "Hyperstructure",
+			"Consumes [7] [Exotic Matter]", "Only available <in cities without a [Hyperstructure]>"],
         "requiredTech": "Terraforming",
         "quote": ""
 	},
@@ -684,19 +681,19 @@
 	{
         "name": "Sky City",
         "isWonder": true,
-		"greatPersonPoints": { "Great Engineer": 200 },
-		"uniques": ["[+500 Food, +30000 Gold, +5 Happiness] from every [Vertical Farm]", "Gain a free [Vertical Farm] [in this city]", "Hyperstructure",
-			"Consumes [10] [Nanomaterial]", "Only available <in cities without a [Hyperstructure]>"],
+		"greatPersonPoints": { "Great Engineer": 2000 },
+		"uniques": ["[+500 Food, +30000 Gold, +5 Happiness] from every [Vertical Farm]", "Gain a free [Vertical Farm] [in this city]", "[+500 Food, +30000 Gold, +5 Happiness] from every [Hypercity] tiles", "Hyperstructure",
+			"Consumes [10] [Degenerative Matter]", "Gain control over [50] tiles [in this city]","Only available <in cities without a [Hyperstructure]>"],
         "requiredTech": "Hyperstructures",
         "quote": ""
 	},
 	{
         "name": "Ultima Tower",
         "isWonder": true,
-		"greatPersonPoints": { "Great Engineer": 200 },
+		"greatPersonPoints": { "Great Engineer": 2000 },
 		"happiness": 10,
 		"uniques": ["[+100] population [in all cities]", "Hyperstructure",
-			"Consumes [30] [Nanomaterial]", "Only available <in cities without a [Hyperstructure]>"],
+			"Consumes [30] [Degenerative Matter]", "Gain control over [120] tiles [in this city]", "Only available <in cities without a [Hyperstructure]>"],
         "requiredTech": "Hyperstructures",
         "quote": ""
 	},
@@ -704,6 +701,8 @@
 	{
   "name": "Dyson Swarm",
   "isWonder": true,
+  "greatPersonPoints": { "Great Engineer": 100000 },
+  "greatPersonPoints": { "Great Scientist": 200000 },
   "cost": 16000000,
   "requiredTech": "Hyperstructures",
   "uniques": [
@@ -762,7 +761,7 @@
 		"percentStatBonus": {"science": 100},
 		"specialistSlots": {"Scientist": 5},
 		"uniques": ["Free [Great Scientist] appears", "[+50 Gold] from every [Academy]","[+500 Science] from every [Academy] <after discovering [Artificial Intelligence]>",
-			"[+100000 Gold] from every [Academy] <after discovering [Energy Theory]>", "Only available <if [Research Lab] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [30] per owned city"],
+			"[+50000 Gold] from every [Academy] <after discovering [Energy Theory]>", "Only available <if [Research Lab] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [30] per owned city"],
 		"requiredTech": "Particle Physics"
 	},	
 ]
